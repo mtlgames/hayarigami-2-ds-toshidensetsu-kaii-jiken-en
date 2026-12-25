@@ -12,7 +12,6 @@ arm9:6b46c	system	はい　いいえ
 arm9:6b4e8	system	シナリオ選択中		
 arm9:6b908	system	入力を中止しますか？		
 arm9:6b920	system	これでよろしいですか？		
-arm9:6e254	system	　		
 arm9:6e264	system	終章		
 arm9:6e26c	system	序章		
 arm9:6e274	system	第零話		
@@ -31,7 +30,6 @@ arm9:6e42c	system	データを書けませんでした。[n]電源を切って�
 arm9:6e478	system	プレイデータを削除しますか？		
 arm9:6e498	system	システムデータを削除しますか？		
 arm9:6e4b8	system	データを削除しました[n]Ａボタンを押すか[n]画面をタッチして下さい		
-arm9:6e4f8	system	１		
 arm9:6e4fc	system	新規作成		
 arm9:6e508	system	ＮＯ　ＤＡＴＡ		
 arm9:6e518	system	%s　%s		
@@ -53,16 +51,6 @@ arm9:6e6e8	system	純也
 arm9:6e6f4	system	[n]でよろしいですか？		
 arm9:6e708	system	シナリオ選択画面へ戻ります		
 arm9:6e724	system	タイトル画面へ戻ります		
-arm9:6e7a0	system	０		
-arm9:6e7a4	system	１		
-arm9:6e7a8	system	２		
-arm9:6e7ac	system	３		
-arm9:6e7b0	system	４		
-arm9:6e7b4	system	５		
-arm9:6e7b8	system	６		
-arm9:6e7bc	system	７		
-arm9:6e7c0	system	８		
-arm9:6e7c4	system	９		
 arm9:6e7c8	system	不明		
 arm9:6e7d0	system	未取得		
 arm9:6e860	system	隙間録に新しい		
@@ -94,13 +82,7 @@ arm9:6eba4	system	最終話㌻既読率１００％
 arm9:6ebbc	system	第零話㌻既読率１００％		
 arm9:6ebd4	system	第一話㌻既読率１００％		
 arm9:6ecac	system	退出してもよろしいですか？		
-arm9:6ecc8	system	　		
 arm9:6eccc	system	？？？		
-arm9:6ecd4	system	００		
-arm9:6ecdc	system	０		
-arm9:6ece0	system	／		
-arm9:6ece4	system	－		
-arm9:6ece8	system	：		
 arm9:6ecec	system	終章		
 arm9:6ecf4	system	第零話		
 arm9:6ecfc	system	羽黒薫		

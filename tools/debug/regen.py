@@ -8,6 +8,7 @@ scene wrote (tools/debug/save.py) onto other chapters and boots each through Con
 through the string viewer. A run whose emulator crashes (DeSmuME's JIT dies on the logic-diagram screens) is run
 again with --debugger (interpreter). Exit 0 only when everything passes."""
 import argparse
+import concurrent.futures
 import subprocess
 import sys
 from pathlib import Path
@@ -69,15 +70,19 @@ def main():
     for scene in SAVE_CASES:
         subprocess.run(PY + [str(ROOT / "tools" / "debug" / "save.py"), str(base), str(saves / f"case_{scene}.dsv"),
                              "--scene", scene], check=True)
-    misses = []
-    for scene in SAVE_CASES:
+
+    def save_case(scene):
         out = ROOT / "work" / "states" / "_sav" / f"case_{scene}"
         rc, text = emu_run(a.rom, str(out), "--sav", str(saves / f"case_{scene}.dsv"), "--route-str", LOAD_ROUTE,
                            "--script", str(ROOT / "tools" / "debug" / "warp.lua"), "--var", "SCENE_FLAG=0",
                            "--var", "SCENE_VAL=1", "--smoke")
-        why = scene_states.why(rc, text, str(out))
-        print(f"save {scene}: {why or 'ok'}", flush=True)
-        misses += [scene] if why else []
+        return scene_states.why(rc, text, str(out))
+
+    misses = []
+    with concurrent.futures.ThreadPoolExecutor(a.jobs) as pool:
+        for scene, why in zip(SAVE_CASES, pool.map(save_case, SAVE_CASES)):
+            print(f"save {scene}: {why or 'ok'}", flush=True)
+            misses += [scene] if why else []
     if misses:
         sys.exit(f"regen: save cases failed: {' '.join(misses)}")
     if subprocess.run(PY + [str(ROOT / "tools" / "debug" / "view.py"), *VIEW_IDS, "--rom", a.rom,

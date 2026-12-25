@@ -3,6 +3,8 @@
 --   SCENE = "<file>_<label>" (op ep0-ep3 kagome kogure yuuka domyouji new sukima) or a name in MENUS below.
 --   VIEW  = "<file>:<hex offset of a 0003 message command>,..."  string viewer: shoots v<NNNN>.png for each message
 --           (all one file per run). Pass SCENE as a label of that file.
+--   AFTER = "keys:frames;..." pressed once the scene is up. NODES = 1: every story flag reads as set, so
+--   a logic diagram is complete (run with --debugger: the JIT may keep the old code).
 --   scene_states.py passes SCENE_FLAG=0 SCENE_VAL=1: the proof is virtual (address 0), see proof() below.
 --   With no SCENE (save cases) the proof is "a script is running".
 -- No exec hooks: the headless fork's JIT misses them. The warp patches the New Game code in RAM instead.
@@ -13,6 +15,7 @@ local PATCH_LOAD, PATCH_BITS, PATCH_LABEL = 0x2039418, 0x2039430, 0x2039444  -- 
 local STATE = 0x2079884          -- game state (= save slot); +0x2c4 current label id
 local CTX = 0x207b220            -- script context 0: +8 label id, +0xc label offset, +0x14 pc from there
 local SCRIPT = 0x207b21c         -- pointer to the loaded script file
+local GET_FLAG = 0x200ae5c       -- r0 = story flag id -> 0 or 1; a logic diagram shows what its flags unlock
 local BREAK = { 0xff, 6, 0xcc, 0, 1, 3, 0xff, 4, 4, 0 }  -- wait and new page, message end
 
 -- Menus. Each: base, then "keys:frames;" steps. base "boot": title idle; "title": the title menu is up;
@@ -62,6 +65,7 @@ if scene then
   if base ~= "boot" then queue("-:900;a:6;-:400") end  -- the title ignores input before about frame 1300
   if base == "game" then queue("a:6;-:400;a:6;-:600") end  -- New Game, then the prologue (patched to our file)
   if menu then queue(menu.route) end
+  if AFTER then queue(AFTER) end
 end
 
 local views = {}
@@ -76,7 +80,7 @@ if #views > 0 then
   for _ = 1, #views do press("a", 8); press("-", 30); press("a", 8); press("-", VIEW_STEP - 46) end
 end
 
-local reached = false
+local reached, arrived, noded = false, 0, false
 local function proof()
   if menu then return reached and L.route_done() end
   return reached
@@ -92,11 +96,27 @@ L.on_frame(function(n)
   if wfile and not reached then
     if n >= 100 then memory.writedword(STATE + 0x2c4, wlabel) end
     if memory.readdword(CTX + 8) == wlabel then
-      reached = true
+      reached, arrived = true, n
+      -- each file's first chapter clears the logic diagram and loads its own (07DC, 07D8 file+1); a warp past it
+      -- must do the same or the diagram screens load a file that does not exist and hang
+      if wfile >= 1 and wfile <= 7 and wlabel % 10000 ~= 1 then
+        local at = memory.readdword(CTX + 0xc) - 12
+        local base = memory.readdword(SCRIPT)
+        for j, b in ipairs({ 0xff, 4, 0xdc, 7, 0xff, 6, 0xd8, 7, wfile + 1, 0, 0, 0 }) do
+          memory.writebyte(base + at + j - 1, b)
+        end
+        memory.writedword(CTX + 0xc, at)
+        memory.writedword(CTX + 0x14, 0)
+      end
       L.log("WARP " .. scene .. " frame " .. n)
     end
   elseif not wfile then
     reached = menu ~= nil or (not scene and memory.readdword(CTX + 8) ~= 0)
+  end
+  if NODES and reached and not noded and n >= arrived + 10 then
+    noded = true
+    memory.writedword(GET_FLAG, 0xE3A00001)      -- mov r0, #1
+    memory.writedword(GET_FLAG + 4, 0xE12FFF1E)  -- bx lr
   end
   -- string viewer: write a page break just before the message in the loaded script and aim the context at it
   local k = n - VIEW_START

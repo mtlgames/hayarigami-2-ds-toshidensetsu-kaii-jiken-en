@@ -4,8 +4,10 @@
     python -X utf8 tools/build.py                # build
     python -X utf8 tools/build.py --recompress   # recompress every packed blob, edited or not (slow path check)
 
-A blob whose unpacked content is unchanged keeps the dump's bytes, so a build with no edits is the dump."""
+The edits (tools/insert.py): English fonts, arm9 engine work, the `en` column of script/*.tsv. A blob whose unpacked
+content is unchanged keeps the dump's bytes, so an Image packed with no edits is the dump."""
 import argparse
+import collections.abc
 import concurrent.futures
 import struct
 import sys
@@ -38,6 +40,40 @@ def is_packed(path, data):
     return data[:1] == b"\x10" and not path.endswith(".sdat")
 
 
+class Files(collections.abc.MutableMapping):
+    """NitroFS path -> unpacked bytes. A file is unpacked when it is first read: a build touches few of them."""
+
+    def __init__(self, stored, packed):
+        self.stored, self.packed, self.read, self.edited = stored, packed, {}, {}
+
+    def original(self, path):
+        if path not in self.read:
+            data = self.stored[path]
+            self.read[path] = bytes(ndspy.lz10.decompress(data) if path in self.packed else data)
+        return self.read[path]
+
+    def changed(self):
+        """Paths whose content is not the dump's."""
+        return [path for path, data in self.edited.items() if data != self.original(path)]
+
+    def __getitem__(self, path):
+        return self.edited[path] if path in self.edited else self.original(path)
+
+    def __setitem__(self, path, data):
+        if path not in self.stored:
+            raise KeyError(path)
+        self.edited[path] = bytes(data)
+
+    def __delitem__(self, path):
+        raise TypeError("files of the dump cannot be removed")
+
+    def __iter__(self):
+        return iter(self.stored)
+
+    def __len__(self):
+        return len(self.stored)
+
+
 class Image:
     """The dump, unpacked: `files` (NitroFS path -> unpacked bytes) and `arm9` (decompressed). Edit, then pack()."""
 
@@ -46,16 +82,15 @@ class Image:
         self.rom = ndspy.rom.NintendoDSRom(orig)
         self.ids = dict(walk(self.rom.filenames))
         self.packed = {path for path, fid in self.ids.items() if is_packed(path, self.rom.files[fid])}
-        self.files = {path: ndspy.lz10.decompress(self.rom.files[fid]) if path in self.packed
-                      else bytes(self.rom.files[fid]) for path, fid in self.ids.items()}
+        self.files = Files({path: self.rom.files[fid] for path, fid in self.ids.items()}, self.packed)
         self.arm9 = bytes(ndspy.codeCompression.decompress(self.rom.arm9))
-        self._files = dict(self.files)
         self._arm9 = self.arm9
 
     def pack(self, recompress=False):
         """The ROM image with the edits in. recompress: rebuild every compressed blob, not only the edited ones."""
         rom = ndspy.rom.NintendoDSRom(self.orig)
-        todo = [p for p in self.packed if recompress or self.files[p] != self._files[p]]
+        changed = self.files.changed()
+        todo = sorted(self.packed) if recompress else [p for p in changed if p in self.packed]
         if len(todo) > 8:
             with concurrent.futures.ProcessPoolExecutor() as pool:
                 blobs = list(pool.map(lz10.compress, [self.files[p] for p in todo], chunksize=4))
@@ -63,9 +98,9 @@ class Image:
             blobs = [lz10.compress(self.files[p]) for p in todo]
         for path, blob in zip(todo, blobs):
             rom.files[self.ids[path]] = blob
-        for path, data in self.files.items():
-            if path not in self.packed and data != self._files[path]:
-                rom.files[self.ids[path]] = data
+        for path in changed:
+            if path not in self.packed:
+                rom.files[self.ids[path]] = self.files[path]
         if recompress or self.arm9 != self._arm9:
             rom.arm9 = pack_arm9(self.arm9)
         return ndsrom.save(rom, self.orig)
@@ -85,10 +120,11 @@ def main():
     ap.add_argument("--out", type=Path, default=OUT)
     a = ap.parse_args()
     check_rom.check()
+    import insert  # here: insert imports extract, which imports this module
     image = Image(ROM.read_bytes())
+    moved = insert.apply(image, insert.english())
     data = image.pack(a.recompress)
-    a.out.parent.mkdir(parents=True, exist_ok=True)
-    a.out.write_bytes(data)
+    insert.write(a.out, data, moved)
     print(f"{a.out} {len(data)} bytes, {'identical to the dump' if data == image.orig else 'differs from the dump'}")
 
 

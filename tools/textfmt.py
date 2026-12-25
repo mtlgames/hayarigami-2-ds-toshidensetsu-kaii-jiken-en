@@ -122,7 +122,12 @@ def decode_message(data, start, end):
     return "".join(out)
 
 
-def encode_message(text):
+def encode_message(text, head=b""):
+    """head: the 0003 command that starts this message; `[np]` (build only) ends the page and starts another message
+    with the same one, so it keeps the message's position and read flag."""
+    if "[np]" in text:
+        turn = command(0x00CC, bytes.fromhex(LINE["[p]"])) + command(0x0004) + head
+        return turn.join(encode_message(page) for page in text.split("[np]"))
     out, run, mark, ident = bytearray(), "", None, None
 
     def flush():
@@ -244,14 +249,29 @@ class Script:
         self.spans.append((start, end))
         self.kind[entry.id] = arg
 
+    def head(self, entry):
+        """A message's 0003 command: FF, length, opcode, u16 0, u16 y, u32 read-flag number."""
+        offset = int(entry.id.split(":")[1], 16)
+        return self.data[offset:offset + self.data[offset + 1]]
+
     def build(self, repl):
+        """The file with new texts. `moved` then maps each message's id offset to the offsets of its pages' 0003."""
         out, pos, spans = bytearray(), 0, []  # spans: (old start, old end, new start, new end)
+        self.moved = {}
         for entry, (start, end) in sorted(zip(self.entries, self.spans), key=lambda p: p[1]):
             text = repl.get(entry.id, entry.jp)
             arg = self.kind[entry.id]
-            new = encode_message(text) if arg is None else encode_arg(arg[0], arg[1], text)
+            offset = int(entry.id.split(":")[1], 16)
+            if arg is None:
+                new = encode_message(text, self.data[offset:start])
+            else:
+                new = encode_arg(arg[0], arg[1], text)
             out += self.data[pos:start]
             spans.append((start, end, len(out), len(out) + len(new)))
+            if arg is None:
+                self.moved[offset] = [len(out) - (start - offset)]
+                if "[np]" in text:
+                    self.moved[offset] += [len(out) + e[1] for e in walk(new, 0) if e[0] == "cmd" and e[2] == 3]
             out += new
             pos = end
         out += self.data[pos:]
@@ -488,6 +508,8 @@ ARM9_TEXT = (0x69800, 0x6F000)  # pointer-reached strings live here
 NAME_GRID = (0x6B6B0, 0x6E250)  # name-entry kana and kanji pages: data for the Japanese keyboard, not text
 GRID_EXCEPT = (0x6B908, 0x6B920)  # the two prompts stored among those pages
 JAPANESE = re.compile("[\u3000-\u30ff\u4e00-\u9fff\uff01-\uff60\u337b]")
+# digits the code adds a value to (slot, track and file numbers, play time), their separators and blanks: not text
+COUNTER = re.compile("[０-９／－：\u3000]+")
 
 
 def arm9_pointers(data):
@@ -515,7 +537,7 @@ class Arm9:
                 text = raw.decode("cp932")
             except UnicodeDecodeError:
                 continue
-            if JAPANESE.search(text):
+            if JAPANESE.search(text) and not COUNTER.fullmatch(text):
                 self.add(offset, raw, "system", (len(raw) + 4) // 4 * 4, 0)
         for first, size, width, count in SOUND_TABLES:
             for i in range(count):
