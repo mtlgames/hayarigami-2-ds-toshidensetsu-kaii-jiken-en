@@ -12,4 +12,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - `emulator-qa.md` §Visual QA: `sheet.py --changed 0.02` drops frames that differ only by a small pop-up or cursor; list the frames by hand when a menu "does nothing".
 - `pipeline.md` §Marker: fill each string to its box's exact pixel budget with a visible `|` at the end (`tools/debug/measure.py`): one shot proves a width, where id markers only prove the group.
 - `platform-nds.md` §Text: look for `strlen` followed by a multiply (6, 12, 13): the game centres or sizes by bytes, which is wrong once text is proportional. Also for fixed-length copies of a string whose pointer you relocate.
+- `translation.md` §Review: reviewers' corrections come back as TAB lines in the report; read them from the subagent's `.jsonl` transcript (`tools/review_fixes.py`), since the task `.output` file can be empty. Keep leading spaces, and expect a mistyped id now and then.
+- `graphics.md` §Parallel redraws: several cells can share tiles. After writing, render every cell again and fail if a cell without a new picture changed (`tools/gfx.py redraw`).
 - `pipeline.md` §Width gate: `boxes.py` reads both tables without a header row (a header counts as a group); comment it with `#` in BOXES.tsv.

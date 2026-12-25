@@ -247,6 +247,18 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 鳥山石燕 | Toriyama Sekien | | Edo painter: surname first, as he is known in English | |
 | 狩野探幽 | Kano Tan'yu | | Edo painter, surname first | |
 | 円山応挙 | Maruyama Okyo | | Edo painter, surname first | |
+| 蘭花 | Lanhua | | heroine of 'The Road to Death', a woman of Manchuria | |
+| 到着板 | sign-in board | | the actors' nameplate board at the stage door | |
+| 数字錠 | combination lock | | | |
+| 暗証番号 | PIN | | | |
+| ルート選択 | Route Select | | Science Route / Occult Route | |
+| 科学ルート | Science Route | | | |
+| オカルトルート | Occult Route | | | |
+| 心霊メール | ghost mail | | | |
+| 入退室 | entry log / entry and exit / entries and exits / entering / entered / room | | 記録: "entry log" | |
+| 囮捜査 | sting operation | | | |
+| 定期入れ | pass case | | | |
+| メリーさん | Mary-san | | | |
 | 七福神 | Seven Lucky Gods | | | |
 | 無理心中 | murder-suicide | | | |
 | 管理人室 | manager's office / the office | | "building manager's office" the first time | |

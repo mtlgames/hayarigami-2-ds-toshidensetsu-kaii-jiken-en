@@ -67,6 +67,11 @@ demands a glossary name that would read badly there, still use the name. Try one
 - Quotes: 「」 is "...", 『』 is '...', speech over the phone and quoted letters too. ！？ and ？！ are both "!?".
 - Repeated lines (letters, mails, catchphrases in the synopsis) use the fixed wording. Before you word a letter, mail,
   message on a wall or a line quoted from an earlier scene, grep `script/` and `work/tl/*.out.tsv` for its Japanese.
+- Phone メール is "mail" ("I got a mail"), never "text". Dashes are always "--", never longer.
+- Calques the reviewers keep finding: 口を開いた "spoke up" (not "opened his mouth"), 微妙な顔 "an awkward look", 人が悪い
+  "that's mean of you", 〜のことが……？ asks about feelings.
+- Kogure's であります lines keep "sir" / "ma'am" even when short, angry or factual; with Yuuka he is gruff and plain. Check
+  that a line is his before adding it. A sentence that runs over two messages must read whole when the two are joined.
 - An ominous line with no subject or object (もう逃がさない) stays as open in English ("No getting away now").
 - Before a short reply (そう, いいえ, 何故そう思う) or a quoted promise, look at who asked what in the line before.
 - A guess of the narrator's (例えば, とか, かもしれない) stays a guess: "Say he had...", never a plain fact.

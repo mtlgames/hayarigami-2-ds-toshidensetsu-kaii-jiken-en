@@ -367,7 +367,7 @@ logic:9ae2	logic_topic	野上はＪＯＦ事件と夢占いを関連付けた	No
 logic:9b12	logic_topic	野上はＪＯＦ事件を狂言だと思っていた	Nogami thought the JOF case was a hoax	45
 logic:9b42	logic_topic	野上はＪＯＦ事件を目撃した	Nogami witnessed the JOF case	45
 logic:9b72	logic_topic	野上はＪＯＦ事件の捜査を中断していた	Nogami had halted the JOF case investigation	45
-logic:9ba2	logic_topic	野上はＪＯＦ事件の時効を待っている	Nogami is waiting for the JOF case to expire	45
+logic:9ba2	logic_topic	野上はＪＯＦ事件の時効を待っている	Nogami is waiting out the JOF case deadline	45
 logic:9bd2	logic_topic	野上は元刑事だ	Nogami is a former detective	45
 logic:9c02	logic_topic	刑事を辞めてまでＪＯＦ事件に固執した	He quit the force to pursue the JOF case	45
 logic:9c36	logic_topic	空欄のまま保留	Leave blank for now	45
@@ -867,14 +867,14 @@ logic:16178	logic_profile	羽黒薫（はぐろ・かおる）[n]狗山女学校
 logic:161fc	logic_profile	羽黒薫（はぐろ・かおる）[n]狗山女学校時代の同級生で、親友。[n]神隠し事件で行方不明に……。[n]でも、生きていてくれた！	Kaoru Haguro[n]Classmate and best friend from Inuyama Girls' School. Lost in the spiriting-away incident... But she was alive!	
 logic:16274	logic_profile	下橋ミキ（しもはし・みき）[n]狗山女学校時代の同級生。[n]神隠し事件を一緒に体験した。[n]元気にしてるかな？	Miki Shimohashi[n]Classmate from Inuyama Girls' School. Went through the spiriting-away incident with me. Hope she's doing okay!	
 logic:162e0	logic_profile	佐倉智子（さくら・ともこ）[n]狗山女学校時代の先輩。[n]神隠し事件を一緒に体験した。[n]今頃、どうしてるだろ……？	Tomoko Sakura[n]My senior at Inuyama Girls' School. Went through the spiriting-away incident with me. What's she up to now...?	
-logic:16350	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]怪人・デカおじさん。オカルトが苦手みたい。[n]そのくせ霊感はあるらしい。うらやましい。[n]	Soichiro Kogure[n]The Mysterious Mister Cop. Can't handle the occult, looks like. But he's got a sixth sense, they say. I'm so jealous!	
+logic:16350	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]怪人・デカおじさん。オカルトが苦手みたい。[n]そのくせ霊感はあるらしい。うらやましい。[n]	Soichiro Kogure[n]The Mysterious Mister Big Cop. Can't handle the occult, looks like. But he's got a sixth sense, they say. I'm so jealous!	
 logic:163d0	logic_profile	賀茂泉かごめ（かもいずみ・かごめ）[n]……この人とは合わない。何もかも。[n][n]	Kagome Kamoizumi[n]...This woman and I do not click. Like, at all.	
 logic:16420	logic_profile	霧崎水明（きりさき・すいめい）[n]私が通う須未乃大学で民俗学を教えている[n]講師。オカルト関連の知識は半端ではなく、[n]我が師匠とも言える人物だ。	Suimei Kirisaki[n]Lecturer in folklore at my school, Sumino University. His occult knowledge is no joke. You could call him my mentor!	
 logic:164b0	logic_profile	オカルトジャーナリストを目指す、[n]将来有望な女子大生……つまり私だ。[n]『狗山女学校神隠し事件』の体験者。[n]	A future occult journalist, a college girl with loads of promise... Yep, me! Lived through the Inuyama Girls' School spiriting-away incident.	
 logic:16520	logic_profile	霧崎先生の義理の弟さん。[n]ちょっぴり優柔不断な警視庁の刑事。[n]怪異事件を担当しているので、[n]私とは切っても切り離せない関係だ。	Professor Kirisaki's adoptive brother. A teeny bit wishy-washy Metropolitan Police detective. Works strange cases, so we're totally inseparable!	
 logic:1702e	logic_topic	空欄のまま保留	Leave blank for now	45
 logic:1705e	logic_topic	編纂室の皆がＢ事件をもみ消した	The Compilation Office buried the B Incident	45
-logic:1708e	logic_topic	編纂室の皆はＢ事件を妄想や幻覚だと言う	Compilation Office: 'B Incident a delusion'	45
+logic:1708e	logic_topic	編纂室の皆はＢ事件を妄想や幻覚だと言う	Compilation Office: B Incident is a delusion	45
 logic:170be	logic_topic	編纂室の皆は言霊を調査していた	The Compilation Office was studying kotodama	45
 logic:170ee	logic_topic	編纂室の皆はＢ事件の捜査をしていた	The Compilation Office worked the B Incident	45
 logic:17122	logic_topic	空欄のまま保留	Leave blank for now	45
@@ -886,10 +886,10 @@ logic:17212	logic_topic	霧崎先生は須未乃大学の教授だ	Professor Kir
 logic:17246	logic_topic	空欄のまま保留	Leave blank for now	45
 logic:17276	logic_topic	神隠し事件は狗山女学校で起こった	Inuyama Girls' School had a spiriting-away	45
 logic:172a6	logic_topic	狗山女学校は霧崎先生の母校だ	Inuyama Girls' School grad Professor Kirisaki	45
-logic:172d6	logic_topic	狗山女学校のある場所は訛りのある地方だ	The Inuyama Girls' School area has an accent	45
+logic:172d6	logic_topic	狗山女学校のある場所は訛りのある地方だ	Inuyama Girls' School locals have accents	45
 logic:17306	logic_topic	狗山女学校は私のトラウマだ	Inuyama Girls' School is my trauma	45
 logic:17336	logic_topic	Ｂ事件の中心は狗山女学校だ	Inuyama Girls' School is the B Incident's hub	45
-logic:17366	logic_topic	狗山女学校はオカルトジャーナリストの聖地	Inuyama Girls' School: an occult press mecca	45
+logic:17366	logic_topic	狗山女学校はオカルトジャーナリストの聖地	Inuyama Girls' School draws occult reporters	45
 logic:1739a	logic_topic	空欄のまま保留	Leave blank for now	45
 logic:173ca	logic_topic	Ｂ事件は薫が作った都市伝説だ	The B Incident is an urban legend by Kaoru	45
 logic:173fa	logic_topic	Ｂ事件は薫にもみ消された	Kaoru buried the B Incident	45
@@ -947,7 +947,7 @@ logic:17da6	logic_topic	朝希は果歩の恋人になりたい	Asaki wants to b
 logic:17dda	logic_topic	空欄のまま保留	Leave blank for now	45
 logic:17e0a	logic_topic	朝希は私のレポートの為にＢ事件を犯した	Asaki caused the B Incident for my report	45
 logic:17e3a	logic_topic	朝希はＢ事件をもみ消した	Asaki buried the B Incident	45
-logic:17e6a	logic_topic	朝希は都市伝説に便乗して事件を続けた	Asaki used the urban legend to keep going	45
+logic:17e6a	logic_topic	朝希は都市伝説に便乗して事件を続けた	Asaki used the urban legend for more crimes	45
 logic:17e9a	logic_topic	朝希はＢ事件の魅力に取り付かれていた	Asaki was hooked on the B Incident's allure	45
 logic:17eca	logic_topic	朝希はＢ事件を憎悪していた	Asaki loathed the B Incident	45
 logic:17efa	logic_topic	Ｂ事件の全ての犯人は朝希だ	Asaki is the culprit behind every B Incident	45
