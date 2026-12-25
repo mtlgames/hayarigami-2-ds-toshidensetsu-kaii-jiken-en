@@ -1976,7 +1976,7 @@ ep2:58054	msg	ドアを開けて入ってきたのは[n]賀茂泉警部補だ。
 ep2:580c4	msg	「あら、もう起き上がっていて大丈夫？」[w]「あ、はい。[n]一応健康だけが取り柄ですから」[p]	"Oh, are you sure you should be sitting up already?"[w]"Ah, yes. Being healthy is about the only thing I've got going for me."[p]	
 ep2:58140	msg	「それだけ冗談が言えれば上出来ね。[n]でもこれ、一応飲んでおくといいわ」[w]「ありがとうございます」[p]	"If you can joke like that, you are doing splendidly. Still, you had better drink this."[w]"Thank you very much."[p]	
 ep2:581f8	msg	賀茂泉警部補はミルクティーのペットボトル[n]を初芝さんに手渡すと、今度はぼくの隣へと[n]腰掛けた。[p]	Lieutenant Kamoizumi handed Hatsushiba-san a bottle of milk tea, and this time sat down next to me.[p]	
-ep2:582a0	msg	「なんの話をしていたのかしら？」[w]いつもより愛想は５割増しだが、その顔は[n]『余計なことを言ってないでしょうね？』[w]と疑いの色を浮かべている。[p]	"And what were the two of you talking about?"[w]She was fifty percent more amiable than usual, but 'You haven't said anything you shouldn't have, have you?'[w]was written all over her suspicious face.[p]	
+ep2:582a0	msg	「なんの話をしていたのかしら？」[w]いつもより愛想は５割増しだが、その顔は[n]『余計なことを言ってないでしょうね？』[w]と疑いの色を浮かべている。[p]	"And what were the two of you talking about?"[w]She was fifty percent more amiable than usual.[w]Yet her look of suspicion plainly asked, 'You have not said anything unnecessary, have you?'[p]	
 ep2:5835c	msg	「いえ、別に、普通の話ですよ。[w]劇団のこととか、佐伯さんのこととか。[w]───そうそう、佐伯さんって随分[n]面倒見のいい人らしくて」[p]	"Oh, nothing special. Just ordinary things.[w]About the company, about Saeki-san.[w]That's right, I hear Saeki-san is quite good at looking after people."[p]	
 ep2:58408	msg	「あら、そうなの。[w]ちょっと意外ね……って、[n]これはここだけの話よ？」[p]	"Oh, is he?[w]That is a little surprising... But let us keep that remark between ourselves, shall we?"[p]	
 ep2:5849c	msg	賀茂泉警部補に笑顔を向けられ、初芝さんは[n]困ったように微笑んでから口を開いた。[p]	Faced with Lieutenant Kamoizumi's smile, Hatsushiba-san gave an awkward little smile of her own before she spoke.[p]	
