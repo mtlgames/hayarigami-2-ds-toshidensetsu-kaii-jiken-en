@@ -21,11 +21,11 @@ PORTRAITS = {
     1: "Kogure (disguised)", 2: "Kogure", 3: "Kogure", 46: "Kogure", 47: "Kogure", 51: "Kogure",
     5: "Kagome", 6: "Kagome", 52: "Kagome", 10: "Yuuka", 11: "Yuuka", 15: "Suimei", 16: "Suimei", 53: "Suimei",
     20: "Hitomi", 21: "Hitomi", 25: "Indou", 30: "Sasaki", 335: "Sasaki", 35: "Ochiai", 36: "Ochiai",
-    40: "Kazami", 50: "Kazami", 45: "Doumyouji", 100: "Yukino", 101: "Yukino", 105: "Shizue Koseki",
-    110: "Kazuko Koseki", 115: "Imamura", 120: "Kikokuji priest", 200: "Mai", 201: "Mai/Wakana?", 202: "Mai/Wakana?",
+    40: "Kazami", 50: "Kazami", 45: "Domyoji", 100: "Yukino", 101: "Yukino", 105: "Shizue Kozeki",
+    110: "Kazuko Kozeki", 115: "Imamura", 120: "Kikokuji priest", 200: "Mai", 201: "Mai/Wakana?", 202: "Mai/Wakana?",
     205: "girl (past)", 206: "girl (past)", 207: "girl (past)", 210: "Soga", 215: "Nogami", 220: "Atsushi Miyamoto",
-    225: "Kusakabe", 305: "Saeki", 310: "Hatsushiba", 315: "Seto", 320: "woman in black", 325: "Andou",
-    330: "Iwanaga", 400: "Kakizaki", 405: "Tani", 410: "Nanahara", 415: "Aoyama", 420: "Ootori", 425: "Oonohara",
+    225: "Kusakabe", 305: "Saeki", 310: "Hatsushiba", 315: "Seto", 320: "woman in black", 325: "Ando",
+    330: "Iwanaga", 400: "Kakizaki", 405: "Tani", 410: "Nanahara", 415: "Aoyama", 420: "Otori", 425: "Onohara",
     430: "Fukui", 435: "Nireeda", 500: "Chizuru", 505: "Chizuru", 510: "grandmother", 515: "woman of the fire",
     520: "old woman", 600: "Misono", 601: "Misono", 602: "Misono", 605: "unknown man", 700: "Hosaka"}
 

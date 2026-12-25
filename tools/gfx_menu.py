@@ -67,11 +67,11 @@ ROWS = [((32, 12, 88, 28), [(35, "Backlog")]),
         ((32, 66, 112, 82), [(35, "Auto"), (64, "Skip")]),
         ((32, 84, 96, 100), [(35, "Cancel")])]
 
-# Menu entries without a plate (cells 52-61 are their grey twins). x None: centred. Cells 44 and 47 share their first
-# 32 columns, so both start at 28: "D" and a blank column are all they have in common there.
-ENTRIES = {42: ("Save", None), 43: ("Load", None), 44: ("Delete Data", 28), 45: ("Story Tree", None),
-           46: ("Deduction Logic", None), 47: ("Database", 28), 48: ("Options", None), 49: ("Change Name", None),
-           50: ("Scenario Select", None), 51: ("Title Screen", None)}
+# Menu entries without a plate (cells 52-61 are their grey twins): words, first column. The columns line the entries up
+# on screen, as in Japanese: the cells of the right-hand list start 1 or 2 px apart.
+ENTRIES = {42: ("Save", 1), 43: ("Load", 0), 44: ("Delete Data", 1), 45: ("Story Tree", 1),
+           46: ("Deduction Logic", 1), 47: ("Database", 1), 48: ("Options", 1), 49: ("Change Name", 2),
+           50: ("Scenario Select", 1), 51: ("Title Screen", 0)}
 
 # Option labels, 8 rows high, left aligned
 OPTIONS = {0: "To Next Choice", 1: "Save", 2: "Load", 3: "Delete Data", 4: "Database", 5: "Deduction Logic",
@@ -243,8 +243,7 @@ def entries():
     for cell, (words, x) in ENTRIES.items():
         picture, _ = gfxkit.open_cell("sina001", cell)
         clear(picture)
-        mask = fits(narrow(words, space=2 if x is not None else 4), picture.width, words)
-        x = (picture.width - mask.width) // 2 if x is None else x
+        mask = fits(narrow(words), picture.width - x - 1, words)
         shadowed(picture, mask, (x, 4), (255, 255, 255), (74, 49, 49))
         yield "sina001", cell, picture
 

@@ -28,6 +28,32 @@ ART = ROOT / "gfx" / "out"
 JP = ROOT / "work" / "gfx" / "jp"
 
 
+# Sprites moved before the pictures go in: {image: {(cell, sprite): (x, y, width, height, tile number)}}.
+# sina001: the menu entries "Delete Data" and "Database" (47, its grey twin 57) began with one shared sprite, as the
+# Japanese did (データ). "Database" now lies in its own first sprite; the shared one became a second blank end piece.
+MOVES = {"sina001": {(cell, k): new for cell in (47, 57)
+                     for k, new in {0: (16, -40, 32, 16, 230), 2: (48, -40, 8, 16, 232)}.items()}}
+
+
+def move_sprites(name, data):
+    """The unpacked txp with MOVES applied; palettes, flips and every other sprite stay."""
+    if name not in MOVES:
+        return data
+    data = bytearray(data)
+    ncer = next(off for off in struct.unpack_from("<6I", data, 0) if data[off:off + 4] == b"RECN")
+    count, attr, off, _ = struct.unpack_from("<HHII", data, ncer + 0x18)
+    base, stride = ncer + 0x18 + off, 16 if attr & 1 else 8
+    for (cell, k), (x, y, width, height, tile) in MOVES[name].items():
+        first = struct.unpack_from("<I", data, base + cell * stride + 4)[0]
+        at = base + count * stride + first + 6 * k
+        a0, a1, a2 = struct.unpack_from("<HHH", data, at)
+        shape, size = next((i, j) for i, row in enumerate(ndsgfx.OBJ_SIZES) for j, wh in enumerate(row)
+                           if tuple(wh) == (width, height))
+        struct.pack_into("<HHH", data, at, a0 & 0x3F00 | shape << 14 | y & 0xFF, a1 & 0x3E00 | size << 14 | x & 0x1FF,
+                         a2 & 0xFC00 | tile)
+    return bytes(data)
+
+
 class Sheet:
     """One txp, decompressed. cells[k] is {(x, y): [pixel index, ..]} from the top sprite down, with its size."""
 
@@ -173,13 +199,14 @@ def art():
 
 
 def load(files, name):
-    return Sheet(ndsgfx.decompress(files[f"g2d/{name}.txp"]))
+    return Sheet(move_sprites(name, ndsgfx.decompress(files[f"g2d/{name}.txp"])))
 
 
 def redraw(job):
     """The unpacked txp with its pictures in; a job is (packed or unpacked txp, {cell: path})."""
     data, cells = job
-    sheet = Sheet(ndsgfx.decompress(data))
+    name = next(iter(cells.values())).name.split(".")[0]
+    sheet = Sheet(move_sprites(name, ndsgfx.decompress(data)))
     for k, path in sorted(cells.items()):
         try:
             sheet.put(k, Image.open(path))
@@ -195,7 +222,6 @@ def redraw(job):
             kept = ((want == was).all(2) | (want[..., 3] < 128) & (was[..., 3] == 0)) & (got != was).any(2)
             if kept.any():
                 y, x = np.argwhere(kept)[0]
-                name = next(iter(cells.values())).name.split(".")[0]
                 raise ValueError(f"{name} cell {k}: {int(kept.sum())} pixels that should stay were changed by another "
                                  f"cell's picture, the first at ({x}, {y}): " + ("redraw both alike" if k in cells else
                                                                                "this cell needs a picture too"))

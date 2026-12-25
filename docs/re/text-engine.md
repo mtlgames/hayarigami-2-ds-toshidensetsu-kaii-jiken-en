@@ -35,6 +35,10 @@ returns the true width in 6 px units (database pop-up, sound room list and monit
 Names print given name first in the save slot, the side-story subject and the name confirmation (decision D1). In the
 script it is up to the translation: `[name:0]` is the surname, `[name:1]` the given name.
 
+Database articles carry no commands. Their drawing routine (0x020367B4) puts the player's surname in place of `㌫`
+(0x876C) and the given name in place of `㍊` (0x876D): articles 17, 19, 43 and 108. The English keeps the two marks, and
+the wrap reserves `NAME` px for each (`insert.NAME_MARKS`).
+
 ## Strings that are not passed by pointer
 
 `arm9:6b4e8` is copied into the save by a 14-byte loop, so it is written in place and limited to 14 bytes
