@@ -14,5 +14,7 @@ SMOKE = ('python -X utf8 "$(python tools/skill.py)/scripts/emu.py" rom/hayarigam
          '--route tools/routes/boot.txt --smoke')
 
 if __name__ == "__main__":
+    # stdin=DEVNULL: a harness may start this with no valid stdin handle; emu.py's Popen, reached through
+    # git's sh, then dies with "OSError: [WinError 6] The handle is invalid".
     sys.exit(subprocess.run([sys.executable, "-X", "utf8", os.path.join(SCRIPTS, "doctor.py"), REPO,
-                             "--guard", "--smoke", SMOKE], cwd=REPO).returncode)
+                             "--guard", "--smoke", SMOKE], cwd=REPO, stdin=subprocess.DEVNULL).returncode)
