@@ -56,9 +56,16 @@ def code_width(code, words):
 
 
 def atoms(text, words):
-    """Split at spaces: (pixels, text) of each unbreakable piece, a break code alone, or a space as None."""
-    out, piece, size = [], "", 0
+    """Split at spaces: (pixels, text) of each unbreakable piece, a break code alone, or a space as None. The words of
+    a [kw:N]...[/kw] stay on one line: the game marks them by counting back from the code after them."""
+    out, piece, size, marked = [], "", 0, False
     for part in CODE.split(text):
+        if part.startswith(("[kw:", "[/kw]")):
+            marked = part != "[/kw]" and "=" not in part
+        elif marked:
+            piece += part
+            size += latin.text_width(part)
+            continue
         if part in BREAKS or part.startswith("[choice:") or part == "[/choice]":
             if piece:
                 out.append((size, piece))
@@ -88,6 +95,21 @@ def page_lines(head):
     return max(1, LINES + (PAGE_Y - y) // 21)
 
 
+def sentence_end(piece):
+    text = CODE.sub("", piece)
+    return bool(re.search(r"[.!?][\"')]*$", text)) and text not in ("Dr.", "Mr.", "Mrs.", "Ms.", "No.", "St.")
+
+
+def short_rest(pieces, room):
+    """What is left before the next break fills less than one line: alone on a page it looks like a mistake."""
+    total = 0
+    for size, piece in pieces:
+        if size is None:
+            break
+        total += size or latin.SPACE
+    return total < room
+
+
 def wrap_message(text, words=None, line=LINE, lines=LINES):
     """Break a message's lines and pages. The choices have their own box on the other screen: at most CHOICES lines
     in all. Spaces that open a line the translator broke stay (they centre it)."""
@@ -108,8 +130,10 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
         row = 1 if code in ("[np]", "[p]", "[e]") else row + 1
 
     pieces = atoms(text, words or {})
-    for (size, piece), (_, after) in zip(pieces, pieces[1:] + [(None, "")]):
+    ended, opened = None, 0  # piece after the page's last full sentence (from its second line on); first of this line
+    for i, ((size, piece), (_, after)) in enumerate(zip(pieces, pieces[1:] + [(None, "")])):
         if size is None:
+            ended, opened = ended if piece == "[n]" else None, i + 1
             if piece.startswith("[choice:"):
                 room, picked, x, gap = CHOICE, (picked or 0) + 1, 0, 0
                 out.append(piece)
@@ -130,10 +154,19 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
         if size > room:
             raise Fit(f"{size} px word in a {room} px line: {piece}")
         if x and x + gap + size > room:
+            if row == lines and picked is None and not choices:  # the page is full: turn it where it reads best
+                at = ended if ended is not None else opened if lines > 2 and short_rest(pieces[i:], room) else None
+                if at is not None:
+                    head = "".join(p for _, p in pieces[:at]).rstrip(" ")
+                    rest = "".join(p for _, p in pieces[at:]).lstrip(" ")
+                    return wrap_message(f"{head}[np]{rest}", words, line, lines)
             newline("[n]")
+            opened = i
         out.append(" " * (gap // latin.SPACE))
         x, gap = x + gap + size, 0
         out.append(piece)
+        if row >= 2 and sentence_end(piece) and after == " ":
+            ended = i + 1
     if picked and picked > CHOICES:
         raise Fit(f"{picked} lines of choices, the box holds {CHOICES}")
     wrapped = "".join(out)

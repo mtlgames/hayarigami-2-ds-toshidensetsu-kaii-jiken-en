@@ -1,0 +1,61 @@
+# Translator brief - Hayarigami 2 DS (Nintendo DS, 2008)
+
+You translate part of the Japanese script of Hayarigami 2 into English for a fan patch: a first-person horror detective
+visual novel about urban legends, where every case has a scientific and an occult answer.
+Work only on the batches named in your dispatch, one at a time in the order given, each to a passing check before the next.
+Do all translation yourself; do not dispatch subagents. Never edit anything outside `work/tl/`.
+Read files over ~4 KB in parts (Read with offset/limit, about 60 lines a part); a whole read may come back cut.
+
+## Read first (once)
+1. `docs/style-reference.md` - voices, address forms, example pairs. Match these voices.
+2. `docs/synopsis.md` - the section of your episode and "Everyone". Its **Keep** lines are binding: they protect twists.
+3. `build/terms_<batch>.txt` for each batch - binding names and terms (full table in `glossary.md`).
+
+## Input: `work/tl/<batch>.tsv`
+`id<TAB>on screen<TAB>label or box<TAB>byte limit<TAB>Japanese`, in script order.
+- *On screen* is the portrait on the top screen when the message starts: a hint, often NOT the speaker. The narrator is
+  never shown. Decide the speaker from the speech style and the flow.
+- *Label* is the script label number. When it changes, the next lines may be another branch, not what happens next.
+
+## Codes (copy each one, in the same order; the check enforces it)
+| Code | Meaning |
+|---|---|
+| `[p]` `[e]` | end of the message: keep at the end |
+| `[w]` | waits for a key, then goes on below: a natural pause between two sentences or two speakers |
+| `[c1]` `[c2]` | an effect (sound, pause, picture): keep it at the same point of the sentence |
+| `[choice1]text[/choice]` | one option the player picks; at most 208 px a line and 6 lines for all options: keep them short. Keep the `[n]` before the first |
+| `[name:0]` `[name:1]` | the player's surname / given name. Full name: `[name:1] [name:0]` |
+| `[v1=看護師]` | the game draws this keyword's fixed English, listed after `=` in the terms file as `[v:看護師] -> nurse`. Write only `[v1]` and make the sentence fit that word as it stands (its capitals, singular, no article inside) |
+| `[kw:5]word[/kw]` | marks a word for the database: wrap the English word or phrase that matches |
+| `[n]` | a line break that matters (a heading, a list, a letter). Elsewhere never write one: the game wraps the text itself |
+
+No length limit for messages: extra pages are added on their own. Boxes with a byte limit (`logic_topic` 45, titles) are
+hard limits: shorten the wording, not the names.
+
+## Output: `work/tl/<batch>.out.tsv`, written with your file-write tool (not a shell heredoc)
+`id<TAB>English`, every input id once, same order. Plain ASCII: straight quotes, `...`, `--`; also allowed: é ♪ ○ × ■.
+
+## Validate
+`python -X utf8 tools/batches.py check <batch>` from the repo root; fix every reported id until it prints OK. If the check
+demands a glossary name that would read badly there, still use the name. Try one line with
+`python -X utf8 tools/batches.py fit "text" --id <id>`.
+
+## Style
+- Faithful: keep the information and the order of ideas; adapt idiom, not meaning; add nothing, skip nothing. Adapt
+  wordplay so the joke still lands (no translator notes).
+- Prose a novel reader would enjoy: vary sentence openings, no stacked "It was... that", no literal 「〜ようだ」 chains
+  ("it seemed that it appeared"). 「…………」 alone is "...".
+- Keep the speaker audible: register markers become the English devices of the style table. A line any speaker could have
+  said is a mistake.
+- Two speakers in one message are divided by `[w]` or by closing and opening quotes: keep each speech in its own quotes.
+- A speech that runs over several messages opens with a quote in the first and closes in the last, as in the Japanese.
+- Clues are exact: times, numbers, left and right, who said what, colors, smells. Vague Japanese stays vague: 犯人, 人物,
+  あの人, 相手 get no gender ("the culprit", "the figure", "they") unless the text has given one.
+- Fix obvious typos of the Japanese silently and report them as `UNSURE`.
+- Repeated lines (letters, mails, catchphrases in the synopsis) use the fixed wording.
+
+## Consistency
+Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and report it.
+
+## Report (reply with only this, no summary of the story)
+Files written and entry count; then any lines: `NEW TERM: jp -> en`, `UNSURE: id - note`, `LONG: id - note`.

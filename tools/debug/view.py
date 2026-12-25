@@ -24,8 +24,8 @@ from scriptdat import labels, walk  # noqa: E402
 from skill import SKILL  # noqa: E402
 
 
-# scene the viewer starts from, where the file's first label plays a movie or the staff roll
-START = {"ep1": 21001, "ep3": 41001, "new": 90001}
+# scene the viewer starts from, where the file's first label plays a movie, the staff roll or timed title cards
+START = {"op": 2, "ep1": 21001, "ep3": 41001, "new": 90001}
 
 
 def messages(key):
