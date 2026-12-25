@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate, in progress (phases 0-5 passed). Last build: `build/hayarigami2_en.nds`.
-- **How phase 6 runs:** `tools/batches.py` cuts `script/*.tsv` into `work/tl/bNNN.tsv` (b001-b213; the map is below).
+- **Phase:** 7. Build, not started (phases 0-6 passed). Last build: `build/hayarigami2_en.nds`.
+- **How phase 6 ran:** `tools/batches.py` cuts `script/*.tsv` into `work/tl/bNNN.tsv` (b001-b213; the map is below).
   Translators (`translate-retro-game:translator`, default model: a blinded pilot beat sonnet 27 scenes to 9) take 4-5
   consecutive batches: "Read docs/translator-brief.md and follow it for batches ...". Then `batches.py check`, `merge`,
   `pairs ... --out work/review/rNN.txt`, a reviewer agent on two pairs files, its Critical/Important lines into

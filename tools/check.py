@@ -19,8 +19,8 @@ def run_tests(path):
     args = PY + ["-m", "pytest", "-q", "-p", "no:cacheprovider", str(path)]
     if "--slow" not in sys.argv:
         args += ["-m", "not slow"]
-    done = subprocess.run(args, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, encoding="utf-8",
-                          errors="replace")
+    done = subprocess.run(args, cwd=ROOT, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                          encoding="utf-8", errors="replace")  # a harness can hand us an invalid stdin (WinError 6)
     return path.name, done.returncode, done.stdout
 
 
@@ -39,7 +39,7 @@ def main():
     for tool, extra in (("lint.py", []), ("batches.py", ["lint"])):
         path = ROOT / "tools" / tool
         if path.exists() and (tool != "batches.py" or (ROOT / "work" / "tl").exists() or (ROOT / "script").exists()):
-            rc = subprocess.call(PY + [str(path)] + extra, cwd=ROOT)
+            rc = subprocess.call(PY + [str(path)] + extra, cwd=ROOT, stdin=subprocess.DEVNULL)
             if rc:
                 return rc
     print("check ok")

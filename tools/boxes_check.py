@@ -86,8 +86,14 @@ def digest():
     return h.hexdigest()
 
 
+def start(*args, **kw):
+    """Start a Python script. Its stdin is NUL: under a harness our own can be an invalid handle, and on Windows any
+    child that redirects its output then fails with WinError 6. The scripts it starts inherit NUL too."""
+    return subprocess.Popen(PY + [str(x) for x in args], stdin=subprocess.DEVNULL, **kw)
+
+
 def main():
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap =argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--reshoot", action="store_true")
     a = ap.parse_args()
     sources = textfmt.sources(build.Image(build.ROM.read_bytes()))
@@ -96,22 +102,21 @@ def main():
     bad += [f"{i}: marker text without its id" for i in unmarked(sources)[:20]]
     print("\n".join(bad) or f"{len(boxes)} boxes match tools/insert.py; every string carries its id", flush=True)
 
-    building = subprocess.Popen(PY + [str(ROOT / "tools" / "marker.py")], stdout=subprocess.DEVNULL)
+    building = start(ROOT / "tools" / "marker.py", stdout=subprocess.DEVNULL)
     shots = [ROOT / row[2] for row in boxes.values()]
     fresh = STAMP.exists() and STAMP.read_text(encoding="utf-8").strip() == digest()
     if a.reshoot or not fresh or not all(shot.exists() for shot in shots):
-        if subprocess.call(PY + [str(ROOT / "tools" / "debug" / "measure.py")]):
+        if start(ROOT / "tools" / "debug" / "measure.py").wait():
             building.wait()
             sys.exit("measure.py failed: no shots to check")
         STAMP.write_text(digest() + "\n", encoding="utf-8")
 
     fails = [bool(bad)]
-    fails.append(subprocess.call(PY + [f"{SKILL}/scripts/boxes.py", str(TEXT), str(BOXES), "--root", str(ROOT)]))
+    fails.append(start(f"{SKILL}/scripts/boxes.py", TEXT, BOXES, "--root", ROOT).wait())
     fails.append(building.wait())
     if not fails[-1]:
-        fails.append(subprocess.call(PY + [f"{SKILL}/scripts/emu.py", str(MARKER), "--out",
-                                           str(ROOT / "work" / "qa" / "marker_smoke"), "--route",
-                                           str(ROOT / "tools" / "routes" / "boot.txt"), "--smoke"]))
+        fails.append(start(f"{SKILL}/scripts/emu.py", MARKER, "--out", ROOT / "work" / "qa" / "marker_smoke",
+                           "--route", ROOT / "tools" / "routes" / "boot.txt", "--smoke").wait())
     print("boxes_check:", "FAILED" if any(fails) else "passed")
     sys.exit(1 if any(fails) else 0)
 
