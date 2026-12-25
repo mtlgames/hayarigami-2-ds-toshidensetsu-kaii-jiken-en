@@ -3834,7 +3834,7 @@ ep2:ab338	msg	どう言葉をかけていいか考えあぐねて[n]いると、
 ep2:ab400	msg	「う、そ………また、[n]メールが………」[p]	"N-No... Another mail..."[p]	
 ep2:ab458	msg	小刻みに震える手で携帯のカバーを開くと、[n]まるで祈りでも捧げるように恐る恐る携帯の[n]ディスプレイに目を向ける。[p]	With trembling hands she opened the cover of her phone and, as though offering up a prayer, turned her eyes fearfully to the display.[p]	
 ep2:ab4ec	msg	これが他の発信者であってくれればいい[n]……けど、もしそうでなかったら[n]……………[p]	If only it was from someone else... But if it wasn't...[p]	
-ep2:ab5f8	msg	『私はここよ……早く、[n]むかえにきて………』[p]	'I'm right here... Hurry and come get me...'[p]	
+ep2:ab5f8	msg	『私はここよ……早く、[n]むかえにきて………』[p]	'I'm right here... Come and get me, quick...'[p]	
 ep2:ab670	msg	その瞬間、まるで吸い付くように初芝さんの[n]手元に一枚の写真がひらりと落ちてきた。[n][c:0899:b0090600][c:089a][c:089b:8000a0ffc93200000600][c:089c:0000000000000600][c:089c:8080804000000600][c:089c:000000003c000500][wait:60][c:038d:35018000][c:089b:80006000c932b4000600][wait:180][c:089c:808080803c000600][wait:60][e]	At that moment, as if drawn to her, a single photo[n]came fluttering down into Hatsushiba-san's hands.[n][c:0899:b0090600][c:089a][c:089b:8000a0ffc93200000600][c:089c:0000000000000600][c:089c:8080804000000600][c:089c:000000003c000500][wait:60][c:038d:35018000][c:089b:80006000c932b4000600][wait:180][c:089c:808080803c000600][wait:60][e]	
 ep2:ab788	msg	「さや……か………いや[n]………いやぁっ！！」[w]「おっ、落ちついて下さい！[n]ただの写真です！！」[p]	"Saya...ka... No... Nooo!!" [w]"P-Please calm down! It's only a photo!!"[p]	
 ep2:ab814	msg	「いやぁっ！いやぁっっ！！」[p]	"No! Nooo!!"[p]	
