@@ -20,6 +20,7 @@ import gfx  # noqa: E402
 import gfxkit  # noqa: E402
 
 GROUP = "menu"
+EXACT = False  # set by main(), see see_through_supported()
 WHITE = (246, 246, 246)
 BUTTON_SHADOW = (90, 24, 16)
 
@@ -62,7 +63,7 @@ BUTTONS = [
 # 94 of row 3, which therefore has to END in "Skip" ("Skip to Next Choice" cannot be drawn).
 ROWS = [((32, 12, 88, 28), [(35, "Backlog")]),
         ((32, 30, 96, 46), [(35, "Auto"), (64, "Play")]),
-        ((30, 48, 142, 64), [(35, "Next Choice"), (94, "Skip")]),
+        ((30, 48, 142, 64), [(35, "Next"), (60, "Choice"), (94, "Skip")]),
         ((32, 66, 112, 82), [(35, "Auto"), (64, "Skip")]),
         ((32, 84, 96, 100), [(35, "Cancel")])]
 
@@ -87,12 +88,14 @@ MODES = {10: [(28, "Free Cursor"), (71, "Mode")],
 CHAPTERS = {10: "Intro", 11: "Episode 0", 12: "Episode 1", 13: "Episode 2", 14: "Final\nEpisode", 15: "Kagome",
             16: "Kogure", 17: "Yuuka", 18: "Epilogue", 19: "Hitomi", 20: "Scenario Select"}
 
-# Name entry: the two prompts share everything right of column 32
-PROMPTS = {19: [(15, "Sur"), (33, "name change")], 20: [(1, "Given"), (33, "name change")]}
+# Name entry: the two prompts share everything from column 32, so their first words and shadows END left of it:
+# cell -> (first word, column after its last pixel)
+PROMPTS = {19: ("Sur", 31), 20: ("Given", 28)}
+PROMPT_TAIL = (32, "name change")
 
 # Name entry keys: the rect holding the Japanese, words
-KEYS = {5: ((30, 2, 62, 22), "Cancel"), 6: ((18, 2, 54, 22), "Delete"), 7: ((18, 2, 54, 22), "Enter"),
-        8: ((28, 2, 62, 22), "OK"), 31: ((18, 2, 54, 22), "Back")}
+KEYS = {5: ((30, 2, 62, 18), "Cancel"), 6: ((18, 2, 54, 18), "Delete"), 7: ((18, 2, 54, 18), "Enter"),
+        8: ((28, 2, 62, 18), "OK"), 31: ((18, 2, 54, 18), "Back")}
 
 # Class badges: big letter colour, outer ring, inner ring
 BADGES = {10: ("S", (222, 197, 139), (16, 24, 24), (82, 74, 49)), 11: ("A", (222, 197, 139), (16, 24, 24), (82, 74, 49)),
@@ -184,7 +187,7 @@ def button(picture, rect, words, font, fill=WHITE, shadow=BUTTON_SHADOW):
     lines = words.split("\n")
     cap = 8 if font == "latin" else 7
     if len(lines) == 2:
-        tops = [y0, y0 + 8]
+        tops = [y0 + 1, y0 + 9]
     else:
         tops = [y0 + (y1 - y0 - cap) // 2]
     for word, top in zip(lines, tops):
@@ -209,7 +212,7 @@ def popup():
     s = gfxkit.sheet("sina001")
     first = {}
     for spot, spots in s.cells[8][1].items():
-        if len(spots) > 1 and s.shown(spots[:1])[3]:
+        if not EXACT and len(spots) > 1 and s.shown(spots[:1])[3]:
             picture.putpixel(spot, first.setdefault(spots[0][0], picture.getpixel(spot)))
     for rect, words in ROWS:
         for x, word in words:
@@ -252,6 +255,8 @@ def options():
         clear(picture)
         space, kern = 4, ()
         if narrow(words).width > picture.width:
+            space = 3
+        if narrow(words, space=space).width > picture.width:
             space, kern = 2, ("Lo",)
         mask = fits(narrow(words, short=True, space=space, kern=kern), picture.width, words)
         shadowed(picture, mask, (0, 0), (255, 255, 255), (65, 65, 65))
@@ -277,9 +282,36 @@ def modes():
         yield "logic003", cell, picture
 
 
+# Verdict stamps (可 / 否): words, type size, fill at the top and at the bottom, rim of the letters
+VERDICTS = {19: ("YES", 20, (205, 189, 41), (156, 115, 24), (255, 255, 180)),
+            20: ("NO", 25, (106, 65, 98), (32, 8, 32), (255, 189, 238))}
+
+
+def verdicts():
+    """The ring stays; the kanji inside it (which touches it) is cleared to a clean inner edge and lettered anew."""
+    for cell, (words, size, top, bottom, rim) in VERDICTS.items():
+        picture, _ = gfxkit.open_cell("logic003", cell)
+        for y in range(64):
+            for x in range(64):
+                if (x - 31.5) ** 2 + (y - 31.5) ** 2 < 25.5 ** 2:
+                    picture.putpixel((x, y), (0, 0, 0, 0))
+        face = ImageFont.truetype(str(gfxkit.ROOT / "fonts" / "OldStandard-Bold.ttf"), size)
+        mask = Image.new("L", picture.size)
+        ImageDraw.Draw(mask).text((32, 32), words, 255, face, "mm")
+        mask = np.array(mask.point(lambda v: 255 if v >= 110 else 0))
+        ys = np.nonzero(mask)[0]
+        wide = cv2.dilate(mask, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (5, 5)))
+        ink(picture, Image.fromarray(wide), (0, 0), rim)
+        for y in range(int(ys.min()), int(ys.max()) + 1):
+            t = (y - ys.min()) / (ys.max() - ys.min())
+            colour = tuple(round(a + (b - a) * t) for a, b in zip(top, bottom))
+            ink(picture, Image.fromarray(mask), (0, 0), colour, (0, y, 64, y + 1))
+        yield "logic003", cell, picture
+
+
 def banner():
     picture, _ = gfxkit.open_cell("logic002", 0)
-    for y in range(2, 15):  # black with a red stripe: each row is one colour under the letters
+    for y in range(1, 15):  # black with a red stripe: each row is one colour under the letters
         ground = picture.getpixel((5, y))
         for x in range(8, 96):
             picture.putpixel((x, y), ground)
@@ -295,10 +327,10 @@ def banner():
 
 
 def prompts():
-    for cell, words in PROMPTS.items():
+    for cell, (first, end) in PROMPTS.items():
         picture, _ = gfxkit.open_cell("name000", cell)
         clear(picture)
-        for x, word in words:
+        for x, word in ((end - gfxkit.mask_of(first).width, first), PROMPT_TAIL):
             shadowed(picture, gfxkit.mask_of(word), (x, 4), (238, 238, 238), (24, 24, 24))
         yield "name000", cell, picture
 
@@ -309,7 +341,7 @@ def keys():
         x0, y0, x1, y1 = rect
         ImageDraw.Draw(picture).rectangle((x0, y0, x1 - 1, y1 - 1), fill=picture.getpixel((x0, y0)))
         mask = fits(gfxkit.mask_of(words), x1 - x0, words)
-        shadowed(picture, mask, (x0 + (x1 - x0 - mask.width) // 2, 8), WHITE, (106, 115, 115), rect)
+        shadowed(picture, mask, (x0 + (x1 - x0 - mask.width) // 2, 6), WHITE, (106, 115, 115), rect)
         yield "name000", cell, picture
 
 
@@ -344,34 +376,53 @@ def badges():
         yield "select000", cell, picture
 
 
+def seen_through():
+    """{(x, y) of select000.18: original colour}: pixels of the badge that another copy of it, overlapping it on the
+    assembled screen (cell 27), shows through its see-through edge. They cannot change (gfx.py would write that edge)."""
+    s = gfxkit.sheet("select000")
+    own = {spots[0][0]: xy for xy, spots in s.cells[18][1].items()}
+    original, out = s.picture(18), {}
+    for spots in s.cells[27][1].values():
+        if len(spots) > 1 and not s.old[spots[0][0]]:
+            for i, _ in spots[1:]:
+                if i in own:
+                    out[own[i]] = original.getpixel(own[i])
+    return out
+
+
+def stamped(picture, letters, ground, fill, left=0):
+    """"New" on a tag that covers every pixel `letters` marks. The tag lies over a folder icon on some screens, and
+    the build cannot make a lettered pixel see-through there without taking the icon with it."""
+    ys, xs = np.nonzero(letters)
+    ImageDraw.Draw(picture).rounded_rectangle((int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())), 3,
+                                              fill=(*ground, 255))
+    for y, x in zip(ys, xs):
+        picture.putpixel((int(x), int(y)), (*ground, 255))
+    mask = narrow("New")
+    ink(picture, mask, ((max(int(xs.min()), left) + int(xs.max()) + 1 - mask.width) // 2,
+                        (int(ys.min()) + int(ys.max()) + 1 - 7) // 2), fill)
+
+
 def unread():
     picture, _ = gfxkit.open_cell("select000", 18)
-    clear(picture)
-    mask = gfxkit.mask_of("New")
-    outlined(picture, mask, ((24 - mask.width) // 2, 4), (197, 197, 189), (148, 123, 74))
+    stamped(picture, np.array(picture)[..., 3] > 0, (148, 123, 74), (255, 255, 255), left=6)
+    for spot, colour in ({} if EXACT else seen_through()).items():
+        picture.putpixel(spot, colour)
     yield "select000", 18, picture
 
-    # over the folder icon: keep every lettered pixel lettered (the build cannot make one see-through alone)
-    picture, _ = gfxkit.open_cell("sukima000", 6)
+    picture, _ = gfxkit.open_cell("sukima000", 6)  # here the icon is part of the cell: mark the lettering by colour
     a = np.array(picture)
     letters = np.zeros(a.shape[:2], bool)
     for colour in ((148, 57, 0), (255, 255, 255)):
         letters |= (a[..., :3] == colour).all(2) & (a[..., 3] > 0)
-    ys, xs = np.nonzero(letters)
-    ImageDraw.Draw(picture).rounded_rectangle((int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())), 3,
-                                              fill=(148, 57, 0, 255))
-    for y, x in zip(ys, xs):
-        picture.putpixel((int(x), int(y)), (148, 57, 0, 255))
-    mask = gfxkit.mask_of("New")
-    ink(picture, mask, ((int(xs.min()) + int(xs.max()) + 1 - mask.width) // 2,
-                        (int(ys.min()) + int(ys.max()) + 1 - 8) // 2), (255, 255, 255))
+    stamped(picture, letters, (148, 57, 0), (255, 255, 255))
     yield "sukima000", 6, picture
 
 
 def file_prompt():
     picture, _ = gfxkit.open_cell("ofdb001", 8)
-    rect = (51, 68, 173, 82)
-    gfxkit.erase(picture, rect, mask=lambda rgb: rgb.sum(2) < 440, grow=1)
+    rect = (51, 64, 173, 78)
+    gfxkit.erase(picture, (51, 65, 173, 77), mask=lambda rgb: rgb.sum(2) < 440, grow=1)
     gfxkit.text(picture, "Please select a file.", rect, fill=(74, 74, 65))
     yield "ofdb001", 8, picture
 
@@ -409,7 +460,11 @@ def table():
 
 # cells that only repeat tiles drawn above: the same button in another place, grey twins and assembled screens
 REPEATS = {"sina001": [40, *range(52, 62), 69, 70, 86, 87], "option000": [37], "name000": [30], "save000": [29],
-           "select000": [27], "sukima000": [7], "ofdb001": [30], "otomono002": [24, 25, 26]}
+           "select000": [27], "sukima000": [7], "ofdb001": [30]}
+
+# Drawn but kept out of the build (saved to work/gfx/menu_blocked/): the assembled screens otomono002 cells 24 and 25
+# show these through a see-through overlay sprite, and gfx.py can then neither leave them out nor write them
+BLOCKED = {("otomono002", 0), ("otomono002", 5), ("otomono002", 11), ("otomono002", 17)}
 
 
 def writable(name, cell, picture):
@@ -435,27 +490,52 @@ def writable(name, cell, picture):
     return picture
 
 
+def see_through_supported():
+    """Can gfx.py make a lettering pixel see-through again where the picture shows the plate beneath? Tried on the
+    "Skip" button. Where it cannot, main() works round it: nearest colours, a few untouched pixels, BLOCKED."""
+    s = gfx.Sheet(bytes(gfxkit.sheet("sina001").data))
+    picture = s.picture(2)
+    spot, spots = next((xy, v) for xy, v in s.cells[2][1].items()
+                       if len(v) > 1 and s.old[v[0][0]] and s.shown(v[1:])[3])
+    picture.putpixel(spot, s.shown(spots[1:]))
+    s.put(2, picture)
+    return s.px[spots[0][0]] == 0
+
+
 def main():
+    global EXACT
+    EXACT = see_through_supported()
     out = gfx.ART / GROUP
     for old in out.glob("*.png"):
         old.unlink()
     drawn = {}
     for make in (buttons, popup, stamps, entries, options, modes, banner, prompts, keys, chapters, badges, unread,
-                 file_prompt, archive, table):
+                 file_prompt, archive, table, verdicts):
         for name, cell, picture in make():
-            picture = writable(name, cell, picture)
+            if not EXACT:
+                picture = writable(name, cell, picture)
+            if (name, cell) in BLOCKED and not EXACT:
+                spare = gfx.ROOT / "work" / "gfx" / "menu_blocked"
+                spare.mkdir(parents=True, exist_ok=True)
+                picture.save(spare / f"{name}.{cell}.png")
+                continue
             gfxkit.save(picture, GROUP, name, cell)
             drawn.setdefault(name, {})[cell] = picture
-    for name, cells in REPEATS.items():
+    for name, cells in {**REPEATS, **({"otomono002": []} if EXACT else {})}.items():
+        if EXACT and name == "otomono002":
+            cells = [24, 25, 26]
         done = gfx.Sheet(bytes(gfxkit.sheet(name).data))
-        for cell, picture in drawn[name].items():
+        for cell, picture in drawn.get(name, {}).items():
             done.put(cell, picture)
         after = gfx.Sheet(done.bytes())
         for cell in cells:
             picture = after.picture(cell)
             if picture.tobytes() == gfxkit.sheet(name).picture(cell).tobytes():
                 continue
-            done.put(cell, picture)  # fails if the picture cannot say what the tiles hold
+            try:
+                done.put(cell, picture)  # fails if the picture cannot say what the tiles hold
+            except ValueError as e:
+                raise ValueError(f"{name}.{cell}: {e}") from None
             gfxkit.save(picture, GROUP, name, cell)
     print(len(list(out.glob("*.png"))), "pictures in", out)
 

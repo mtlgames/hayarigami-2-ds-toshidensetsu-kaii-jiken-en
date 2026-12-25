@@ -92,6 +92,13 @@ class Sheet:
                 return (*self.pal[(bank + self.old[i]) % len(self.pal)], 255)
         return 0, 0, 0, 0
 
+    def now(self, spots):
+        """The same place with the pictures put so far."""
+        for i, bank in spots:
+            if self.px[i] or b"RECN" not in self.sec:
+                return (*self.pal[(bank + self.px[i]) % len(self.pal)], 255)
+        return 0, 0, 0, 0
+
     def picture(self, k):
         size, where = self.cells[k]
         im = Image.new("RGBA", size)
@@ -128,14 +135,18 @@ class Sheet:
         for y in range(size[1]):
             for x in range(size[0]):
                 want, spots = new[x, y], where.get((x, y))
-                want = want if want[3] >= 128 else (0, 0, 0, 0)
+                want = (*want[:3], 255) if want[3] >= 128 else (0, 0, 0, 0)
                 if spots is None:
                     if want[3]:
                         raise ValueError(f"cell {k}: ({x}, {y}) is outside every sprite and cannot hold ink")
-                elif want[3] == 0 and self.shown(spots)[3]:
+                elif want in (self.shown(spots), self.now(spots)):
+                    continue  # as it was, or a picture before this one drew it; redraw() checks the result
+                elif not want[3]:
                     for i, _ in spots:
                         self._set(i, 0, (x, y))
-                elif want[3] and (*want[:3], 255) != self.shown(spots):
+                elif len(spots) > 1 and want == self.now(spots[1:]):
+                    self._set(spots[0][0], 0, (x, y))  # see through to the plate under the lettering
+                else:
                     inks.append((*spots[0], want[:3], (x, y)))
         index = self.nearest({(bank, rgb) for _, bank, rgb, _ in inks})
         for i, bank, rgb, spot in inks:
@@ -169,7 +180,7 @@ def redraw(job):
     """The unpacked txp with its pictures in; a job is (packed or unpacked txp, {cell: path})."""
     data, cells = job
     sheet = Sheet(ndsgfx.decompress(data))
-    for k, path in cells.items():
+    for k, path in sorted(cells.items()):
         try:
             sheet.put(k, Image.open(path))
         except (ValueError, IndexError) as e:

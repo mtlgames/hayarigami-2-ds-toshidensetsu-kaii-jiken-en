@@ -22,6 +22,7 @@ GLYPHS = 180  # letters on a page, choices included: the engine draws 192 glyphs
 ENTRIES = 212  # characters, spaces and line breaks on a page, choices included: the engine keeps 220
 NAME = 48  # px reserved for a [name:N]
 BODY = 214  # px of an encyclopedia line
+NAME_MARKS = "㌫㍊"  # in an encyclopedia body the game draws the player's surname and given name for these
 PROFILE = 200  # px of a logic-diagram profile line
 # px and lines of every other box; [n] and, in logic topics, # break the line. Shots: docs/boxes.tsv
 BOX = {"logic_topic": (228, 2), "logic_slot": (150, 1), "question": (184, 1), "keyword": (144, 1),
@@ -191,7 +192,8 @@ def wrap_lines(text, line):
     for paragraph in text.split("[n]"):
         current, x = [], 0
         for word in paragraph.split(" "):
-            size = latin.text_width(word)
+            marks = sum(word.count(mark) for mark in NAME_MARKS)
+            size = latin.text_width("".join(c for c in word if c not in NAME_MARKS)) + NAME * marks
             if size > line:
                 raise Fit(f"{size} px word in a {line} px line: {word}")
             if current and x + latin.SPACE + size > line:

@@ -48,8 +48,8 @@ LABELS = {
     "bg5560": [
         ((6, 2, 120, 24), "Options", (11, 3, 150, 23), "left", "title"),
         ((20, 27, 80, 43), "Sound:", (23, 27, 120, 43), "left", "small"),
-        ((55, 47, 160, 63), "Music Volume", (40, 47, 156, 63), "right", "small"),
-        ((50, 63, 160, 79), "Effects Volume", (40, 63, 156, 79), "right", "small"),
+        ((45, 47, 160, 63), "Music Volume", (40, 47, 156, 63), "right", "small"),
+        ((42, 63, 160, 79), "Effects Volume", (40, 63, 156, 79), "right", "small"),
         ((20, 85, 164, 102), "Skip Unread Text:", (23, 85, 176, 102), "left", "small"),
         ((180, 85, 199, 103), "On", (178, 85, 202, 103), "center", "small"),
         ((215, 86, 234, 103), "Off", (212, 86, 236, 103), "center", "small"),
@@ -60,14 +60,25 @@ LABELS = {
     "select002": [
         ((141, 28, 207, 42), "Total Read", (120, 27, 204, 42), "right", "small"),
         ((16, 42, 240, 57), "Select a scenario to play.", (10, 41, 246, 56), "center", "small"),
-        ((47, 107, 125, 137), "Best Rating", (46, 114, 126, 129), "center", "small"),
-        ((56, 139, 108, 156), "Read", (56, 139, 108, 156), "center", "small"),
+        ((38, 107, 125, 137), "Best Rating", (46, 114, 126, 129), "center", "small"),
+        ((45, 139, 108, 156), "Read", (56, 139, 108, 156), "center", "small"),
     ],
     "sukima001": [
         ((138, 3, 190, 20), "Collected", (130, 3, 187, 20), "right", "small"),
         ((15, 18, 240, 34), "Select a scenario to play.", (10, 18, 246, 34), "center", "small"),
     ],
 }
+
+
+EDGES = {
+    "bg5557": (((60, 23.5), (178, 23.5), 0),),  # nothing below this line feeds the title's repair
+    # the tilted picture frame, each edge fitted to its pixels seen between the old letters (upper left, lower left,
+    # lower right), and the straight edge behind the heading (y = 0.614 x - 24.29)
+    # (the widths take in the dark strip and the dim second line that run beside each edge)
+    "bg5560": (((53, 95.2), (96.6, 75), 9), ((53.8, 98.2), (96.9, 135.1), 11), ((102.6, 135.2), (173.9, 94), 11),
+               ((39, -0.3), (119, 48.8), 0)),
+}
+CEILING = {"bg5560": 130}  # no red brighter than this is copied into a filled area: only the frame's edges are
 
 
 def style(kind):
@@ -94,8 +105,13 @@ def plain(name, rows):
     for old, _, _, _, kind in rows:
         if kind == "panel":
             row_fill(picture, old, 90)
-        else:
-            kit.erase(picture, old, mask=strokes(), grow=0)
+    original = np.array(picture)
+    unletter(picture, [old for old, _, _, _, kind in rows if kind != "panel"], EDGES.get(name, ()), darker=8, ceiling=CEILING.get(name, 255),
+             bright_from=80, chroma=45)
+    if name == "bg5557":  # the drawing of the DS starts under the title: leave it as it was
+        a = np.array(picture)
+        a[24:40, 60:178] = original[24:40, 60:178]
+        picture.paste(Image.fromarray(a))
     for _, string, box, align, kind in rows:
         kit.text(picture, string, box, align=align, **style(kind))
     kit.save(picture, GROUP, name)
@@ -201,18 +217,37 @@ def old_letters(picture, rect, bright_from=172, chroma=30):
     return out
 
 
-def unletter(picture, rect, under=(), darker=12, **letters):
+def unletter(picture, rect, under=(), darker=10, ceiling=255, **letters):
     """Take the old lettering out of rect. The shadow is soft and uneven, so a first repair over a generous mask says
     how light the ground should be; only the letters and whatever near them is darker than that are then replaced."""
-    core = old_letters(picture, rect, **letters).astype(np.uint8)
-    wide = cv2.dilate(core, np.ones((5, 5), np.uint8))
+    rects = rect if isinstance(rect, list) else [rect]  # together: one line's letters must not feed another's fill
+    core = np.any([old_letters(picture, r, **letters) for r in rects], axis=0).astype(np.uint8)
+    wide = cv2.dilate(core, np.ones((7, 7), np.uint8))
     wide[2:, 2:] |= wide[:-2, :-2].copy()
     guess = picture.copy()
-    repair(guess, wide > 0, under)
+    repair(guess, wide > 0, under, ceiling)
     light = lambda im: cv2.blur(np.array(im)[..., :3].astype(np.float32).mean(2), (3, 3))
     now = np.array(picture)[..., :3].astype(np.float32).mean(2)
     shadow = (wide > 0) & (light(guess) - now > darker)
-    repair(picture, (core > 0) | shadow, under)
+    repair(picture, (core > 0) | shadow, under, ceiling)
+
+
+def darken(picture, original, rect, area, limit=75):
+    """Where the lettering hid nearly all of a dark thing (hair), no neighbour outside says what it was: fill the masked
+    pixels of area from the dark pixels that showed between the strokes."""
+    core = old_letters(original, rect)
+    a, o = np.array(picture), np.array(original)
+    shape = np.zeros(core.shape, np.uint8)
+    cv2.fillPoly(shape, [np.array(area)], 1)
+    inside = shape > 0
+    dark_ones = inside & (o[..., :3].astype(int).mean(2) < limit)
+    ys, xs = np.nonzero(dark_ones & ~core)
+    rng = np.random.default_rng(2)
+    for y, x in zip(*np.nonzero(inside & (a[..., :3] != o[..., :3]).any(2))):
+        near = np.argsort((xs - x) ** 2 + (ys - y) ** 2)[:4]
+        k = rng.choice(near)
+        a[y, x] = o[ys[k], xs[k]]
+    picture.paste(Image.fromarray(a))
 
 
 def _crosses(p, q, a, b):
@@ -222,7 +257,7 @@ def _crosses(p, q, a, b):
     return (side(a, b - a, q) * side(a, b - a, p) < 0) & (side(q, p - q, a) * side(q, p - q, b) < 0)
 
 
-def repair(picture, mask, lines=()):
+def repair(picture, mask, lines=(), ceiling=255):
     """Fill mask from the picture around it. lines: ((x0, y0), (x1, y1), width) of straight things that run under the
     lettering, in pixel coordinates. A line with a width is drawn on through in its own colours; then each side is
     filled from its own nearest pixels (width 0: only an edge between two areas, nothing drawn)."""
@@ -234,7 +269,17 @@ def repair(picture, mask, lines=()):
     todo = mask & opaque
     band = np.zeros(mask.shape, bool)
     rng = np.random.default_rng(1)
-    for start, end, width in lines:
+    # broad bands (an edge with what runs beside it) meet at corners: there a pixel belongs to the nearest edge
+    away = np.full((len(lines), *mask.shape), np.inf)
+    for i, (start, end, width) in enumerate(lines):
+        if width > 6:
+            start, way = np.array(start, float), np.subtract(end, start).astype(float)
+            length = np.linalg.norm(way)
+            t = (points - start) @ (way / length)
+            off = np.abs((points - start) @ (np.array([-way[1], way[0]]) / length))
+            away[i] = np.where((off <= width / 2) & (t >= 0) & (t <= length), off, np.inf)
+    owner = np.where(np.isfinite(away).any(0), away.argmin(0), -1) if len(lines) else None
+    for i, (start, end, width) in enumerate(lines):
         if not width:
             continue
         start, end = np.array(start, float), np.array(end, float)
@@ -244,6 +289,9 @@ def repair(picture, mask, lines=()):
         off = (points - start) @ np.array([-along[1], along[0]])
         on = (np.abs(off) <= width / 2) & (t >= 0) & (t <= length)
         known = (np.abs(off) <= width / 2 + 0.6) & ~mask & opaque & (t >= -12) & (t <= length + 12)
+        if width > 6:
+            on &= owner == i
+            known &= (owner == i) | (owner == -1)
         kt, ko, colours = t[known], off[known], source[known].astype(float)
         for y, x in zip(*np.nonzero(on & todo & ~band)):
             same = np.abs(ko - off[y, x]) <= 0.6
@@ -257,7 +305,8 @@ def repair(picture, mask, lines=()):
                 a[y, x, :3] = (weight[:, None] * np.array([c for _, c in ends])).sum(0) / weight.sum()
                 band[y, x] = True
         band |= on
-    known = ~mask & ~band & opaque
+    close_by = cv2.dilate(todo.astype(np.uint8), np.ones((25, 25), np.uint8)) > 0  # farther pixels never win
+    known = ~mask & ~band & opaque & close_by & (source[..., 0] <= ceiling)
     spots, colours = points[known], source[known]
     for y, x in zip(*np.nonzero(todo & ~band)):
         p = points[y, x]
@@ -292,18 +341,32 @@ UNDER = (
                         ((8.5, 13), (7, 36), 3), ((50.5, 11), (51.5, 36), 3.5),
                         ((88.5, 7), (83, 36), 2.5), ((90, 6.5), (189, 23), 2.5),((189.5, 22), (186, 36), 2.5))),
     ((28, 14, 170, 27), (((10, 11), (60, 13.5), 2.5), ((55.5, 12), (52.5, 36), 3), ((66, 13.5), (90, 6.5), 2.5),
-                         ((91, 8), (99.5, 36), 3), ((119, 35.5), (159, 6.5), 3), ((161, 8), (185, 36), 3))),
+                         ((91, 8), (99.5, 36), 3), ((64.5, 9), (68.5, 27), 1.2),
+((119, 35.5), (159, 6.5), 3), ((161, 8), (185, 36), 3))),
     ((43, 14, 156, 27), (((22, 8), (58, 16), 2), ((58, 15.5), (106, 27), 2), ((103, 36), (110.5, 22), 2.5), ((148, 9), (144.5, 36), 2.5))),
     ((70, 14, 131, 28), (((27, 7), (80, 21), 2), ((64, 23.5), (108, 21.5), 2.5), ((65, 23), (68, 36), 2.5),
                          ((107, 21), (112, 36), 2.5))),
 )
 
 
+def repaired(cell, picture):
+    """A strip with the old line gone."""
+    original = picture.copy()
+    rect, under = UNDER[cell]
+    unletter(picture, rect, under)
+    if cell == 6:  # the hair above the forehead of the left photo
+        darken(picture, original, rect,
+               ((11, 15), (48, 15), (48, 29), (41, 26), (35, 23), (30, 24), (23, 23), (16, 25), (11, 29)))
+    if cell == 7:  # the two heads of hair on the left
+        darken(picture, original, rect, ((31, 17), (50, 16), (50, 30), (43, 29), (37, 27), (31, 26)))
+        darken(picture, original, rect, ((57, 15), (71, 14), (71, 21), (57, 23)), limit=90)
+
+
 def strips():
     for cell, lines in enumerate(STRIPS):
         picture, _ = kit.open_cell("select001", cell)
         rect, under = UNDER[cell]
-        unletter(picture, rect, under)
+        repaired(cell, picture)
         kit.text(picture, "\n".join(lines), (0, 10, 200, 43), fill=WHITE, edge=DARK, font=TITLE,
                  size=16 if len(lines) == 1 else 13, leading=16)
         kit.save(picture, GROUP, "select001", cell)

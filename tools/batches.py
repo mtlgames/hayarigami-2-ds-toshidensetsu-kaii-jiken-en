@@ -58,7 +58,8 @@ VARIABLE = r"\[(?:v\d|name)[^\]]*\]"  # a word the game draws
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
 HONORIFICS = {"さん": "-san", "くん": "-kun", "君": "-kun", "ちゃん": "-chan", "様": "-sama"}
 NEWLINE = "[n]"  # how the script writes a line break inside en, e.g. "[nl]"
-SYMBOLS = set(latin.CODES) | set("…○×■")  # beside ASCII; the last three are the Japanese font's own glyphs
+# beside ASCII; ○×■ are the Japanese font's own glyphs, and the game draws the player's name for NAME_MARKS
+SYMBOLS = set(latin.CODES) | set("…○×■" + insert.NAME_MARKS)
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 WIDTH_UNIT = "chars"  # "bytes" when a limit is a byte budget (one-byte English in an SJIS/UTF-8 slot)
 LISTS = set()  # box groups whose line breaks separate records (place lists, "NAME LVn" rows): EN keeps JP's line count
@@ -230,6 +231,22 @@ def where(entry):
     return shown, str(label) if label and entry["box"] == "msg" else entry["box"]
 
 
+def style(jp, en, plain):
+    """House style a pattern can see (docs/translator-brief.md)."""
+    out = []
+    if {c for c in insert.NAME_MARKS if c in en} - set(jp):
+        out.append("a player's-name mark (㌫ ㍊) the Japanese does not have")
+    if re.search(r"\[[wp]\](?:\[c\d+\])* (?=\S)", en) and not re.search(rf"\[[wp]\](?:\[[^\]]*\])*[{BLANK}㌻]", jp):
+        out.append("a space after [w] or [p] indents the new line")
+    if "?!" in plain:
+        out.append("write !?, not ?!")
+    if re.search(r"(?<!-)---(?!--)", en):
+        out.append("a dash is --")
+    if re.search(r"[a-z][.!?]+['\"]?(?:\[c\d+\])+['\"]?[A-Z]", en):
+        out.append("two sentences touch across an effect code: a space or [n] is missing")
+    return out
+
+
 def structure(text):
     """Codes whose order the English must keep: page and pause codes, effects, choices."""
     return [t for t in TOKEN.findall(text) if not free(t) and not re.match(r"\[(v\d|name:|/?kw)", t)]
@@ -321,6 +338,7 @@ def problems(entry, en, terms):
         out.append("a code inside [kw:N]...[/kw]")
     if re.search(r"\[name:0\]\s*\[name:1\]", en):
         out.append("name order: write [name:1] [name:0]")
+    out += style(jp, en, plain)
     # only where the JP has conversions: elsewhere an English "100%" is plain text (guardian, printed by shot)
     if (fmt := [c[-1] for c in PRINTF.findall(jp)]) and fmt != [c[-1] for c in PRINTF.findall(en)]:
         out.append(f"printf conversions differ: JP {fmt} EN {[c[-1] for c in PRINTF.findall(en)]}")

@@ -71,6 +71,8 @@ def to_alias(text, table):
     pos = 0
     for alias, stored in table:
         at = text.find(stored, pos)
+        if at < 0 and alias.startswith("[v"):  # the English may name two keywords the other way round
+            at = text.find(stored)
         if at >= 0:
             text = text[:at] + alias + text[at + len(stored):]
             pos = at + len(alias)

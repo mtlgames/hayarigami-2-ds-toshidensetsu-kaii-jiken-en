@@ -75,7 +75,7 @@ def save_story(report, rows, name):
         for i in mine:
             if i in at:
                 text.append(f"{entries[at[i] - 1].strip()}\n{entries[at[i]].strip()}\n   NEW {rows[i]}\n")
-        said = re.search(r"### Assessment\s*\n+(.*)", part)
+        said = re.search(r"(?m)^#+ Assessment\s*\n+(.*)", part)
         print(f"{chapter}: {len(mine)} corrections; {said[1][:160] if said else 'NO ASSESSMENT'}")
     out = ROOT / "work/review" / f"delta_{name}.txt"
     out.write_text("\n".join(text) + "\n", encoding="utf-8", newline="\n")
