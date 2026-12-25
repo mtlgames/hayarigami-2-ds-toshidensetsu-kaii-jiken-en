@@ -22,7 +22,7 @@ def walk(d, start=None, end=None):
     """Yield ("cmd", offset, opcode, args) and ("text", offset, raw bytes).
 
     A command is FF, length (counting these 4 bytes), u16 opcode. Text is XORed Shift-JIS that runs to
-    the next FF (a command) or 00 (terminator/padding). Commands and text start on even offsets.
+    the next FF (a command) or 00 (terminator/padding). Commands and text start on multiples of 4.
     """
     if start is None:
         start = 8 + 8 * struct.unpack_from("<I", d, 4)[0]
@@ -31,20 +31,20 @@ def walk(d, start=None, end=None):
     while i < end:
         if d[i] == 0xFF:
             length = d[i + 1]
-            if length < 4 or length % 2 or i + length > len(d):
+            if length < 4 or i + length > len(d):
                 yield ("bad", i, bytes(d[i:i + 4]))
-                i += 2
+                i += 4
                 continue
             yield ("cmd", i, struct.unpack_from("<H", d, i + 2)[0], bytes(d[i + 4:i + length]))
-            i += length
+            i += (length + 3) // 4 * 4
         elif d[i] == 0:
-            i += 2 if i % 2 == 0 else 1
+            i += 1
         else:
             j = i
             while j < end and d[j] not in (0, 0xFF):
                 j += 1
             yield ("text", i, bytes(d[i:j]))
-            i = j + (j & 1)
+            i = (j + 3) // 4 * 4
 
 
 def main():

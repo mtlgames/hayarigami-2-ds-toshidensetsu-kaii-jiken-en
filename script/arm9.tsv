@@ -1,0 +1,172 @@
+id	box	jp	en	max
+arm9:69844	system	ファイルが読めません:%s		
+arm9:699b8	system	風海		
+arm9:699c0	system	純也		
+arm9:6a304	system	道明寺		
+arm9:6a30c	system	秋彦		
+arm9:6a314	system	風海		
+arm9:6a31c	system	純也		
+arm9:6b45c	system	はい		
+arm9:6b464	system	いいえ		
+arm9:6b46c	system	はい　いいえ		
+arm9:6b4e8	system	シナリオ選択中		
+arm9:6b908	system	入力を中止しますか？		
+arm9:6b920	system	これでよろしいですか？		
+arm9:6e254	system	　		
+arm9:6e264	system	終章		
+arm9:6e26c	system	序章		
+arm9:6e274	system	第零話		
+arm9:6e27c	system	第二話		
+arm9:6e284	system	人見編		
+arm9:6e28c	system	最終話		
+arm9:6e294	system	第一話		
+arm9:6e29c	system	小暮編		
+arm9:6e2a4	system	かごめ編		
+arm9:6e2b0	system	ゆうか編		
+arm9:6e364	system	データを読めませんでした。[n]電源を切って、カードを[n]差し込み直してください		
+arm9:6e3b0	system	セーブを実行しますか？		
+arm9:6e3c8	system	セーブ中です。[n]しばらくお待ちください。[n]		
+arm9:6e3f4	system	セーブしました[n]Ａボタンを押すか[n]画面をタッチして下さい		
+arm9:6e42c	system	データを書けませんでした。[n]電源を切って、カードを[n]差し込み直してください		
+arm9:6e478	system	プレイデータを削除しますか？		
+arm9:6e498	system	システムデータを削除しますか？		
+arm9:6e4b8	system	データを削除しました[n]Ａボタンを押すか[n]画面をタッチして下さい		
+arm9:6e4f8	system	１		
+arm9:6e4fc	system	新規作成		
+arm9:6e508	system	ＮＯ　ＤＡＴＡ		
+arm9:6e518	system	%s　%s		
+arm9:6e520	system	シナリオ選択		
+arm9:6e530	system	進行状況を記録します		
+arm9:6e548	system	タイトル画面に戻ります		
+arm9:6e560	system	主人公の名前を変更します		
+arm9:6e57c	system	セーブデータを削除します		
+arm9:6e598	system	推理ロジック画面に入ります		
+arm9:6e5b4	system	登録された単語を閲覧します		
+arm9:6e5d0	system	セーブしたところから遊べます		
+arm9:6e5f0	system	シナリオ選択画面に移動します		
+arm9:6e610	system	話の展開をツリー状で表示します		
+arm9:6e630	system	ゲームのプレイ環境を設定します		
+arm9:6e6c8	system	苗字の変更		
+arm9:6e6d4	system	風海		
+arm9:6e6dc	system	名前の変更		
+arm9:6e6e8	system	純也		
+arm9:6e6f4	system	[n]でよろしいですか？		
+arm9:6e708	system	シナリオ選択画面へ戻ります		
+arm9:6e724	system	タイトル画面へ戻ります		
+arm9:6e7a0	system	０		
+arm9:6e7a4	system	１		
+arm9:6e7a8	system	２		
+arm9:6e7ac	system	３		
+arm9:6e7b0	system	４		
+arm9:6e7b4	system	５		
+arm9:6e7b8	system	６		
+arm9:6e7bc	system	７		
+arm9:6e7c0	system	８		
+arm9:6e7c4	system	９		
+arm9:6e7c8	system	不明		
+arm9:6e7d0	system	未取得		
+arm9:6e860	system	隙間録に新しい		
+arm9:6e898	system	シナリオが追加されました		
+arm9:6e8b4	system	新しい音楽資料が追加されました		
+arm9:6e994	system	第二話㌻Ｂランク以上		
+arm9:6e9ac	system	第二話㌻Ａランク以上		
+arm9:6e9c4	system	第二話㌻Ｓランク以上		
+arm9:6e9dc	system	最終話㌻Ｄランク以上		
+arm9:6e9f4	system	最終話㌻Ｂランク以上		
+arm9:6ea0c	system	最終話㌻Ａランク以上		
+arm9:6ea24	system	第零話㌻Ｄランク以上		
+arm9:6ea3c	system	最終話㌻Ｓランク以上		
+arm9:6ea54	system	総合既読率８０％以上		
+arm9:6ea6c	system	第零話㌻Ｂランク以上		
+arm9:6ea84	system	総合既読率８５％以上		
+arm9:6ea9c	system	第零話㌻Ａランク以上		
+arm9:6eab4	system	総合既読率９０％以上		
+arm9:6eacc	system	総合既読率９５％以上		
+arm9:6eae4	system	第一話㌻Ｄランク以上		
+arm9:6eafc	system	第二話㌻Ｄランク以上		
+arm9:6eb14	system	第一話㌻Ｂランク以上		
+arm9:6eb2c	system	第一話㌻Ａランク以上		
+arm9:6eb44	system	第一話㌻Ｓランク以上		
+arm9:6eb5c	system	第零話㌻Ｓランク以上		
+arm9:6eb74	system	総合既読率１００％以上		
+arm9:6eb8c	system	第二話㌻既読率１００％		
+arm9:6eba4	system	最終話㌻既読率１００％		
+arm9:6ebbc	system	第零話㌻既読率１００％		
+arm9:6ebd4	system	第一話㌻既読率１００％		
+arm9:6ecac	system	退出してもよろしいですか？		
+arm9:6ecc8	system	　		
+arm9:6eccc	system	？？？		
+arm9:6ecd4	system	００		
+arm9:6ecdc	system	０		
+arm9:6ece0	system	／		
+arm9:6ece4	system	－		
+arm9:6ece8	system	：		
+arm9:6ecec	system	終章		
+arm9:6ecf4	system	第零話		
+arm9:6ecfc	system	羽黒薫		
+arm9:6ed04	system	第二話		
+arm9:6ed0c	system	人見編		
+arm9:6ed14	system	最終話		
+arm9:6ed1c	system	第一話		
+arm9:6ed24	system	小暮編		
+arm9:6ed2c	system	未取得		
+arm9:6ed34	system	初芝貴子		
+arm9:6ed40	system	落合圭三		
+arm9:6ed4c	system	霧崎水明		
+arm9:6ed58	system	ゆうか編		
+arm9:6ed64	system	青山正純		
+arm9:6ed70	system	御園雛子		
+arm9:6ed7c	system	風海純也		
+arm9:6ed88	system	かごめ編		
+arm9:6ed94	system	福岡篤文		
+arm9:6eda0	system	間宮ゆうか		
+arm9:6edac	system	小暮宗一郎		
+arm9:6edb8	system	加茂泉かごめ		
+arm9:6ee30	system	未取得		
+arm9:6ee40	system	純也		
+arm9:6ee48	system	風海		
+arm9:64178	sound_title	入境		19
+arm9:64190	sound_title	理		19
+arm9:641a8	sound_title	潜		19
+arm9:641c0	sound_title	静		19
+arm9:641d8	sound_title	流転		19
+arm9:641f0	sound_title	暗		19
+arm9:64208	sound_title	迫		19
+arm9:64220	sound_title	未		19
+arm9:64238	sound_title	捜		19
+arm9:64250	sound_title	逢		19
+arm9:64268	sound_title	悲		19
+arm9:64280	sound_title	哀		19
+arm9:64298	sound_title	常		19
+arm9:642b0	sound_title	陽		19
+arm9:642c8	sound_title	逢魔		19
+arm9:642e0	sound_title	緊		19
+arm9:642f8	sound_title	時		19
+arm9:64310	sound_title	深淵		19
+arm9:64328	sound_title	意		19
+arm9:64340	sound_title	聴いteハ逝ケなイ唄		19
+arm9:64358	sound_title	静謐		19
+arm9:64370	sound_title	喪失		19
+arm9:64388	sound_title	悲喜		19
+arm9:643a0	sound_title	死書		19
+arm9:643b8	sound_title	蠢		19
+arm9:643d0	sound_title	盛宴		19
+arm9:643e8	sound_title	始		19
+arm9:64400	sound_title	呪		19
+arm9:64418	sound_title	終焉		19
+arm9:644a8	sound_title	覗き		31
+arm9:644d0	sound_title	異動		31
+arm9:644f8	sound_title	カップル扮装		31
+arm9:64520	sound_title	血文字		31
+arm9:64548	sound_title	田井野くん		31
+arm9:64570	sound_title	ＩＣレコーダー		31
+arm9:64598	sound_title	作られた心霊写真		31
+arm9:645c0	sound_title	禁忌の島		31
+arm9:645e8	sound_title	虎穴に入らずんば		31
+arm9:64610	sound_title	伝言		31
+arm9:64638	sound_title	祖母の夢		31
+arm9:64660	sound_title	余韻		31
+arm9:64688	sound_title	彷徨う三人		31
+arm9:646b0	sound_title	小さなアドバイス		31
+arm9:646d8	sound_title	Ｂ事件		31
+arm9:64700	sound_title	新人の初仕事		31

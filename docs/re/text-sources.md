@@ -4,13 +4,35 @@
 
 | Source | Encoding | Holds | State |
 |---|---|---|---|
-| `dat/Logic.dat` (100,360 B unpacked) | XOR 0xFF SJIS, NUL-terminated, header of `(u32 id, u32 offset)` | logic diagram: character names, profiles, options (~19k chars) | decode verified, layout not |
-| `dat/OccultFile.dat` (191,856 B) | XOR 0xFF SJIS, zero-padded fixed fields | urban-legend encyclopedia (~83k chars) | decode verified, layout not |
-| `dat/Selecter.dat` (800 B) | XOR 0xFF SJIS, fixed records of 0x4C | chapter titles on the scenario select | decode verified |
-| `dat/keyword.dat` (18,966 B) | **plain** SJIS, fixed fields | keyword list | decode verified |
-| `arm9.bin` | **plain** SJIS, NUL-terminated | system prompts, menus and help lines, title names, unlock conditions, name-entry kanji table (about 0x64300-0x6EDC0 in the decompressed image) | decode verified |
-| `dat/*.tre`, `dat/story.did` | - | flow-chart data (`TRE1`) and story index: no Japanese strings found, plain or XORed | scan only |
+| `dat/Logic.dat` (100,360 B unpacked) | XOR 0xFF SJIS | logic diagrams: profiles and topic options (996 strings) | layout verified by rebuild + reparse |
+| `dat/OccultFile.dat` (191,856 B) | XOR 0xFF SJIS | urban-legend encyclopedia (200 entries) | layout verified by rebuild + reparse |
+| `dat/Selecter.dat` (800 B) | XOR 0xFF SJIS | chapter titles on the scenario select | verified roundtrip |
+| `dat/keyword.dat` (18,966 B) | **plain** SJIS | keyword list (432 words, 119 readings) | layout verified by rebuild + reparse |
+| `arm9.bin` | **plain** SJIS, NUL-terminated | system prompts, menus, default names, unlock conditions, sound-room titles (171 strings) | verified roundtrip |
+| `dat/*.tre`, `dat/story.did` | - | flow-chart data (`TRE1`) and story index: no Japanese strings, no script offsets | scan only |
 | `arm7.bin`, `sound/sound_data.sdat` | - | no text | scan only |
+
+Extractor: `tools/extract.py` -> `script/*.tsv`; parsers in `tools/textfmt.py`; checks in `tests/test_extract.py`
+(byte roundtrip, rebuild with longer strings, no Japanese left outside the extracted ranges).
+
+## Layouts
+
+- **Logic.dat**: u32 count (8), `(u32 id, u32 offset)` per section (one diagram each; the first two are identical).
+  Section: header, then records; **every non-zero u32 from section+0x10 to the first record is a record's absolute
+  offset**. Profile record: u16 id, u16 lines (4 or 5), that many NUL-ended strings, padded with 1-4 zeros to 4.
+  Topic record: u8 id, u8 slots, u16 0, slots of 0x30 bytes (u16 label id, 46-byte string). Other records are
+  diagram layout, no text. Which box draws which line is phase 5's.
+- **OccultFile.dat**: u32 count, `(u32 id, u32 offset)`. Record: u16 category, id, 1, body lines; 70-byte title;
+  14 bytes of other data; body lines NUL-ended; padded to 4.
+- **Selecter.dat**: u32 count, offsets; records of 0x4C: title 32 bytes, short title 16 bytes, other data.
+- **keyword.dat**: u32 count; per keyword 7 u32: (u16 id, u16 word bytes), word offset, category, (u16, u16 reading
+  bytes), reading offset, reading offset, flags. Strings NUL-ended, padded to 2. The last 412 bytes of the file
+  repeat the pool's end and nothing points at them.
+- **arm9**: strings reached by a 32-bit pointer in 0x69800-0x6F000, plus two tables with none (sound-room titles:
+  30 records of 24 bytes at 0x64178 with a 20-byte title, 16 of 40 bytes at 0x644A8 with a 32-byte title).
+  0x6B6B0-0x6E250 is the name-entry kana/kanji grid: data for the Japanese keyboard, not extracted (an English
+  name entry is engine work), except the two prompts stored inside it.
+  `tools/textfmt.py` only rewrites arm9 strings in their own slot; longer ones need relocation.
 
 ## Compression
 
@@ -31,7 +53,7 @@
 - The build keeps the dump's bytes for every blob whose unpacked content is unchanged.
 - Huffman and RLE graphics have no compressor yet (phase 7, if a redraw of one is re-imported in its own type).
 - Growing the **unpacked** arm9 is not solved: bytes appended to the image land after the autoload blocks, which
-  crt0 expects at fixed offsets. Text that outgrows its slot in arm9 needs another home (phase 4/5).
+  crt0 expects at fixed offsets. Text that outgrows its slot in arm9 needs another home (phase 5).
 
 ## Fonts (`g2d/font_*.NFTR`, verified by parsing; which screen uses which is a guess)
 
