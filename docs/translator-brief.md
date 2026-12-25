@@ -61,8 +61,15 @@ demands a glossary name that would read badly there, still use the name. Try one
 - A speech that runs over several messages opens with a quote in the first and closes in the last, as in the Japanese.
 - Clues are exact: times, numbers, left and right, who said what, colors, smells. Vague Japanese stays vague: 犯人, 人物,
   あの人, 相手 get no gender ("the culprit", "the figure", "they") unless the text has given one.
+- Clock times: "2 PM", "2:10 PM", "a little after 11 at night". Ages, counts under ten and floors in words, larger in digits.
 - Fix obvious typos of the Japanese silently and report them as `UNSURE`.
-- Repeated lines (letters, mails, catchphrases in the synopsis) use the fixed wording.
+- Clock times also go 12-hour in timelines, ranges and choices ("1:25 to 1:45 PM").
+- Quotes: 「」 is "...", 『』 is '...', speech over the phone and quoted letters too. ！？ and ？！ are both "!?".
+- Repeated lines (letters, mails, catchphrases in the synopsis) use the fixed wording. Before you word a letter, mail,
+  message on a wall or a line quoted from an earlier scene, grep `script/` and `work/tl/*.out.tsv` for its Japanese.
+- An ominous line with no subject or object (もう逃がさない) stays as open in English ("No getting away now").
+- Before a short reply (そう, いいえ, 何故そう思う) or a quoted promise, look at who asked what in the line before.
+- A guess of the narrator's (例えば, とか, かもしれない) stays a guess: "Say he had...", never a plain fact.
 
 ## Consistency
 Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and report it.

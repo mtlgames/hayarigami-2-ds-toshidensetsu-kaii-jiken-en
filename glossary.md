@@ -228,6 +228,18 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 推理ロジック | Deduction Logic | | game system | |
 | セルフ・クエスチョン | Self-Question | | game system | |
 | カリッジ・ポイント | Courage Point | | game system | |
+| 警察手帳 | police ID / police notebook | | police ID; "notebook" only for the pre-2002 kind | |
+| 警察庁 | National Police Agency | | not 警視庁, the Metropolitan Police | |
+| 本庁 | headquarters / HQ | | | |
+| 修復師 | restorer | | of paintings | |
+| 資料室 / 資料庫 | records room | | | |
+| 新聞受け | mail slot | | in a door | |
+| 郵便受け | mailbox | | | |
+| 共同トイレ | shared toilet / shared one | | Misora-so | |
+| プロファイリングチーム | Profiling Team | | | |
+| 樹海 | Sea of Trees | | at Mt. Fuji | |
+| 金縛り | sleep paralysis | | | |
+| 下橋ミキ | Miki Shimohashi | | | |
 | キーワードスロット | keyword slot | | Deduction Logic tutorial | |
 | 捜査評価 | investigation rating | | | |
 | 十字ボタン | +Control Pad | | with A Button, L Button | |
@@ -235,6 +247,26 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 鳥山石燕 | Toriyama Sekien | | Edo painter: surname first, as he is known in English | |
 | 狩野探幽 | Kano Tan'yu | | Edo painter, surname first | |
 | 円山応挙 | Maruyama Okyo | | Edo painter, surname first | |
+| 七福神 | Seven Lucky Gods | | | |
+| 無理心中 | murder-suicide | | | |
+| 管理人室 | manager's office / the office | | "building manager's office" the first time | |
+| 捜査本部 | task force | | | |
+| 重要参考人 | key witness / key suspect / person of interest | | "suspect" when the police mean to arrest him | |
+| 盗聴器 | bug / listening device / device | | | |
+| 都議会議員 | metropolitan assemblyman / Metropolitan Assembly / assemblyman | | Atsushi Miyamoto | |
+| 『悪霊退散』 | Evil Spirits Begone | | on a paper charm; 『退魔』 is Banish Demons | |
+| まだ見つからないの | Haven't you found it yet | | the dream girl's fixed line | |
+| 国体 | National Sports Festival | | | |
+| 模倣犯 | copycat / copying | | | |
+| 捜査二課 | Second Investigation Division | | | |
+| 作られた都市伝説 | The Manufactured Urban Legend | | Yuuka's chapter title | |
+| よみがえり | Revival / reviv / come back / came back / return / risen | | "Revival" as a title | |
+| クマの人形 | teddy bear | | Mai and Wakana's | |
+| 夢占い師 | dream diviner | | Mai | |
+| デカおじさん | Mister Big Cop | | Kogure's nickname; 怪人・ is "the Mysterious" | |
+| 警視正 | Senior Superintendent | | | |
+| 副支配人 | assistant manager | | the island hotel | |
+| 隠密捜査 | covert | | "covert investigation" | |
 | 隙間録 | Interludes | | the side-story menu | |
 | 音物保管室 | Sound Archive | | the sound room | |
 | 逢魔が刻 | hour of demons | | dusk | |

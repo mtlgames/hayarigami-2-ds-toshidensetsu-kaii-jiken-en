@@ -1,997 +1,997 @@
 id	box	jp	en	max
-logic:7a8	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n][n]		
-logic:7ec	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n]ごつい外見とは裏腹に、血や怪談が大の苦手。[n]そのくせ霊感は強い。		
-logic:870	logic_profile	春日雪乃（かすが・ゆきの）[n]旧姓・橘（たちばな）[n]高校時代の同級生で、ぼくの初恋の人。[n]		
-logic:8cc	logic_profile	春日雪乃（かすが・ゆきの）[n]旧姓・橘（たちばな）[n]高校時代の同級生で、ぼくの初恋の人。[n]夫を自殺で亡くす。		
-logic:93c	logic_profile	春日雪乃。[n]死んでしまった。[n][n]		
-logic:960	logic_profile	雪乃さんの隣人。[n]三雲荘２０１号室に住んでいる。[n][n]		
-logic:998	logic_profile	雪乃さんの隣人。[n]三雲荘２０１号室に住んでいる。[n]２０２号室に幽霊が出ると[n]信じているらしいが……？		
-logic:a00	logic_profile	賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。[n]科学捜査研究所プロファイリングチームに[n]所属。[n]一言では形容しがたい性格の持ち主のようだ。		
-logic:a8c	logic_profile	賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。科捜研のプロファイリングチームに[n]所属し、春日圭一の自殺事件を追っている。[n]性格に難あり。どうにもやりにくい相手だ。		
-logic:b30	logic_profile	犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n][n]		
-logic:b6c	logic_profile	犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を[n]持つ。		
-logic:bfc	logic_profile	春日さん。雪乃さんの夫。[n]自殺で死亡。[n][n]		
-logic:c2c	logic_profile	雪乃さんの夫。６月１日に自宅の[n]三雲荘２０２号室にて首吊り自殺。[n]銀座で画商をしていたが倒産。[n]		
-logic:c90	logic_profile	雪乃さんの夫。[n]三雲荘２０２号室にて首吊り自殺。[n]だが、その死には不審な点が見られる。[n]		
-logic:cec	logic_profile	雪乃の住むアパートの大家。[n][n][n]		
-logic:d10	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]突然の死を遂げる。[n]		
-logic:d54	logic_profile	雪乃のアパートの大家である古関の娘。[n][n][n]		
-logic:d84	logic_profile	雨月霜苑（うづき・そうえん）[n]戦前から戦後にかけて活動していた女流画家。[n]幽霊画、地獄絵図など変わったモチーフばか[n]りを描いていた。		
-logic:e0c	logic_profile	雨月霜苑（うづき・そうえん）[n]戦前から戦後にかけて活動していた女流画家。[n]この世に相当な怒りや恨みを抱いて、[n]２０２号室の絵を描いたようだ。		
-logic:e9c	logic_profile	今村浩二（いまむら・こうじ）[n]雪乃のアパートの隣人。[n][n]		
-logic:ed8	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]何か隠しているように見える。[n]		
-logic:f28	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]２０２号室の怪異を知りながらも[n]アパートの賃貸を続けていた。		
-logic:f94	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]具合が悪くなり、床に伏せている。[n]黒い女を見たらしい。		
-logic:ffc	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]具合が悪くなり、床に伏せている。[n]首筋に黒々とした痣。		
-logic:1064	logic_profile	古関和子（こぜき・かずこ）[n]三雲荘の大家の娘。[n]急に具合を悪くした母を心配している。[n]		
-logic:10c0	logic_profile	古関和子（こぜき・かずこ）[n]三雲荘の大家の娘。[n]突然の母の死に憔悴しきった様子。[n]		
-logic:1118	logic_profile	城崎豊（しろさき・ゆたか）[n]三雲荘２０２号室の元住人。[n]生活苦からくる餓死。[n]遺体の胃袋からは大量の新聞紙が検出された。		
-logic:1194	logic_profile	小野畑晶（おのはた・あきら）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年１１月１８日、[n]ガスによる無理心中で死亡。		
-logic:1208	logic_profile	小野畑昭江（おのはた・あきえ）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年１１月１８日、[n]ガスによる無理心中で死亡。		
-logic:127c	logic_profile	中上リツ子（なかがみ・りつこ）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年２月４日　失踪期間７年が[n]経過した為、失踪として認定される。		
-logic:1304	logic_profile	鬼哭寺の住職。[n]古くから鬼子母神を祭っている。[n]非公認事件記録あ－１１『㊨』でお世話に[n]なった。		
-logic:1368	logic_profile	鬼哭寺の住職。[n]古くから鬼子母神を祭っている。[n]非公認事件記録あ－１１『㊨』でお世話に[n]なった。[n]犬童警部と奇妙な縁があるらしい。		
-logic:2146	logic_topic	空欄のまま保留		45
-logic:2176	logic_topic	隣人は春日圭一をギャンブルに誘った		45
-logic:21a6	logic_topic	隣人は春日圭一を自殺に追い込んだ		45
-logic:21d6	logic_topic	春日圭一の幽霊の噂を知っていた		45
-logic:2206	logic_topic	隣人は圭一に噂を吹き込んだ		45
-logic:223a	logic_topic	空欄のまま保留		45
-logic:226a	logic_topic	雪乃は圭一を自殺へ追い込んだ		45
-logic:229a	logic_topic	雪乃は圭一に日本画を教えた		45
-logic:22ca	logic_topic	雪乃は黒闇天の力で圭一を呪い殺した		45
-logic:22fa	logic_topic	雪乃は圭一の死を願った		45
-logic:232a	logic_topic	雪乃は圭一を殺した		45
-logic:235e	logic_topic	空欄のまま保留		45
-logic:238e	logic_topic	圭一は雪乃にギャンブルを教えた		45
-logic:23be	logic_topic	圭一の初恋は雪乃だった		45
-logic:23ee	logic_topic	圭一は雪乃の為に御札を買った		45
-logic:241e	logic_topic	圭一は雪乃に女の絵を描かせた		45
-logic:244e	logic_topic	圭一は雪乃との無理心中を図った		45
-logic:247e	logic_topic	圭一は雪乃にＤＶをはたらいていた		45
-logic:24ae	logic_topic	圭一は雪乃に贋作を作らせていた		45
-logic:24e2	logic_topic	空欄のまま保留		45
-logic:2512	logic_topic	賀茂泉警部補は蕎麦アレルギーだ		45
-logic:2542	logic_topic	賀茂泉警部補は幽霊だ		45
-logic:2572	logic_topic	賀茂泉警部補は観測者だ		45
-logic:25a2	logic_topic	賀茂泉警部補はプロファイリングが得意だ		45
-logic:25d6	logic_topic	空欄のまま保留		45
-logic:2606	logic_topic	圭一の自殺に関して雪乃を疑っている		45
-logic:2636	logic_topic	雪乃が美術部であったことを疑っている		45
-logic:2666	logic_topic	雪乃は幽霊ではないかと疑っている		45
-logic:2696	logic_topic	雪乃が情報隠匿していると疑っている		45
-logic:26ca	logic_topic	空欄のまま保留		45
-logic:26fa	logic_topic	大家は雪乃のファンクラブ会員だった		45
-logic:272a	logic_topic	大家は雪乃の美術部の顧問だった		45
-logic:275a	logic_topic	大家は画廊の客だった		45
-logic:278a	logic_topic	大家は雪乃の隣の部屋に暮らしている		45
-logic:27ba	logic_topic	雪乃の部屋の過去のことを黙っていた		45
-logic:27ee	logic_topic	空欄のまま保留		45
-logic:281e	logic_topic	大家の家系は自殺者が多い		45
-logic:284e	logic_topic	大家は画廊を経営している		45
-logic:287e	logic_topic	大家の家系は貧血が多い		45
-logic:28ae	logic_topic	大家は雪乃のアパートを観測していた		45
-logic:28de	logic_topic	古関家はシュウ君を救いたかった		45
-logic:290e	logic_topic	古関家は全員心不全で亡くなった		45
-logic:293e	logic_topic	先天性の病気の孫で悩んでいた		45
-logic:296e	logic_topic	古関家はアパートが建て替えられずにいる		45
-logic:29a2	logic_topic	空欄のまま保留		45
-logic:29d2	logic_topic	雨月は雪乃に日本画を教えた		45
-logic:2a02	logic_topic	雨月は雪乃を画廊へ誘った		45
-logic:2a32	logic_topic	雨月は雪乃のアパートで女の絵を描いた		45
-logic:2a62	logic_topic	雨月は雪乃に呪いをかけた		45
-logic:2a96	logic_topic	空欄のまま保留		45
-logic:2ac6	logic_topic	警部はギャンブルが大好きだ		45
-logic:2af6	logic_topic	警部は日本画が大好きだ		45
-logic:2b26	logic_topic	警部は御札を持っている		45
-logic:2b56	logic_topic	警部は呪いをかけれる		45
-logic:2b86	logic_topic	警部はぼくに貧乏神をなすりつけた		45
-logic:2bb6	logic_topic	警部はぼくに死神をなすりつけた		45
-logic:2bea	logic_topic	空欄のまま保留		45
-logic:2c1a	logic_topic	二人は美術部で出会った		45
-logic:2c4a	logic_topic	二人は柔道部で出会った		45
-logic:2c7a	logic_topic	二人は画廊を経営していた		45
-logic:2caa	logic_topic	二人は雨月霜苑のファンだった		45
-logic:2cda	logic_topic	二人は２０２号室で出会った		45
-logic:2d0e	logic_topic	空欄のまま保留		45
-logic:2d3e	logic_topic	とあるアイドルのファンクラブ会員だった		45
-logic:2d6e	logic_topic	小暮さんは学生時代、美術部だった		45
-logic:2d9e	logic_topic	小暮さんは学生時代、柔道部だった		45
-logic:2dce	logic_topic	小暮さんは貧血気味だ		45
-logic:2dfe	logic_topic	小暮さんは恋人募集中だ		45
-logic:2e2e	logic_topic	小暮さんは血液が苦手だ		45
-logic:2e62	logic_topic	空欄のまま保留		45
-logic:2e92	logic_topic	霜苑は呪いを込めて描いた		45
-logic:2ec2	logic_topic	霜苑は巴の死から、この絵を描いた		45
-logic:2ef2	logic_topic	霜苑は血液を使ってこの絵を描いた		45
-logic:2f22	logic_topic	霜苑は自分の魂をこの絵に込めた		45
-logic:2f56	logic_topic	空欄のまま保留		45
-logic:2f86	logic_topic	黒闇天をモチーフに描かれた絵		45
-logic:2fb6	logic_topic	吉祥天をモチーフに描かれた絵		45
-logic:2fe6	logic_topic	貧乏神をモチーフに描かれた絵		45
-logic:3016	logic_topic	黒い女というタイトルの絵		45
-logic:3046	logic_topic	死神をモチーフに描かれた絵		45
-logic:3076	logic_topic	巴をモチーフに描かれた絵		45
-logic:30aa	logic_topic	空欄のまま保留		45
-logic:30da	logic_topic	女の絵が住人をギャンブルに走らせた		45
-logic:310a	logic_topic	女の絵が住人を自殺に追い込んだ		45
-logic:313a	logic_topic	女の絵が住人に呪いをかけた		45
-logic:316a	logic_topic	女の絵が住人を心不全にした		45
-logic:319a	logic_topic	女の絵が住人を餓死に追い込んだ		45
-logic:31ca	logic_topic	女の絵が住人を失踪させた		45
-logic:31fa	logic_topic	女の絵によって住人は無理心中した		45
-logic:322a	logic_topic	女の絵から出る毒素に住人はやられた		45
-logic:325a	logic_topic	女の絵は住人の願いをかなえた		45
-logic:328e	logic_topic	空欄のまま保留		45
-logic:32be	logic_topic	御札は住職が作ったものだった		45
-logic:32ee	logic_topic	住職は御札の贋作を売っている		45
-logic:331e	logic_topic	住職は鬼哭寺を私物化している		45
-logic:3352	logic_topic	空欄のまま保留		45
-logic:3382	logic_topic	警部補は圭一に恋をしてしまった		45
-logic:33b2	logic_topic	警部補は画廊経営に興味があった		45
-logic:33e2	logic_topic	警部補は圭一が失踪したと考えている		45
-logic:3412	logic_topic	警部補は贋作の捜査をしていた		45
-logic:3c70	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n][n]		
-logic:3cb4	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n]ごつい外見とは裏腹に、血や怪談が大の苦手。[n]そのくせ霊感は強い。		
-logic:3d38	logic_profile	春日雪乃（かすが・ゆきの）[n]旧姓・橘（たちばな）[n]高校時代の同級生で、ぼくの初恋の人。[n]		
-logic:3d94	logic_profile	春日雪乃（かすが・ゆきの）[n]旧姓・橘（たちばな）[n]高校時代の同級生で、ぼくの初恋の人。[n]夫を自殺で亡くす。		
-logic:3e04	logic_profile	春日雪乃。[n]死んでしまった。[n][n]		
-logic:3e28	logic_profile	雪乃さんの隣人。[n]三雲荘２０１号室に住んでいる。[n][n]		
-logic:3e60	logic_profile	雪乃さんの隣人。[n]三雲荘２０１号室に住んでいる。[n]２０２号室に幽霊が出ると[n]信じているらしいが……？		
-logic:3ec8	logic_profile	賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。[n]科学捜査研究所プロファイリングチームに[n]所属。[n]一言では形容しがたい性格の持ち主のようだ。		
-logic:3f54	logic_profile	賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。科捜研のプロファイリングチームに[n]所属し、春日圭一の自殺事件を追っている。[n]性格に難あり。どうにもやりにくい相手だ。		
-logic:3ff8	logic_profile	犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n][n]		
-logic:4034	logic_profile	犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を[n]持つ。		
-logic:40c4	logic_profile	春日さん。雪乃さんの夫。[n]自殺で死亡。[n][n]		
-logic:40f4	logic_profile	雪乃さんの夫。６月１日に自宅の[n]三雲荘２０２号室にて首吊り自殺。[n]銀座で画商をしていたが倒産。[n]		
-logic:4158	logic_profile	雪乃さんの夫。[n]三雲荘２０２号室にて首吊り自殺。[n]だが、その死には不審な点が見られる。[n]		
-logic:41b4	logic_profile	雪乃の住むアパートの大家。[n][n][n]		
-logic:41d8	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]突然の死を遂げる。[n]		
-logic:421c	logic_profile	雪乃のアパートの大家である古関の娘。[n][n][n]		
-logic:424c	logic_profile	雨月霜苑（うづき・そうえん）[n]戦前から戦後にかけて活動していた女流画家。[n]幽霊画、地獄絵図など変わったモチーフばか[n]りを描いていた。		
-logic:42d4	logic_profile	雨月霜苑（うづき・そうえん）[n]戦前から戦後にかけて活動していた女流画家。[n]この世に相当な怒りや恨みを抱いて、[n]２０２号室の絵を描いたようだ。		
-logic:4364	logic_profile	今村浩二（いまむら・こうじ）[n]雪乃のアパートの隣人。[n][n]		
-logic:43a0	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]何か隠しているように見える。[n]		
-logic:43f0	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]２０２号室の怪異を知りながらも[n]アパートの賃貸を続けていた。		
-logic:445c	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]具合が悪くなり、床に伏せている。[n]黒い女を見たらしい。		
-logic:44c4	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]具合が悪くなり、床に伏せている。[n]首筋に黒々とした痣。		
-logic:452c	logic_profile	古関和子（こぜき・かずこ）[n]三雲荘の大家の娘。[n]急に具合を悪くした母を心配している。[n]		
-logic:4588	logic_profile	古関和子（こぜき・かずこ）[n]三雲荘の大家の娘。[n]突然の母の死に憔悴しきった様子。[n]		
-logic:45e0	logic_profile	城崎豊（しろさき・ゆたか）[n]三雲荘２０２号室の元住人。[n]生活苦からくる餓死。[n]遺体の胃袋からは大量の新聞紙が検出された。		
-logic:465c	logic_profile	小野畑晶（おのはた・あきら）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年１１月１８日、[n]ガスによる無理心中で死亡。		
-logic:46d0	logic_profile	小野畑昭江（おのはた・あきえ）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年１１月１８日、[n]ガスによる無理心中で死亡。		
-logic:4744	logic_profile	中上リツ子（なかがみ・りつこ）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年２月４日　失踪期間７年が[n]経過した為、失踪として認定される。		
-logic:47cc	logic_profile	鬼哭寺の住職。[n]古くから鬼子母神を祭っている。[n]非公認事件記録あ－１１『㊨』でお世話に[n]なった。		
-logic:4830	logic_profile	鬼哭寺の住職。[n]古くから鬼子母神を祭っている。[n]非公認事件記録あ－１１『㊨』でお世話に[n]なった。[n]犬童警部と奇妙な縁があるらしい。		
-logic:560e	logic_topic	空欄のまま保留		45
-logic:563e	logic_topic	隣人は春日圭一をギャンブルに誘った		45
-logic:566e	logic_topic	隣人は春日圭一を自殺に追い込んだ		45
-logic:569e	logic_topic	春日圭一の幽霊の噂を知っていた		45
-logic:56ce	logic_topic	隣人は圭一に噂を吹き込んだ		45
-logic:5702	logic_topic	空欄のまま保留		45
-logic:5732	logic_topic	雪乃は圭一を自殺へ追い込んだ		45
-logic:5762	logic_topic	雪乃は圭一に日本画を教えた		45
-logic:5792	logic_topic	雪乃は黒闇天の力で圭一を呪い殺した		45
-logic:57c2	logic_topic	雪乃は圭一の死を願った		45
-logic:57f2	logic_topic	雪乃は圭一を殺した		45
-logic:5826	logic_topic	空欄のまま保留		45
-logic:5856	logic_topic	圭一は雪乃にギャンブルを教えた		45
-logic:5886	logic_topic	圭一の初恋は雪乃だった		45
-logic:58b6	logic_topic	圭一は雪乃の為に御札を買った		45
-logic:58e6	logic_topic	圭一は雪乃に女の絵を描かせた		45
-logic:5916	logic_topic	圭一は雪乃との無理心中を図った		45
-logic:5946	logic_topic	圭一は雪乃にＤＶをはたらいていた		45
-logic:5976	logic_topic	圭一は雪乃に贋作を作らせていた		45
-logic:59aa	logic_topic	空欄のまま保留		45
-logic:59da	logic_topic	賀茂泉警部補は蕎麦アレルギーだ		45
-logic:5a0a	logic_topic	賀茂泉警部補は幽霊だ		45
-logic:5a3a	logic_topic	賀茂泉警部補は観測者だ		45
-logic:5a6a	logic_topic	賀茂泉警部補はプロファイリングが得意だ		45
-logic:5a9e	logic_topic	空欄のまま保留		45
-logic:5ace	logic_topic	圭一の自殺に関して雪乃を疑っている		45
-logic:5afe	logic_topic	雪乃が美術部であったことを疑っている		45
-logic:5b2e	logic_topic	雪乃は幽霊ではないかと疑っている		45
-logic:5b5e	logic_topic	雪乃が情報隠匿していると疑っている		45
-logic:5b92	logic_topic	空欄のまま保留		45
-logic:5bc2	logic_topic	大家は雪乃のファンクラブ会員だった		45
-logic:5bf2	logic_topic	大家は雪乃の美術部の顧問だった		45
-logic:5c22	logic_topic	大家は画廊の客だった		45
-logic:5c52	logic_topic	大家は雪乃の隣の部屋に暮らしている		45
-logic:5c82	logic_topic	雪乃の部屋の過去のことを黙っていた		45
-logic:5cb6	logic_topic	空欄のまま保留		45
-logic:5ce6	logic_topic	大家の家系は自殺者が多い		45
-logic:5d16	logic_topic	大家は画廊を経営している		45
-logic:5d46	logic_topic	大家の家系は貧血が多い		45
-logic:5d76	logic_topic	大家は雪乃のアパートを観測していた		45
-logic:5da6	logic_topic	古関家はシュウ君を救いたかった		45
-logic:5dd6	logic_topic	古関家は全員心不全で亡くなった		45
-logic:5e06	logic_topic	先天性の病気の孫で悩んでいた		45
-logic:5e36	logic_topic	古関家はアパートが建て替えられずにいる		45
-logic:5e6a	logic_topic	空欄のまま保留		45
-logic:5e9a	logic_topic	雨月は雪乃に日本画を教えた		45
-logic:5eca	logic_topic	雨月は雪乃を画廊へ誘った		45
-logic:5efa	logic_topic	雨月は雪乃のアパートで女の絵を描いた		45
-logic:5f2a	logic_topic	雨月は雪乃に呪いをかけた		45
-logic:5f5e	logic_topic	空欄のまま保留		45
-logic:5f8e	logic_topic	警部はギャンブルが大好きだ		45
-logic:5fbe	logic_topic	警部は日本画が大好きだ		45
-logic:5fee	logic_topic	警部は御札を持っている		45
-logic:601e	logic_topic	警部は呪いをかけれる		45
-logic:604e	logic_topic	警部はぼくに貧乏神をなすりつけた		45
-logic:607e	logic_topic	警部はぼくに死神をなすりつけた		45
-logic:60b2	logic_topic	空欄のまま保留		45
-logic:60e2	logic_topic	二人は美術部で出会った		45
-logic:6112	logic_topic	二人は柔道部で出会った		45
-logic:6142	logic_topic	二人は画廊を経営していた		45
-logic:6172	logic_topic	二人は雨月霜苑のファンだった		45
-logic:61a2	logic_topic	二人は２０２号室で出会った		45
-logic:61d6	logic_topic	空欄のまま保留		45
-logic:6206	logic_topic	とあるアイドルのファンクラブ会員だった		45
-logic:6236	logic_topic	小暮さんは学生時代、美術部だった		45
-logic:6266	logic_topic	小暮さんは学生時代、柔道部だった		45
-logic:6296	logic_topic	小暮さんは貧血気味だ		45
-logic:62c6	logic_topic	小暮さんは恋人募集中だ		45
-logic:62f6	logic_topic	小暮さんは血液が苦手だ		45
-logic:632a	logic_topic	空欄のまま保留		45
-logic:635a	logic_topic	霜苑は呪いを込めて描いた		45
-logic:638a	logic_topic	霜苑は巴の死から、この絵を描いた		45
-logic:63ba	logic_topic	霜苑は血液を使ってこの絵を描いた		45
-logic:63ea	logic_topic	霜苑は自分の魂をこの絵に込めた		45
-logic:641e	logic_topic	空欄のまま保留		45
-logic:644e	logic_topic	黒闇天をモチーフに描かれた絵		45
-logic:647e	logic_topic	吉祥天をモチーフに描かれた絵		45
-logic:64ae	logic_topic	貧乏神をモチーフに描かれた絵		45
-logic:64de	logic_topic	黒い女というタイトルの絵		45
-logic:650e	logic_topic	死神をモチーフに描かれた絵		45
-logic:653e	logic_topic	巴をモチーフに描かれた絵		45
-logic:6572	logic_topic	空欄のまま保留		45
-logic:65a2	logic_topic	女の絵が住人をギャンブルに走らせた		45
-logic:65d2	logic_topic	女の絵が住人を自殺に追い込んだ		45
-logic:6602	logic_topic	女の絵が住人に呪いをかけた		45
-logic:6632	logic_topic	女の絵が住人を心不全にした		45
-logic:6662	logic_topic	女の絵が住人を餓死に追い込んだ		45
-logic:6692	logic_topic	女の絵が住人を失踪させた		45
-logic:66c2	logic_topic	女の絵によって住人は無理心中した		45
-logic:66f2	logic_topic	女の絵から出る毒素に住人はやられた		45
-logic:6722	logic_topic	女の絵は住人の願いをかなえた		45
-logic:6756	logic_topic	空欄のまま保留		45
-logic:6786	logic_topic	御札は住職が作ったものだった		45
-logic:67b6	logic_topic	住職は御札の贋作を売っている		45
-logic:67e6	logic_topic	住職は鬼哭寺を私物化している		45
-logic:681a	logic_topic	空欄のまま保留		45
-logic:684a	logic_topic	警部補は圭一に恋をしてしまった		45
-logic:687a	logic_topic	警部補は画廊経営に興味があった		45
-logic:68aa	logic_topic	警部補は圭一が失踪したと考えている		45
-logic:68da	logic_topic	警部補は贋作の捜査をしていた		45
-logic:731c	logic_profile	宮本舞（みやもと・まい）[n]ストーカー被害に遭っている女性。[n]庁内をたらい回しにされているところを[n]賀茂泉警部補が連れてきた。		
-logic:739c	logic_profile	宮本舞（みやもと・まい）[n]ストーカー被害に遭っている女性。[n]占い師。夢の中で見たストーカーに[n]狙われていると言うが……。		
-logic:7418	logic_profile	宮本舞（みやもと・まい）[n]ストーカー被害に遭っている女性。[n]ＪＯＦ事件の唯一の目撃者であり、[n]夢の中で見たストーカーに狙われている。		
-logic:74a0	logic_profile	宮本舞（みやもと・まい）[n]ストーカー被害に遭っている女性。[n]ＪＯＦ事件の唯一の目撃者。本人は夢の中で[n]見たストーカーに狙われていると言うが……。		
-logic:7534	logic_profile	宮本篤（みやもと・あつし）[n]都議会議員。宮本舞の父親。[n]威圧的で、警察が娘の周囲をうろつくのを[n]嫌っている。国政に打って出る予定らしい。		
-logic:75c0	logic_profile	宮本篤（みやもと・あつし）[n]死亡。[n][n]		
-logic:75ec	logic_profile	曽我若菜（そが・わかな）[n]舞さんは本当は若菜さんだったのだ。[n][n]		
-logic:7630	logic_profile	曽我哲治（そが・てつじ）[n]宮本舞が住むマンションの管理人。[n]亡くなった奥さんは宮本舞の母と双子の姉妹。[n]宮本舞の実の叔父にあたる。		
-logic:76b8	logic_profile	曽我哲治（そが・てつじ）[n]宮本舞の叔父で、マンションの管理人。[n]ＪＯＦ事件で娘の若菜を失っており、[n]舞を実の娘のように可愛がっている。		
-logic:7744	logic_profile	曽我哲治（そが・てつじ）[n]死亡。[n][n]		
-logic:776c	logic_profile	草壁太一（くさかべ・たいち）[n]宮本舞の幼馴染み。[n]幼い頃に引っ越したきりになっていたが、[n]３ヶ月前に帰国した。		
-logic:77e0	logic_profile	草壁太一（くさかべ・たいち）[n]宮本舞の幼馴染み。初恋の相手である舞に[n]心を寄せている。幼い頃に引っ越したきりに[n]なっていたが、３ヶ月前に帰国した。[n]元・左利き。		
-logic:7884	logic_profile	草壁太一（くさかべ・たいち）[n]死亡。[n][n]		
-logic:78b0	logic_profile	野上和志（のがみ・かずし）[n]占い師の宮本舞にしつこく付きまとう人物。[n]彼がストーカーなのか……？[n]		
-logic:7918	logic_profile	野上和志（のがみ・かずし）[n]占い師の宮本舞にしつこく付きまとう人物。[n]元刑事で、ＪＯＦ事件を追っていた。[n]		
-logic:7988	logic_profile	野上和志（のがみ・かずし）[n]占い師の宮本舞にしつこく付きまとっていた[n]人物。元刑事で、ＪＯＦ事件を追っていた。[n]自宅アパートにて無残な最期を遂げる。		
-logic:7a20	logic_profile	ＪＯＦ事件で目撃されたと言われる[n]黒いレインコートの人物。[n][n]		
-logic:7a64	logic_profile	アーミーナイフで、ぼくらに襲いかかってき[n]た人物。[n]『これいじょう　みやもとまいに　ちかづく[n]な』と書いた紙を残していった。[n]		
-logic:7ae4	logic_profile	アーミーナイフで、ぼくらに襲いかかってき[n]た人物。[n]『これいじょう　みやもとまいに　ちかづく[n]な』と書いた紙を残していった。左利き。[n]		
-logic:7b6c	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n]ごつい外見とは裏腹に、血や怪談が大の苦手。[n]そのくせ霊感は強い。		
-logic:7bf0	logic_profile	賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。編纂室のメンバーとして配属される。[n]プロファイラーとしての能力以外にも多彩な[n]才能を持つが、性格に大いに難あり。		
-logic:7c90	logic_profile	間宮ゆうか（まみや・ゆうか）[n]須未乃大学の学生で、霧崎の教え子。[n]自称・オカルトジャーナリスト。[n]何かと編纂室の事件に首を突っ込みたがる。		
-logic:7d20	logic_profile	霧崎水明（きりさき・すいめい）[n]須未乃大学で講師を務める民俗学者。[n]ぼくの義理の兄。怪異事件の捜査では[n]貴重な知識・情報を提供してくれる。		
-logic:7db0	logic_profile	式部人見（しきぶ・ひとみ）[n]鴨根大学付属病院の監察医にして、同大学の[n]助教授として教鞭をとっている。法医学の[n]プロフェッショナルで、彼女の意見は[n]捜査方針の決定に欠かせない。		
-logic:7e60	logic_profile	犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を[n]持つ。		
-logic:7ef0	logic_profile	道明寺秋彦（どうみょうじ・あきひこ）[n]あ－１１号『㊨』事件で、情報提供してくれ[n]た捜査一課の刑事。だが、実際にはそのよう[n]な刑事は存在せず、正体は謎に包まれている。		
-logic:7f98	logic_profile	宮本舞（みやもと・まい）[n]実は彼女が宮本舞さんだったのだ。[n][n]		
-logic:7fdc	logic_profile	曽我若菜（そが・わかな）[n]曽我哲治の娘で宮本舞の従姉妹。[n]何者かに殺されたらしい。[n]		
-logic:8034	logic_profile	曽我若菜（そが・わかな）[n]曽我哲治の娘で宮本舞の従姉妹。[n]１０年前、ＪＯＦ事件で殺された[n]最後の犠牲者。		
-logic:8d6a	logic_topic	空欄のまま保留		45
-logic:8d9a	logic_topic	二人は親子の関係にある		45
-logic:8dca	logic_topic	二人は叔父と姪の関係にある		45
-logic:8dfa	logic_topic	彼女は曽我さんに殺された		45
-logic:8e2e	logic_topic	空欄のまま保留		45
-logic:8e5e	logic_topic	曽我さんは舞さんを心配しすぎる		45
-logic:8e8e	logic_topic	曽我さんは舞さんの夢占いに反対している		45
-logic:8ebe	logic_topic	二人は親子の関係にある		45
-logic:8eee	logic_topic	曽我さんは舞さんを監視している		45
-logic:8f1e	logic_topic	二人は叔父と姪の関係にある		45
-logic:8f52	logic_topic	空欄のまま保留		45
-logic:8f82	logic_topic	二人は親子の関係にある		45
-logic:8fb2	logic_topic	二人は叔父と姪の関係にある		45
-logic:8fe2	logic_topic	曽我さんは舞さんの仕事の客だった		45
-logic:9012	logic_topic	舞さんは曽我さんのせいで記憶を失った		45
-logic:9042	logic_topic	舞さんは曽我さんを監視していた		45
-logic:9076	logic_topic	空欄のまま保留		45
-logic:90a6	logic_topic	二人は予知夢で繋がっている		45
-logic:90d6	logic_topic	二人は夢占いで繋がっている		45
-logic:9106	logic_topic	二人は双子の関係にある		45
-logic:9136	logic_topic	二人は幼馴染みの関係にある		45
-logic:9166	logic_topic	二人は従姉妹の関係にある		45
-logic:9196	logic_topic	舞さんは若菜さんに憑依されている		45
-logic:91c6	logic_topic	舞さんは若菜さんと入れ替わっている		45
-logic:91f6	logic_topic	舞さんは人格を自作自演している		45
-logic:922a	logic_topic	空欄のまま保留		45
-logic:925a	logic_topic	宮本篤は心配性だ		45
-logic:928a	logic_topic	宮本篤は夢占い師だ		45
-logic:92ba	logic_topic	宮本篤はマンションの管理人をしている		45
-logic:92ea	logic_topic	宮本篤は地元の名士だ		45
-logic:931a	logic_topic	宮本篤は都議会議員		45
-logic:934a	logic_topic	宮本篤は元刑事だ。		45
-logic:937a	logic_topic	宮本篤は選挙に出る予定だ		45
-logic:93ae	logic_topic	空欄のまま保留		45
-logic:93de	logic_topic	二人は親子の関係にある		45
-logic:940e	logic_topic	二人はスキャンダルを恐れている		45
-logic:943e	logic_topic	舞さんを盗聴したのは宮本篤だ		45
-logic:946e	logic_topic	二人はテニスで世界一を目指していた		45
-logic:949e	logic_topic	二人は叔父と姪の関係にある		45
-logic:94d2	logic_topic	空欄のまま保留		45
-logic:9502	logic_topic	野上さんは曽我さんの予知夢を見た		45
-logic:9532	logic_topic	野上さんは曽我さんをストーキングした		45
-logic:9562	logic_topic	曽我さんのスキャンダルが欲しかった		45
-logic:9592	logic_topic	野上さんは曽我さんの何かを見てしまった		45
-logic:95c2	logic_topic	野上さんは曽我さんを監視していた		45
-logic:95f6	logic_topic	空欄のまま保留		45
-logic:9626	logic_topic	黒いレインコートは野上さんに恋していた		45
-logic:9656	logic_topic	黒いレインコートは野上さんに憑依した		45
-logic:9686	logic_topic	黒いレインコートは野上さんを監視していた		45
-logic:96b6	logic_topic	黒いレインコートは野上さんに圧力をかけた		45
-logic:96e6	logic_topic	黒いレインコートは野上さんに興味は無い		45
-logic:9716	logic_topic	黒いレインコートは野上さんを殺害した		45
-logic:974a	logic_topic	空欄のまま保留		45
-logic:977a	logic_topic	草壁さんは舞さんを心配していた		45
-logic:97aa	logic_topic	草壁さんは舞さんに手紙を送っていた		45
-logic:97da	logic_topic	草壁さんは舞さんの独り暮らしを#サポートする		45
-logic:980a	logic_topic	草壁さんは舞さんをストーキングしていた		45
-logic:983a	logic_topic	二人は幼馴染みだ		45
-logic:986a	logic_topic	二人は友人以上恋人未満といったところ		45
-logic:989a	logic_topic	二人は恋心を抱いている		45
-logic:98ca	logic_topic	二人は実はお互いに関心が無い		45
-logic:98fe	logic_topic	空欄のまま保留		45
-logic:992e	logic_topic	事件のせいで舞さんは血液恐怖症になった		45
-logic:995e	logic_topic	舞さんは夢占いでＪＯＦ事件を知った		45
-logic:998e	logic_topic	ＪＯＦ事件は舞さんの狂言だ		45
-logic:99be	logic_topic	舞さんがＪＯＦ事件を目撃したというのは嘘		45
-logic:99ee	logic_topic	舞さんはＪＯＦ事件の一部を目撃した		45
-logic:9a1e	logic_topic	ＪＯＦ事件後、テニスをしなくなった		45
-logic:9a4e	logic_topic	舞さんはＪＯＦ事件の犯人を知っている		45
-logic:9a82	logic_topic	空欄のまま保留		45
-logic:9ab2	logic_topic	野上はＪＯＦ事件の予知夢を見た		45
-logic:9ae2	logic_topic	野上はＪＯＦ事件と夢占いを関連付けた		45
-logic:9b12	logic_topic	野上はＪＯＦ事件を狂言だと思っていた		45
-logic:9b42	logic_topic	野上はＪＯＦ事件を目撃した		45
-logic:9b72	logic_topic	野上はＪＯＦ事件の捜査を中断していた		45
-logic:9ba2	logic_topic	野上はＪＯＦ事件の時効を待っている		45
-logic:9bd2	logic_topic	野上は元刑事だ		45
-logic:9c02	logic_topic	刑事を辞めてまでＪＯＦ事件に固執した		45
-logic:9c36	logic_topic	空欄のまま保留		45
-logic:9c66	logic_topic	黒いレインコートの正体は舞さんだ		45
-logic:9c96	logic_topic	黒いレインコートの正体は曽我さんだ		45
-logic:9cc6	logic_topic	黒いレインコートの正体は宮本さんだ		45
-logic:9cf6	logic_topic	黒いレインコートの正体は草壁さんだ		45
-logic:9d26	logic_topic	黒いレインコートの正体は若菜さんだ		45
-logic:9d5a	logic_topic	空欄のまま保留		45
-logic:9d8a	logic_topic	黒いレインコートはＪＯＦ事件の目撃者だ		45
-logic:9dba	logic_topic	黒いレインコートはＪＯＦ事件を#監視していた		45
-logic:9dea	logic_topic	黒いレインコートはＪＯＦ事件をもみ消した		45
-logic:9e1a	logic_topic	黒いレインコートはＪＯＦ事件に興味が無い		45
-logic:9e4a	logic_topic	黒いレインコートはＪＯＦ事件の犯人だ		45
-logic:9e7e	logic_topic	空欄のまま保留		45
-logic:9eae	logic_topic	野上は彼女に対して心配性だった		45
-logic:9ede	logic_topic	野上は彼女に手紙を送った		45
-logic:9f0e	logic_topic	彼女の部屋に血文字を書いたのは野上だ		45
-logic:9f3e	logic_topic	野上は彼女のストーカーだ		45
-logic:9f6e	logic_topic	野上は彼女に夢占いを頼んだ		45
-logic:9f9e	logic_topic	野上は彼女のスキャンダルを追っていた		45
-logic:9fce	logic_topic	野上は彼女に脅迫状を送った		45
-logic:9ffe	logic_topic	野上は彼女を盗聴していた		45
-logic:a02e	logic_topic	野上は彼女の部屋に御札を貼った		45
-logic:a05e	logic_topic	野上は彼女を記憶喪失だと思っていた		45
-logic:a092	logic_topic	空欄のまま保留		45
-logic:a0c2	logic_topic	黒いレインコートの人物は実は道明寺		45
-logic:a0f2	logic_topic	道明寺は正体不明としか言いようが無い		45
-logic:a122	logic_topic	道明寺も監視しているのかもしれない		45
-logic:a152	logic_topic	道明寺の中身は入れ替わっている		45
-logic:a182	logic_topic	犯人は道明寺		45
-logic:a1b6	logic_topic	空欄のまま保留		45
-logic:a1e6	logic_topic	二人は友人以上恋人未満？		45
-logic:a216	logic_topic	二人とも演技性人格障害の疑いがある		45
-logic:a246	logic_topic	二人はプレッシャーをかけあっている		45
-logic:a27a	logic_topic	空欄のまま保留		45
-logic:a2aa	logic_topic	警部補は小暮さんが心配でたまらない		45
-logic:a2da	logic_topic	警部補は小暮さんをビクビクさせるのが趣味		45
-logic:a30a	logic_topic	警部補は小動物を#見るかのように・・・・・・		45
-logic:a33a	logic_topic	警部補は小暮さんをストーキングしている		45
-logic:a36a	logic_topic	小暮さんは警部補のペットだ		45
-logic:a39a	logic_topic	警部補は小暮さんを監視している		45
-logic:a3ca	logic_topic	警部補は小暮さんに関心が無い		45
-logic:a3fe	logic_topic	空欄のまま保留		45
-logic:a42e	logic_topic	草壁さんは彼女を心配していた		45
-logic:a45e	logic_topic	草壁さんは彼女に手紙を送っていた		45
-logic:a48e	logic_topic	草壁さんは彼女の独り暮らしをサポートする		45
-logic:a4be	logic_topic	草壁さんは彼女をストーキングしていた		45
-logic:a4ee	logic_topic	二人は幼馴染みだ		45
-logic:a51e	logic_topic	二人は友達以上恋人未満といったとこ		45
-logic:a54e	logic_topic	二人は恋心を抱いている		45
-logic:a57e	logic_topic	二人は実はお互いに関心が無い		45
-logic:a5b2	logic_topic	空欄のまま保留		45
-logic:a5e2	logic_topic	二人は親子の関係にある		45
-logic:a612	logic_topic	二人は叔父と姪の関係にある		45
-logic:a642	logic_topic	曽我さんは彼女の仕事の客だった		45
-logic:a672	logic_topic	彼女は曽我さんのせいで記憶を失った		45
-logic:a6a2	logic_topic	彼女は曽我さんを監視していた		45
-logic:a6d6	logic_topic	空欄のまま保留		45
-logic:a706	logic_topic	曽我さんは彼女に対して心配性だ		45
-logic:a736	logic_topic	曽我さんは彼女の夢占いに反対している		45
-logic:a766	logic_topic	二人は親子の関係にある		45
-logic:a796	logic_topic	曽我さんは彼女に強迫観念を植え付けた		45
-logic:a7c6	logic_topic	曽我さんは彼女を監視している		45
-logic:a7f6	logic_topic	二人は叔父と姪の関係にある		45
-logic:aec4	logic_profile	安藤誠（あんどう・まこと）[n]劇団千年紀の代表。[n]盲目でありながら舞台という芸術を[n]作り上げる天才。		
-logic:af2c	logic_profile	安藤誠（あんどう・まこと）[n]劇団千年紀の代表。[n]盲目でありながら舞台という芸術を[n]作り上げる天才。[n]実は目が見えている可能性が……。		
-logic:afb4	logic_profile	岩永陽一（いわなが・よういち）[n]劇団千年紀の大道具。根っからの職人気質。[n]瀬戸礼人の遺体の第一発見者。[n]		
-logic:b020	logic_profile	岩永陽一（いわなが・よういち）[n]劇団千年紀の大道具。根っからの職人気質。[n]瀬戸礼人の遺体の第一発見者。[n]よそ見運転の車にはねられる。		
-logic:b0a8	logic_profile	五十嵐理緒（いがらし・りお）[n]劇団千年紀の看板女優。[n]舞台初日を目前に控え、死亡。死因は不明。[n]他殺と事故の両方の可能性がある。		
-logic:b12c	logic_profile	佐伯竜彦（さえき・たつひこ）[n]劇団千年紀の制作担当。[n]五十嵐理緒の遺体の第一発見者。[n]		
-logic:b188	logic_profile	佐伯竜彦（さえき・たつひこ）[n]劇団千年紀の制作担当。[n]五十嵐理緒の遺体の第一発見者。[n]代表の安藤とは大学時代からの付き合い。		
-logic:b208	logic_profile	初芝貴子（はつしば・たかこ）[n]劇団千年紀の女優。[n]心霊写真のことが気がかりな様子。[n]		
-logic:b260	logic_profile	瀬戸礼人（せと・れいと）[n]劇団千年紀の俳優。[n]死んだ五十嵐理緒とは恋人同士だった。[n]彼女の死に取り乱している。		
-logic:b2d4	logic_profile	瀬戸礼人（せと・れいと）[n]劇団千年紀の俳優。[n]死んだ五十嵐理緒とは恋人同士だった。[n]彼自身も後を追うように死亡。		
-logic:b348	logic_profile	瀬戸礼人（せと・れいと）[n]死んだ五十嵐理緒とは恋人同士だった。[n]可動式の床と舞台の間に挟まれて[n]なかば胴体が切断され、死に至る。		
-logic:b3cc	logic_profile	瀬戸礼人（せと・れいと）[n]可動式の床と舞台の間に挟まれて[n]なかば胴体が切断され、死に至る。[n]遺体からは大量のアルコールが検出された。		
-logic:b454	logic_profile	辻さやか（つじ・さやか）[n]劇団千年紀の元看板女優。[n]舞台初日の前日に交通事故で死亡。[n]		
-logic:b4b0	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n]ごつい外見とは裏腹に、血や怪談が大の苦手。[n]そのくせ霊感は強い。		
-logic:b534	logic_profile	賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。編纂室のメンバーとして配属される。[n]プロファイラーとしての能力以外にも多彩な[n]才能を持つが、性格に大いに難あり。		
-logic:b5d4	logic_profile	間宮ゆうか（まみや・ゆうか）[n]須未乃大学の学生で、霧崎の教え子。[n]自称・オカルトジャーナリスト。[n]何かと編纂室の事件に首を突っ込みたがる。		
-logic:b664	logic_profile	霧崎水明（きりさき・すいめい）[n]須未乃大学で講師を務める民俗学者。[n]ぼくの義理の兄。怪異事件の捜査では[n]貴重な知識・情報を提供してくれる。		
-logic:b6f4	logic_profile	式部人見（しきぶ・ひとみ）[n]鴨根大学付属病院の監察医にして、同大学の[n]助教授として教鞭もとる。法医学の[n]プロフェッショナルで、彼女の意見は[n]捜査方針の決定に欠かせない。		
-logic:b7a0	logic_profile	犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を[n]持つ。		
-logic:b830	logic_profile	佐々木規行（ささき・のりゆき）[n]警視庁捜査一課の課長。階級は警視正。[n]元・ぼくの上司でもある。[n]		
-logic:c43e	logic_topic	空欄のまま保留		45
-logic:c46e	logic_topic	彼らは劇団を創立時から支えてきた		45
-logic:c49e	logic_topic	彼らは相性抜群だった		45
-logic:c4ce	logic_topic	彼らは自己顕示欲が強い		45
-logic:c4fe	logic_topic	彼らはライバル関係にある		45
-logic:c52e	logic_topic	彼らは親友だ		45
-logic:c562	logic_topic	空欄のまま保留		45
-logic:c592	logic_topic	安藤さんは目が見えない		45
-logic:c5c2	logic_topic	安藤さんは演出家だ		45
-logic:c5f2	logic_topic	安藤さんがパソコンで心霊写真を作った		45
-logic:c622	logic_topic	安藤さんは高所恐怖症だ		45
-logic:c652	logic_topic	安藤さんはアルコールに依存している		45
-logic:c682	logic_topic	安藤さんは視力が回復している		45
-logic:c6b6	logic_topic	空欄のまま保留		45
-logic:c6e6	logic_topic	佐々木課長は演出家だ		45
-logic:c716	logic_topic	佐々木課長は心霊写真を信じている		45
-logic:c746	logic_topic	佐々木課長はセキュリティーカードを盗んだ		45
-logic:c776	logic_topic	佐々木課長は捜査一課所属だ		45
-logic:c7a6	logic_topic	佐々木課長は自己顕示欲が無い		45
-logic:c7d6	logic_topic	佐々木課長は職務怠慢だ		45
-logic:c80a	logic_topic	空欄のまま保留		45
-logic:c83a	logic_topic	安藤さんは『死の道行』を呪っている		45
-logic:c86a	logic_topic	安藤さんは『死の道行』をストライキした		45
-logic:c89a	logic_topic	安藤さんは『死の道行』を復讐に使った		45
-logic:c8ca	logic_topic	安藤さんは『死の道行』を延期したい		45
-logic:c8fa	logic_topic	安藤さんは『死の道行』を中止したい		45
-logic:c92a	logic_topic	安藤さんは『死の道行』を公演したい		45
-logic:c95e	logic_topic	空欄のまま保留		45
-logic:c98e	logic_topic	安藤さんは初芝さんを主演として認めている		45
-logic:c9be	logic_topic	二人は見返りを求める関係だ		45
-logic:c9ee	logic_topic	二人には秘密の場所がある		45
-logic:ca1e	logic_topic	安藤さんと初芝さんはメル友だ		45
-logic:ca4e	logic_topic	二人は恋をしている		45
-logic:ca82	logic_topic	空欄のまま保留		45
-logic:cab2	logic_topic	辻さんは安藤さんにとって主演女優だ		45
-logic:cae2	logic_topic	安藤さんと辻さんは恋人同士だ		45
-logic:cb12	logic_topic	安藤さんは辻さんを天才と評している		45
-logic:cb42	logic_topic	安藤さんと辻さんの間には秘密がある		45
-logic:cb72	logic_topic	安藤さんは辻さんの為に復讐している		45
-logic:cba2	logic_topic	安藤さんは辻さんの霊に憑依されている		45
-logic:cbd6	logic_topic	空欄のまま保留		45
-logic:cc06	logic_topic	二人はセキュリティーカードを#貸し借りしていた		45
-logic:cc36	logic_topic	初芝さんは辻さんのヘアブラシを貰った		45
-logic:cc66	logic_topic	初芝さんと辻さんはライバルだった		45
-logic:cc96	logic_topic	初芝さんと辻さんは親友だった		45
-logic:ccc6	logic_topic	初芝さんと辻さんはメル友だった		45
-logic:ccfa	logic_topic	空欄のまま保留		45
-logic:cd2a	logic_topic	この写真は心霊写真だ		45
-logic:cd5a	logic_topic	この写真は祟られている		45
-logic:cd8a	logic_topic	この写真は自己顕示欲の表れだ		45
-logic:cdba	logic_topic	この写真は客寄せの為だ		45
-logic:cdea	logic_topic	この写真は復讐のサインだ		45
-logic:ce1e	logic_topic	空欄のまま保留		45
-logic:ce4e	logic_topic	二人は相性が良かった		45
-logic:ce7e	logic_topic	辻の死は五十嵐が仕組んだものだった		45
-logic:ceae	logic_topic	五十嵐は辻に呪われた		45
-logic:cede	logic_topic	二人はライバル関係だった		45
-logic:cf0e	logic_topic	二人には秘密があった		45
-logic:cf3e	logic_topic	五十嵐は辻の死を客寄せに使った		45
-logic:cf72	logic_topic	空欄のまま保留		45
-logic:cfa2	logic_topic	ゆうかさんは心霊写真を求めている		45
-logic:cfd2	logic_topic	ゆうかさんはスノコを求めている		45
-logic:d002	logic_topic	ゆうかさんはストーカーだ		45
-logic:d032	logic_topic	ゆうかさんはぼくの恋人だ		45
-logic:d062	logic_topic	ゆうかさんはオカルトジャーナリストだ		45
-logic:d092	logic_topic	ゆうかさんは呪いを求めている		45
-logic:d0c2	logic_topic	ゆうかさんと小暮さんはライバル関係にある		45
-logic:d0f2	logic_topic	ゆうかさんは恋の季節だ		45
-logic:d126	logic_topic	空欄のまま保留		45
-logic:d156	logic_topic	兄さんは高所恐怖症だ		45
-logic:d186	logic_topic	兄さんは恋人募集中だ		45
-logic:d1b6	logic_topic	兄さんは祟りを調査中だ		45
-logic:d1e6	logic_topic	兄さんは民俗学に没頭している		45
-logic:d216	logic_topic	兄さんは警部の論文を読んだことがある		45
-logic:d24a	logic_topic	空欄のまま保留		45
-logic:d27a	logic_topic	五十嵐さんが主演女優になる為協力した		45
-logic:d2aa	logic_topic	二人は恋人同士だった		45
-logic:d2da	logic_topic	二人ともセリに挟まれて死亡した		45
-logic:d30a	logic_topic	二人は痴情のもつれで事件に遭った		45
-logic:d33e	logic_topic	空欄のまま保留		45
-logic:d36e	logic_topic	五十嵐さんはスノコから転落した		45
-logic:d39e	logic_topic	五十嵐さんは内気な人だった		45
-logic:d3ce	logic_topic	五十嵐さんは自己顕示欲の塊だった		45
-logic:d3fe	logic_topic	五十嵐さんの死因は失血死だ		45
-logic:d42e	logic_topic	五十嵐さんは天才と呼ばれていた		45
-logic:d45e	logic_topic	五十嵐さんは客寄せが上手い		45
-logic:d492	logic_topic	空欄のまま保留		45
-logic:d4c2	logic_topic	佐伯さんが五十嵐さんを殺害した		45
-logic:d4f2	logic_topic	佐伯さんは五十嵐さんをストーキングしてた		45
-logic:d522	logic_topic	佐伯さんは制作側として思うところがあった		45
-logic:d552	logic_topic	佐伯さんは五十嵐さんの恋人になった		45
-logic:d582	logic_topic	佐伯さんは五十嵐さんに惚れていた		45
-logic:e180	logic_profile	安曇優（あずみ・すぐる）[n]兄さん、人見さんの大学時代の親友。[n]人見さんとは恋人同士だった。[n]１０年前に死んだはずだというが……？		
-logic:e204	logic_profile	安曇優（あずみ・すぐる）[n]人見さんとは恋人同士だった。[n]彼女の証言では１０年前に死んだはずの人物。[n]谷さんとともに海に沈み、行方不明に。		
-logic:e290	logic_profile	安曇優（あずみ・すぐる）[n]人見さんの証言では１０年前に死んだはずの[n]人物。常世島ホテルの一連の事件の犯人？[n]谷さんとともに海に沈み、行方不明に。		
-logic:e324	logic_profile	七原のぞみ（ななはら・のぞみ）[n]常世島ホテル専属の医師。[n][n]		
-logic:e364	logic_profile	七原のぞみ（ななはら・のぞみ）[n]常世島ホテル専属の医師。[n]青山医師の証言によると、かつて医療事故を[n]起こし、患者を死なせたことがあるらしい。		
-logic:e3f4	logic_profile	七原のぞみ（ななはら・のぞみ）[n]常世島ホテル専属の医師。[n]かつて医療事故を起こし、患者を死なせたが、[n]それは濡れ衣だった可能性が出てきた。		
-logic:e484	logic_profile	青山正純（あおやま・まさずみ）[n]常世島ホテルの非常勤医師。[n]島内で青山医院を経営している。[n]一連の事件は七原さんの仕業だと思っている。		
-logic:e510	logic_profile	青山正純（あおやま・まさずみ）[n]常世島ホテルの非常勤医師。[n]一連の事件は七原さんの仕業だと思っている。[n]犯人に襲われ、負傷する。		
-logic:e594	logic_profile	福井佳奈美（ふくい・かなみ）[n]常世島ホテルの看護師。[n][n]		
-logic:e5d0	logic_profile	福井佳奈美（ふくい・かなみ）[n]常世島ホテルの看護師。[n]なぜか、人見さんとともに、ゆうかさんを[n]連れ去る。		
-logic:e63c	logic_profile	福井佳奈美（ふくい・かなみ）[n]常世島ホテルの看護師。[n]なぜか、人見さんとともに、ゆうかさんを[n]連れ去る。[n]元は鴨根大学付属病院の看護師だった。		
-logic:e6cc	logic_profile	楡枝澄子（にれえだ・すみこ）[n]常世島ホテルの支配人。[n]物腰柔らかい女性だが、気は弱そう。[n]		
-logic:e72c	logic_profile	鳳基晴（おおとり・もとはる）[n]常世島ホテルの副支配人。[n]威圧的で、事件の解決に非協力的。[n]		
-logic:e78c	logic_profile	谷圭一郎（たに・けいいちろう）[n]にこやかな笑顔のホテルマン。[n]気難しい柿崎さんにも気に入られている。[n]		
-logic:e7f8	logic_profile	柿崎幸之助（かきざき・こうのすけ）[n]気難しい作家。[n]常世島ホテルの常連客。[n]		
-logic:e848	logic_profile	落合圭三（おちあい・けいぞう）[n]三流スポーツ誌『東東スポーツ』の記者。[n]常世島ホテルの事件をかぎまわっている様子。[n]		
-logic:e8c0	logic_profile	大野原剛（おおのはら・つよし）[n]常世島駐在所勤務の巡査。[n]なんとも形容しがたい風貌。[n]		
-logic:e91c	logic_profile	式部人見（しきぶ・ひとみ）[n]鴨根大学付属病院の監察医にして、[n]同大学の助教授として教鞭をとっている。[n]法医学のプロフェッショナル。		
-logic:e9a4	logic_profile	式部人見（しきぶ・ひとみ）[n]鴨根大学付属病院の監察医にして、[n]法医学のプロフェッショナル。[n]安曇優とは恋人関係にあった。		
-logic:ea20	logic_profile	式部人見（しきぶ・ひとみ）[n]鴨根大学付属病院の監察医。[n]安曇優とは恋人関係にあった。[n]なぜか、福井さんとともに、ゆうかさんを[n]連れ去る。		
-logic:eaac	logic_profile	間宮ゆうか（まみや・ゆうか）[n]須未乃大学の学生で、兄さんの教え子。[n]自称・オカルトジャーナリスト。[n]何かと編纂室の事件に首を突っ込みたがる。		
-logic:eb3c	logic_profile	間宮ゆうか（まみや・ゆうか）[n]須未乃大学の学生で、兄さんの教え子。[n]自称・オカルトジャーナリスト。[n]突如豹変して、ぼくを襲ってきた。[n]原因は不明。		
-logic:ebd0	logic_profile	間宮ゆうか（まみや・ゆうか）[n]須未乃大学の学生で、兄さんの教え子。[n]突如豹変して、ぼくを襲ってきた。[n]原因は不明。[n]なぜか人見さんと福井さんに連れ去られる。		
-logic:ec70	logic_profile	霧崎水明（きりさき・すいめい）[n]須未乃大学で講師を務める民俗学者。[n]ぼくの義理の兄。怪異事件の捜査では[n]貴重な知識・情報を提供してくれる。		
-logic:ed00	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n]ごつい外見とは裏腹に、血や怪談が大の苦手。[n]そのくせ霊感は強い。		
-logic:ed84	logic_profile	賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。編纂室のメンバーとして配属される。[n]プロファイラーとしての能力以外にも多彩な[n]才能を持つが、性格に大いに難あり。		
-logic:ee24	logic_profile	犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を[n]持つ。		
-logic:eeb4	logic_profile	道明寺秋彦（どうみょうじ・あきひこ）[n]警視庁の人間を名乗っているが、その正体は[n]謎に包まれた男。ぼく達が捜査に加われるよ[n]う便宜を図るが、その真意は分からない。		
-logic:ef58	logic_profile	豊島達志（とよしま・たつし）[n]４０代男性。事件の２番目の犠牲者。[n]島に住む知り合いを訪ねて来ていた。[n]		
-logic:efc4	logic_profile	茂原義和（もはら・よしかず）[n]３０代男性。事件の最初の被害者。[n]単身、重機の営業に来ていた。[n]		
-logic:f028	logic_profile	天羽修（あもう・おさむ）[n]２０代男性客。事件の４番目の犠牲者。[n]マリンスポーツをしに来た行楽客。[n]		
-logic:f090	logic_profile	河西真人（かさい・まさと）[n]３０代男性。事件の３番目の犠牲者。[n]旅行ジャーナリスト。[n]		
-logic:f0ec	logic_profile	中畑友哉（なかはた・ともや）[n]事件の５番目の犠牲者。[n]常世島に営業に来ていたサラリーマン。[n]		
-logic:f14c	logic_profile	徳増健二（とくます・けんじ）[n]事件の６番目の犠牲者。[n]連れのいない行楽客。[n]		
-logic:f19c	logic_profile	谷圭一郎（たに・けいいちろう）[n]常世島ホテルの一連の事件の犯人？[n]崖から転落し、海に沈み、死亡。[n]		
-logic:f204	logic_profile	谷圭一郎（たに・けいいちろう）[n]常世島ホテルの一連の事件の重要参考人。[n]崖から転落し、海に沈み、死亡。[n]その死体からは内臓が抜き取られていた。		
-logic:101a2	logic_topic	空欄のまま保留		45
-logic:101d2	logic_topic	楡枝さんは支配人だ		45
-logic:10202	logic_topic	楡枝さんは何かの商売をしている		45
-logic:10232	logic_topic	楡枝さんは実質お飾りだ		45
-logic:10266	logic_topic	空欄のまま保留		45
-logic:10296	logic_topic	青山先生は七原さんがいる為仕事をしない		45
-logic:102c6	logic_topic	青山先生は七原先生に仕事を便宜した		45
-logic:102f6	logic_topic	青山先生は七原先生に医院を譲りたい		45
-logic:10326	logic_topic	青山先生は七原先生を疑っている		45
-logic:1035a	logic_topic	空欄のまま保留		45
-logic:1038a	logic_topic	鳳さんはストライキ中だ		45
-logic:103ba	logic_topic	鳳さんは別館に住み込んでいる		45
-logic:103ea	logic_topic	鳳さんはホテルの忠犬だ		45
-logic:1041a	logic_topic	鳳さんは副支配人だ		45
-logic:1044a	logic_topic	鳳さんは海千山千のつわものだ		45
-logic:1047a	logic_topic	鳳さんはマスコミ対策に敏感だ		45
-logic:104ae	logic_topic	空欄のまま保留		45
-logic:104de	logic_topic	二人は常世島出身だ		45
-logic:1050e	logic_topic	二人はストライキを画策している		45
-logic:1053e	logic_topic	二人はリゾートホテルを盛り上げたい		45
-logic:1056e	logic_topic	二人は土着宗教を復興させたい		45
-logic:1059e	logic_topic	ビーチは二人のものだ		45
-logic:105ce	logic_topic	二人は恋人だった		45
-logic:105fe	logic_topic	二人は医療事故を起こした		45
-logic:10632	logic_topic	空欄のまま保留		45
-logic:10662	logic_topic	柿崎氏は谷さんに幽霊の話を聞かせた		45
-logic:10692	logic_topic	柿崎氏は谷さんから土着宗教の話を聞いた		45
-logic:106c2	logic_topic	柿崎氏は谷さんがいるから常連客になった		45
-logic:106f2	logic_topic	柿崎氏は谷さんの為に本を書く		45
-logic:10722	logic_topic	柿崎氏は谷さんに仕事の便宜を図った		45
-logic:10756	logic_topic	空欄のまま保留		45
-logic:10786	logic_topic	二人は生贄を求めた		45
-logic:107b6	logic_topic	二人は臓器移植を目的としていた		45
-logic:107e6	logic_topic	二人は火蜥蜴に操られていた		45
-logic:10816	logic_topic	二人は臓器売買を目的としていた		45
-logic:1084a	logic_topic	空欄のまま保留		45
-logic:1087a	logic_topic	谷さんは幽霊だった		45
-logic:108aa	logic_topic	谷さんは土着宗教にはまっている		45
-logic:108da	logic_topic	谷さんは看護師だ		45
-logic:1090a	logic_topic	谷さんが犯人だ		45
-logic:1093e	logic_topic	空欄のまま保留		45
-logic:1096e	logic_topic	二人は被害者達に臓器を移植した		45
-logic:1099e	logic_topic	二人は被害者達から臓器を奪った		45
-logic:109ce	logic_topic	二人は被害者達の治療をした		45
-logic:10a02	logic_topic	空欄のまま保留		45
-logic:10a32	logic_topic	落合は七原先生が幽霊だと疑っていた		45
-logic:10a62	logic_topic	落合は七原先生の別の仕事を調べていた		45
-logic:10a92	logic_topic	落合は七原先生が犯人だと見ていた		45
-logic:10ac2	logic_topic	落合は七原先生のスクープを狙っている		45
-logic:10af2	logic_topic	落合は医療ミスの真相を追っていた		45
-logic:10b26	logic_topic	空欄のまま保留		45
-logic:10b56	logic_topic	彼らはリゾートホテルの関係者だ		45
-logic:10b86	logic_topic	彼らは土着宗教の関係者だ		45
-logic:10bb6	logic_topic	彼らは常連客だった		45
-logic:10be6	logic_topic	彼らの共通点はシングルルームだ		45
-logic:10c16	logic_topic	彼らの共通点はビーチだ		45
-logic:10c46	logic_topic	彼らの共通点はダブルルームだ		45
-logic:10c76	logic_topic	彼らは全員臓器ブローカーだ		45
-logic:10ca6	logic_topic	彼らの共通点はスイートルームだ		45
-logic:10cd6	logic_topic	彼らの共通点は一人客であることだ		45
-logic:10d0a	logic_topic	空欄のまま保留		45
-logic:10d3a	logic_topic	大野原巡査は警部補の言いなりだ		45
-logic:10d6a	logic_topic	大野原巡査は警部補の電話番だ		45
-logic:10d9a	logic_topic	大野原巡査は警部補の運転手だ		45
-logic:10dca	logic_topic	大野原巡査は警部補に噛み付いた		45
-logic:10dfe	logic_topic	空欄のまま保留		45
-logic:10e2e	logic_topic	七原先生は安曇さんに臓器移植を施したい		45
-logic:10e5e	logic_topic	安曇さんは七原先生の言うがままだ		45
-logic:10e8e	logic_topic	七原先生は安曇さんに手術をした		45
-logic:10ebe	logic_topic	七原先生は安曇さんが犯人だと考えた		45
-logic:10eee	logic_topic	安曇さんは七原先生のお兄さんだ		45
-logic:10f22	logic_topic	空欄のまま保留		45
-logic:10f52	logic_topic	安曇さんは幽霊だ		45
-logic:10f82	logic_topic	安曇さんは臓器を求めている		45
-logic:10fb2	logic_topic	安曇さんが犯人だ		45
-logic:10fe2	logic_topic	安曇さんは一度死んでいる		45
-logic:11012	logic_topic	安曇さんはゾンビだ		45
-logic:11042	logic_topic	安曇さんは風土病にかかっている		45
-logic:11076	logic_topic	空欄のまま保留		45
-logic:110a6	logic_topic	青山先生は安曇さんにマスクを与えた		45
-logic:110d6	logic_topic	青山先生は安曇さんを幽霊だと思っている		45
-logic:11106	logic_topic	青山先生は安曇さんに臓器移植した		45
-logic:11136	logic_topic	青山先生は安曇さんを雇った		45
-logic:11166	logic_topic	青山先生は安曇さんに火蜥蜴を与えた		45
-logic:11196	logic_topic	青山先生は安曇さんを匿っていた		45
-logic:111c6	logic_topic	青山先生は安曇さんに蘇生方法を教えた		45
-logic:111f6	logic_topic	青山先生は安曇さんについて手記を残した		45
-logic:1122a	logic_topic	空欄のまま保留		45
-logic:1125a	logic_topic	福井さんは人見さんに病院を紹介した		45
-logic:1128a	logic_topic	福井さんは人見さんの主治医だ		45
-logic:112ba	logic_topic	福井さんは人見さんに裏の仕事を教えた		45
-logic:112ea	logic_topic	福井さんは人見さんを匿っていた		45
-logic:1131a	logic_topic	福井さんと人見さんは繋がりがあった		45
-logic:1134e	logic_topic	空欄のまま保留		45
-logic:1137e	logic_topic	人見さんは常世島に来ていた		45
-logic:113ae	logic_topic	人見さんは現在ストライキ中だ		45
-logic:113de	logic_topic	人見さんは電話が大好きだ		45
-logic:1140e	logic_topic	この事件の犯人は人見さんだ		45
-logic:1143e	logic_topic	人見さんは新宿での事件で忙しい		45
-logic:1146e	logic_topic	人見さんは風土病に効く薬を持っている		45
-logic:114a2	logic_topic	空欄のまま保留		45
-logic:114d2	logic_topic	人見さんは安曇さんの主治医だ		45
-logic:11502	logic_topic	人見さんは安曇さんの臓器を奪った		45
-logic:11532	logic_topic	二人は共犯者だ		45
-logic:11562	logic_topic	二人は恋人だった		45
-logic:11596	logic_topic	空欄のまま保留		45
-logic:115c6	logic_topic	３人はリゾートホテルで知り合った		45
-logic:115f6	logic_topic	３人は病院で知り合った		45
-logic:11626	logic_topic	３人はこのホテルの常連だった		45
-logic:11656	logic_topic	３人は都市伝説サークル仲間だった		45
-logic:11686	logic_topic	３人はフィールドワーク仲間だった		45
-logic:116ba	logic_topic	空欄のまま保留		45
-logic:116ea	logic_topic	道明寺は医者だった		45
-logic:1171a	logic_topic	道明寺は本当は偉い人物だった		45
-logic:1174a	logic_topic	道明寺はぼくらに便宜を図った		45
-logic:1177a	logic_topic	ぼくらが解決すると踏んでいるのではないか		45
-logic:117aa	logic_topic	彼の目的はぼくらの阻害だろうか		45
-logic:117de	logic_topic	空欄のまま保留		45
-logic:1180e	logic_topic	人見さんはゆうかさんが死んだと考えた		45
-logic:1183e	logic_topic	人見さんはゆうかさんを生贄にささげた		45
-logic:1186e	logic_topic	人見さんはゆうかさんに臓器移植を施す		45
-logic:1189e	logic_topic	人見さんはゆうかさんの臓器を奪った		45
-logic:118ce	logic_topic	人見さんはゆうかさんを治療した		45
-logic:11dfc	logic_profile	おかっぱのカワイイ女の子。[n]この子となら仲良くなれる。[n]そんな確信めいた予感があった。[n]		
-logic:11e58	logic_profile	ちーちゃん。私の初めての友達で、[n]唯一の親友だった。[n]もうあんな気持ちになることはないだろう。[n]		
-logic:11ebc	logic_profile	ちーちゃん。[n]彼女はいったい、どこから来て、[n]どこに行ってしまったのだろう？[n]		
-logic:11f10	logic_profile	火事の現場で私を殺そうとした女。[n]その瞳には強い憎しみと悲しみが[n]浮かんでいた。[n]		
-logic:11f68	logic_profile	ちーちゃんの母親。[n]私の家を放火した犯人でもある。[n][n]		
-logic:11fa4	logic_profile	不気味な老婆。[n]瞳には薄暗い炎が宿っている。[n][n]		
-logic:11fd8	logic_profile	ちーちゃんの母親。[n]賀茂泉家に強い恨みを抱いている。[n][n]		
-logic:12014	logic_profile	大好きだったお祖母様。[n]どんなときでも、私の味方だった。[n][n]		
-logic:12054	logic_profile	あの日の火事で死亡。[n]お祖母様が死んで、[n]私を守ってくれる人はいなくなった。[n]		
-logic:120a8	logic_profile	お父様。いつも怖い顔をしていた。[n]私やお母様に怒っていた記憶しかない。[n]礼儀作法や格式に異常にこだわる父だった。[n]		
-logic:12120	logic_profile	お父様。あの日の火事で死亡。[n]悲しみはなく、怖いお父様はいないという[n]事実だけを冷静に認識していた。[n]		
-logic:1218c	logic_profile	お母様。寂しそうな表情で、[n]毎日お父様の顔色ばかり[n]窺って生きている人だった。[n]		
-logic:121e0	logic_profile	お母様。あの日の火事で死亡。[n]少し悲しい気もしたけど、ちーちゃんとの[n]お別れのほうが、もっと悲しかった。[n]		
-logic:12250	logic_profile	県警の小倉と名乗った男。[n]軽薄な態度だが、油断ならない印象だった。[n][n]		
-logic:12cf6	logic_topic	空欄のまま保留		45
-logic:12d26	logic_topic	あの人は賀茂泉家のお手伝いさんだった		45
-logic:12d56	logic_topic	あの人が賀茂泉家に放火をした		45
-logic:12d86	logic_topic	あの人は賀茂泉家に復讐した		45
-logic:12dba	logic_topic	空欄のまま保留		45
-logic:12dea	logic_topic	父にとって彼女は恋人だった		45
-logic:12e1a	logic_topic	父は彼女と子宝に恵まれた		45
-logic:12e4a	logic_topic	父は彼女を捨てた		45
-logic:12e7a	logic_topic	父はオバサンを妾にしていた		45
-logic:12eae	logic_topic	空欄のまま保留		45
-logic:12ede	logic_topic	彼女は父にとって、いい人だった		45
-logic:12f0e	logic_topic	彼女は血縁になることを望んでいた		45
-logic:12f3e	logic_topic	彼女は父に復讐をした		45
-logic:12f6e	logic_topic	彼女は父を捨てた		45
-logic:12f9e	logic_topic	彼女は遺産目当てに父と付き合っていた		45
-logic:12fce	logic_topic	彼女は父の愛人だった		45
-logic:13002	logic_topic	空欄のまま保留		45
-logic:13032	logic_topic	賀茂泉家は封建的だった		45
-logic:13062	logic_topic	賀茂泉家は時代錯誤だった		45
-logic:13092	logic_topic	賀茂泉家は厳格だった		45
-logic:130c2	logic_topic	賀茂泉家は宮司の家系だった		45
-logic:130f2	logic_topic	賀茂泉家は私にとって忌むべきものだ		45
-logic:13122	logic_topic	賀茂泉家は歴史ある神社だ		45
-logic:13152	logic_topic	賀茂泉家はなくなってしまえばいいのだ		45
-logic:13186	logic_topic	空欄のまま保留		45
-logic:131b6	logic_topic	両親は恋愛結婚だった		45
-logic:131e6	logic_topic	両親は政略結婚だった		45
-logic:13216	logic_topic	両親はいつもピリピリしている		45
-logic:13246	logic_topic	二人ともいなくなってしまえばいい		45
-logic:1327a	logic_topic	空欄のまま保留		45
-logic:132aa	logic_topic	彼女達は鬼であった		45
-logic:132da	logic_topic	彼女は千鶴ちゃんのお母さんだ		45
-logic:1330a	logic_topic	火事の時の彼女は山姥になった		45
-logic:1333e	logic_topic	空欄のまま保留		45
-logic:1336e	logic_topic	老婆はちーちゃんの母だ		45
-logic:1339e	logic_topic	老婆は恨むべき犯人だ		45
-logic:133ce	logic_topic	老婆は私の血縁者だ		45
-logic:133fe	logic_topic	老婆は私の討つべき仇だ		45
-logic:1342e	logic_topic	この老婆は山姥だ		45
-logic:13462	logic_topic	空欄のまま保留		45
-logic:13492	logic_topic	千鶴ちゃんは跡取り娘だ		45
-logic:134c2	logic_topic	千鶴ちゃんはお人形だった		45
-logic:134f2	logic_topic	千鶴ちゃんと彼女は親子だった		45
-logic:13522	logic_topic	写真には千鶴ちゃんが写っていた		45
-logic:13556	logic_topic	空欄のまま保留		45
-logic:13586	logic_topic	千鶴ちゃんは賀茂泉家の座敷わらしだった		45
-logic:135b6	logic_topic	千鶴ちゃんは父への恨みから放火した		45
-logic:135e6	logic_topic	千鶴ちゃんと私の父は親子だった		45
-logic:13616	logic_topic	千鶴ちゃんは私の父にとって不要なもの		45
-logic:1364a	logic_topic	空欄のまま保留		45
-logic:1367a	logic_topic	千鶴ちゃんは私のお友達だ		45
-logic:136aa	logic_topic	千鶴ちゃんは私の妹だ		45
-logic:136da	logic_topic	千鶴ちゃんは私の姉だ		45
-logic:1370a	logic_topic	千鶴ちゃんと私は双子だ		45
-logic:1373a	logic_topic	千鶴ちゃんは犯人だ		45
-logic:1376a	logic_topic	千鶴ちゃんが指輪を持っている		45
-logic:1379e	logic_topic	空欄のまま保留		45
-logic:137ce	logic_topic	千鶴ちゃんを座敷わらしだと考えていた		45
-logic:137fe	logic_topic	放火の犯人として千鶴ちゃんを疑っていた		45
-logic:1382e	logic_topic	千鶴ちゃんを抱っこした		45
-logic:1385e	logic_topic	千鶴ちゃんとお人形ごっこした		45
-logic:13c78	logic_profile	警視庁捜査一課の佐々木規行課長。[n]階級は警視正。怖いであります。[n][n]		
-logic:13cc0	logic_profile	御園管理官。清楚で可憐な女性だ。[n]嫁にしたいタイプ。[n][n]		
-logic:13cfc	logic_profile	御園管理官。自分を隠密捜査に加えて[n]くださった清楚で可憐で有能な女性だ。[n]尊敬するであります。[n]		
-logic:13d60	logic_profile	御園管理官と思っていた女性。[n]彼女は何者だったのか……？[n][n]		
-logic:13da0	logic_profile	どんよりとした目をした女性。[n]ぴしっと糊の利いたスーツに身を包んでいる。[n]嫁にしたくないタイプ。[n]		
-logic:13e08	logic_profile	本物の御園雛子管理官。[n]１０年前の爆発事故？で死亡。[n][n]		
-logic:13e44	logic_profile	隠密捜査の為詳細は不明だが、[n]御園管理官が捜している女性。[n]警視庁内で殺害されたらしい。[n]		
-logic:1477e	logic_topic	空欄のまま保留		45
-logic:147ae	logic_topic	あの女性は幽霊……		45
-logic:147de	logic_topic	あの女性は美人だった		45
-logic:1480e	logic_topic	あの女性を嫁さんに迎えたい		45
-logic:1483e	logic_topic	あの女性が御園雛子		45
-logic:1486e	logic_topic	あの女性は殺人事件担当だ		45
-logic:148a2	logic_topic	空欄のまま保留		45
-logic:148d2	logic_topic	内部告発に関する事件の捜査		45
-logic:14902	logic_topic	施設に関する事件の捜査		45
-logic:14932	logic_topic	研究所に関する事件の捜査		45
-logic:14962	logic_topic	誘拐事件の捜査		45
-logic:14992	logic_topic	連続猟奇殺人事件の捜査		45
-logic:149c6	logic_topic	空欄のまま保留		45
-logic:149f6	logic_topic	管理官はあの女性を殺してしまった！？		45
-logic:14a26	logic_topic	管理官はあの女性を内部告発した		45
-logic:14a56	logic_topic	あの女性は管理官の協力者だ		45
-logic:14a86	logic_topic	管理官があの女性に協力要請した		45
-logic:14aba	logic_topic	空欄のまま保留		45
-logic:14aea	logic_topic	あの女性が内密な捜査をしていた		45
-logic:14b1a	logic_topic	あの女性がサイコメトリーを依頼した		45
-logic:14b4a	logic_topic	あの女性が管理官に協力要請した		45
-logic:14b7a	logic_topic	あの女性が管理官を誘拐した		45
-logic:14baa	logic_topic	あの女性が連続猟奇殺人事件の犯人だ		45
-logic:14bde	logic_topic	空欄のまま保留		45
-logic:14c0e	logic_topic	彼女はエレベーターの自縛霊だ		45
-logic:14c3e	logic_topic	彼女はエレベーターで大流血した		45
-logic:14c6e	logic_topic	エレベーターでよく見かける奇妙な人だ		45
-logic:14c9e	logic_topic	彼女はエレベーターでミイラ化した		45
-logic:14cd2	logic_topic	空欄のまま保留		45
-logic:14d02	logic_topic	タクシーの奇妙な客達であります		45
-logic:14d32	logic_topic	彼女達は同一人物であります		45
-logic:14d62	logic_topic	彼女達は被害者であります		45
-logic:14d96	logic_topic	空欄のまま保留		45
-logic:14dc6	logic_topic	被害者に関する資料を探していた		45
-logic:14df6	logic_topic	被害者の殺害現場を探していた		45
-logic:14e26	logic_topic	被害者の事件に関する証拠を探していた		45
-logic:14e56	logic_topic	被害者の遺体を探していた		45
-logic:14e8a	logic_topic	空欄のまま保留		45
-logic:14eba	logic_topic	管理官は警視庁内のみを捜査しておられる		45
-logic:14eea	logic_topic	施設とは証拠品保管倉庫のことだった		45
-logic:14f1a	logic_topic	研究所とは証拠品保管倉庫のことだった		45
-logic:14f4a	logic_topic	管理官はここで超能力を使用された		45
-logic:14f7e	logic_topic	空欄のまま保留		45
-logic:14fae	logic_topic	注目箇所は血糊だ		45
-logic:14fde	logic_topic	注目箇所は腐乱死体だ		45
-logic:1500e	logic_topic	注目箇所は爆発事故だ		45
-logic:1503e	logic_topic	注目箇所は大きな裂け目だ		45
-logic:15072	logic_topic	空欄のまま保留		45
-logic:150a2	logic_topic	２つの場所は１０階で繋がっている		45
-logic:150d2	logic_topic	２つの場所は１２階で繋がっている		45
-logic:15106	logic_topic	空欄のまま保留		45
-logic:15136	logic_topic	佐々木課長は乾署所属であります		45
-logic:15166	logic_topic	佐々木課長はまだまだ新人であります		45
-logic:15196	logic_topic	タクシーの奇妙な客とは#佐々木課長であります		45
-logic:151c6	logic_topic	佐々木課長は捜査一課の方であります		45
-logic:151f6	logic_topic	佐々木課長は枯れているであります		45
-logic:15226	logic_topic	佐々木課長が被害者であります		45
-logic:1525a	logic_topic	空欄のまま保留		45
-logic:1528a	logic_topic	管理官は幽霊だ		45
-logic:152ba	logic_topic	管理官は美人だ		45
-logic:152ea	logic_topic	管理官を嫁さんに迎えたい		45
-logic:1531a	logic_topic	御園雛子さんは管理官である		45
-logic:1534a	logic_topic	御園雛子さんは御園雛子さんである！		45
-logic:1537a	logic_topic	御園雛子さんは原朋子？		45
-logic:153aa	logic_topic	管理官は施設で育った		45
-logic:153da	logic_topic	管理官はサイコメトリーが出来る		45
-logic:15bf0	logic_profile	菱田桃代（ひしだ・ももよ）[n]Ｂ事件の犠牲者。須未乃大学の学生。[n]穂坂先生と付き合っていたという噂。[n]妊娠中だった？		
-logic:15c68	logic_profile	菱田桃代（ひしだ・ももよ）[n]Ｂ事件の犠牲者。須未乃大学の学生。妊娠中[n]に殺された。穂坂先生と付き合っていたとい[n]う噂だが、別に本命がいたという情報も。		
-logic:15d04	logic_profile	穂坂和臣（ほさか・かずおみ）[n]須未乃大学で一般教養を教えている講師。[n]Ｂ事件の犠牲者、菱田桃代と付き合っていた[n]という噂。		
-logic:15d84	logic_profile	穂坂和臣（ほさか・かずおみ）[n]須未乃大学で一般教養を教えている講師。[n]菱田桃代と付き合っていたという噂だが、[n]本人は否定。[n]２人目の犠牲者、湯川果歩は婚約者。		
-logic:15e24	logic_profile	穂坂和臣（ほさか・かずおみ）[n]Ｂ事件の２人目の犠牲者、湯川果歩は婚約者[n]で最初の犠牲者、菱田桃代は教え子だった。[n]何者かに殺害される。		
-logic:15eb0	logic_profile	湯川果歩（ゆかわ・かほ）[n]清桜女子大学の学生。[n]Ｂ事件の２人目の犠牲者。[n]清桜女子大学は穂坂先生が以前勤務していた[n]大学だ。		
-logic:15f30	logic_profile	湯川果歩（ゆかわ・かほ）[n]清桜女子大学の学生。[n]Ｂ事件の２人目の犠牲者。[n]穂坂先生と婚約していた。		
-logic:15f98	logic_profile	藤原朝希（ふじわら・あさき）[n]傷心の私を癒してくれたメル友。[n]同じ大学に通っているが会ったことはない。[n]訛りの為、極度の人見知り。		
-logic:16020	logic_profile	藤原朝希（ふじわら・あさき）[n]傷心の私を癒してくれたメル友。[n]Ｂ事件にまつわる都市伝説を作ったのが[n]私だと知る唯一の人物。まさか彼女が……？		
-logic:160b0	logic_profile	藤原朝希（ふじわら・あさき）[n]傷心の私を癒してくれたメル友。[n]Ｂ事件の犯人。男だったなんて……。[n]		
-logic:16118	logic_profile	羽黒薫（はぐろ・かおる）[n]狗山女学校時代の同級生で、親友。[n]神隠し事件を一緒に体験した。[n]		
-logic:16178	logic_profile	羽黒薫（はぐろ・かおる）[n]狗山女学校時代の同級生で、親友。[n]神隠し事件で行方不明に……。[n]でも、どこかで生きていると信じている。		
-logic:161fc	logic_profile	羽黒薫（はぐろ・かおる）[n]狗山女学校時代の同級生で、親友。[n]神隠し事件で行方不明に……。[n]でも、生きていてくれた！		
-logic:16274	logic_profile	下橋ミキ（しもはし・みき）[n]狗山女学校時代の同級生。[n]神隠し事件を一緒に体験した。[n]元気にしてるかな？		
-logic:162e0	logic_profile	佐倉智子（さくら・ともこ）[n]狗山女学校時代の先輩。[n]神隠し事件を一緒に体験した。[n]今頃、どうしてるだろ……？		
-logic:16350	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]怪人・デカおじさん。オカルトが苦手みたい。[n]そのくせ霊感はあるらしい。うらやましい。[n]		
-logic:163d0	logic_profile	賀茂泉かごめ（かもいずみ・かごめ）[n]……この人とは合わない。何もかも。[n][n]		
-logic:16420	logic_profile	霧崎水明（きりさき・すいめい）[n]私が通う須未乃大学で民俗学を教えている[n]講師。オカルト関連の知識は半端ではなく、[n]我が師匠とも言える人物だ。		
-logic:164b0	logic_profile	オカルトジャーナリストを目指す、[n]将来有望な女子大生……つまり私だ。[n]『狗山女学校神隠し事件』の体験者。[n]		
-logic:16520	logic_profile	霧崎先生の義理の弟さん。[n]ちょっぴり優柔不断な警視庁の刑事。[n]怪異事件を担当しているので、[n]私とは切っても切り離せない関係だ。		
-logic:1702e	logic_topic	空欄のまま保留		45
-logic:1705e	logic_topic	編纂室の皆がＢ事件をもみ消した		45
-logic:1708e	logic_topic	編纂室の皆はＢ事件を妄想や幻覚だと言う		45
-logic:170be	logic_topic	編纂室の皆は言霊を調査していた		45
-logic:170ee	logic_topic	編纂室の皆はＢ事件の捜査をしていた		45
-logic:17122	logic_topic	空欄のまま保留		45
-logic:17152	logic_topic	霧崎先生は私に留年確定を言い渡した		45
-logic:17182	logic_topic	霧崎先生は偏屈だ		45
-logic:171b2	logic_topic	霧崎先生は悪趣味な人だ		45
-logic:171e2	logic_topic	霧崎先生は都市伝説にのめりこんでいる		45
-logic:17212	logic_topic	霧崎先生は須未乃大学の教授だ		45
-logic:17246	logic_topic	空欄のまま保留		45
-logic:17276	logic_topic	神隠し事件は狗山女学校で起こった		45
-logic:172a6	logic_topic	狗山女学校は霧崎先生の母校だ		45
-logic:172d6	logic_topic	狗山女学校のある場所は訛りのある地方だ		45
-logic:17306	logic_topic	狗山女学校は私のトラウマだ		45
-logic:17336	logic_topic	Ｂ事件の中心は狗山女学校だ		45
-logic:17366	logic_topic	狗山女学校はオカルトジャーナリストの聖地		45
-logic:1739a	logic_topic	空欄のまま保留		45
-logic:173ca	logic_topic	Ｂ事件は薫が作った都市伝説だ		45
-logic:173fa	logic_topic	Ｂ事件は薫にもみ消された		45
-logic:1742a	logic_topic	Ｂ事件は薫に抹消された		45
-logic:1745a	logic_topic	Ｂ事件は薫から生まれた妄想や幻覚だ		45
-logic:1748a	logic_topic	Ｂ事件は薫の言霊から始まった		45
-logic:174be	logic_topic	空欄のまま保留		45
-logic:174ee	logic_topic	薫はオカルトマニアだ		45
-logic:1751e	logic_topic	薫はメル友だ		45
-logic:1754e	logic_topic	薫は親友だ		45
-logic:1757e	logic_topic	薫は学生をしている		45
-logic:175ae	logic_topic	薫は悪趣味だ		45
-logic:175de	logic_topic	薫は清桜女子大学に通っている		45
-logic:17612	logic_topic	空欄のまま保留		45
-logic:17642	logic_topic	佐倉先輩は訛りがある		45
-logic:17672	logic_topic	佐倉先輩は偏屈な人だ		45
-logic:176a2	logic_topic	佐倉先輩は親友だ		45
-logic:176d2	logic_topic	佐倉先輩は妊娠していた		45
-logic:17702	logic_topic	佐倉先輩は魅力的な人だった		45
-logic:17732	logic_topic	佐倉先輩には恋人がいた		45
-logic:17762	logic_topic	佐倉先輩は妄想や幻覚にとり付かれている		45
-logic:17796	logic_topic	空欄のまま保留		45
-logic:177c6	logic_topic	桃代は穂坂のせいで留年確定だった		45
-logic:177f6	logic_topic	桃代の子の親は穂坂だ		45
-logic:17826	logic_topic	桃代と穂坂の間にはトラブルがあった		45
-logic:17856	logic_topic	桃代と穂坂は惹かれあっていた		45
-logic:17886	logic_topic	桃代と穂坂は憎しみあっていた		45
-logic:178b6	logic_topic	桃代と穂坂は婚約していた		45
-logic:178e6	logic_topic	妊娠は桃代の言いがかりだった		45
-logic:1791a	logic_topic	空欄のまま保留		45
-logic:1794a	logic_topic	穂坂は果歩を焼却炉へ押し込んだ		45
-logic:1797a	logic_topic	穂坂は果歩をトラブルの元だと考えていた		45
-logic:179aa	logic_topic	穂坂と果歩は清桜女子大学で出会った		45
-logic:179da	logic_topic	穂坂は果歩との関係を遊びと考えていた		45
-logic:17a0a	logic_topic	穂坂と果歩は須未乃大学で出会った		45
-logic:17a3a	logic_topic	穂坂と果歩は婚約していた		45
-logic:17a6e	logic_topic	空欄のまま保留		45
-logic:17a9e	logic_topic	桃代は朝希の子を妊娠していた		45
-logic:17ace	logic_topic	桃代は朝希に穂坂とのトラブルを持ち込んだ		45
-logic:17afe	logic_topic	桃代の本命は朝希だった		45
-logic:17b2e	logic_topic	桃代は朝希と婚約していた		45
-logic:17b5e	logic_topic	桃代は朝希の恋人だった		45
-logic:17b92	logic_topic	空欄のまま保留		45
-logic:17bc2	logic_topic	朝希は穂坂とのトラブルを嫌った		45
-logic:17bf2	logic_topic	朝希は穂坂を憎んでいた		45
-logic:17c22	logic_topic	朝希は穂坂の仏頂面が気に入らなかった		45
-logic:17c52	logic_topic	朝希は穂坂を抹消した		45
-logic:17c82	logic_topic	穂坂という人物は朝希の妄想である		45
-logic:17cb6	logic_topic	空欄のまま保留		45
-logic:17ce6	logic_topic	朝希にとって果歩は親友だ		45
-logic:17d16	logic_topic	朝希は果歩を妊娠させた		45
-logic:17d46	logic_topic	朝希は果歩を焼却炉へ押し込んだ		45
-logic:17d76	logic_topic	朝希は果歩の魅力にメロメロだ		45
-logic:17da6	logic_topic	朝希は果歩の恋人になりたい		45
-logic:17dda	logic_topic	空欄のまま保留		45
-logic:17e0a	logic_topic	朝希は私のレポートの為にＢ事件を犯した		45
-logic:17e3a	logic_topic	朝希はＢ事件をもみ消した		45
-logic:17e6a	logic_topic	朝希は都市伝説に便乗して事件を続けた		45
-logic:17e9a	logic_topic	朝希はＢ事件の魅力に取り付かれていた		45
-logic:17eca	logic_topic	朝希はＢ事件を憎悪していた		45
-logic:17efa	logic_topic	Ｂ事件の全ての犯人は朝希だ		45
-logic:17f2a	logic_topic	朝希はＢ事件を抹消したい		45
-logic:17f5e	logic_topic	空欄のまま保留		45
-logic:17f8e	logic_topic	朝希は桃代をメル友だと思っていた		45
-logic:17fbe	logic_topic	朝希は桃代を焼却炉へ押し込んだ		45
-logic:17fee	logic_topic	朝希は桃代に憎悪の念を抱いていた		45
-logic:1801e	logic_topic	朝希は桃代とは遊びだった		45
-logic:1804e	logic_topic	朝希の本命は桃代だった		45
-logic:1807e	logic_topic	朝希は桃代に婚約を申し込んでいた		45
-logic:180ae	logic_topic	朝希は桃代を練習台にした		45
-logic:180e2	logic_topic	空欄のまま保留		45
-logic:18112	logic_topic	朝希がレポートの題材を勧めた		45
-logic:18142	logic_topic	朝希は私と親友になりたい		45
-logic:18172	logic_topic	朝希は私を焼却炉に入れたい		45
-logic:181a2	logic_topic	朝希は私を憎んでいる		45
-logic:181d2	logic_topic	朝希は私に婚約を迫っている		45
-logic:18202	logic_topic	朝希は私を抹消したがっている		45
-logic:18236	logic_topic	空欄のまま保留		45
-logic:18266	logic_topic	Ｂ事件のせいで私は留年確定だ		45
-logic:18296	logic_topic	Ｂ事件は私のレポートの題材だ		45
-logic:182c6	logic_topic	Ｂ事件は私のオカルトマニア魂だ		45
-logic:182f6	logic_topic	Ｂ事件は私のトラウマになりつつある		45
-logic:18326	logic_topic	Ｂ事件で猟奇的な興奮を覚えた		45
-logic:18356	logic_topic	Ｂ事件は大変魅力的だ		45
-logic:1838a	logic_topic	空欄のまま保留		45
-logic:183ba	logic_topic	佐倉先輩は私を留年確定にしたがっている		45
-logic:183ea	logic_topic	佐倉先輩は私にトラウマを植え付けた		45
-logic:1841a	logic_topic	佐倉先輩は私と親友になりたい		45
-logic:1844a	logic_topic	佐倉先輩は私を憎んでいる		45
-logic:1847a	logic_topic	佐倉先輩は演劇の練習をしたがっている		45
-logic:184ae	logic_topic	空欄のまま保留		45
-logic:184de	logic_topic	朝希は訛りがある		45
-logic:1850e	logic_topic	朝希はトラウマをかかえている		45
-logic:1853e	logic_topic	朝希は偏屈者だ		45
-logic:1856e	logic_topic	朝希は猟奇的な性格をしている		45
-logic:1859e	logic_topic	朝希は魅力あふれる人物だ		45
-logic:185ce	logic_topic	朝希は憎悪の塊だ		45
-logic:185fe	logic_topic	朝希が全ての事件の犯人だ		45
-logic:1862e	logic_topic	朝希は婚約者がいる		45
-logic:18662	logic_topic	空欄のまま保留		45
-logic:18692	logic_topic	朝希は私を超えるオカルトマニアだ		45
-logic:186c2	logic_topic	朝希からのきっかけでメル友になった		45
-logic:186f2	logic_topic	朝希がＢ事件を教えてくれた		45
-logic:18722	logic_topic	朝希は私に対して怒っている		45
-logic:18752	logic_topic	朝希は私に対して人見知りしている		45
+logic:7a8	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n][n]	Soichiro Kogure[n]Sergeant. My colleague in the Compilation Office.	
+logic:7ec	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n]ごつい外見とは裏腹に、血や怪談が大の苦手。[n]そのくせ霊感は強い。	Soichiro Kogure[n]Sergeant, my Compilation Office colleague. Looks tough, but hates blood and ghost stories. Strong sixth sense.	
+logic:870	logic_profile	春日雪乃（かすが・ゆきの）[n]旧姓・橘（たちばな）[n]高校時代の同級生で、ぼくの初恋の人。[n]	Yukino Kasuga[n]Maiden name: Tachibana[n]A classmate from high school, and my first love.	
+logic:8cc	logic_profile	春日雪乃（かすが・ゆきの）[n]旧姓・橘（たちばな）[n]高校時代の同級生で、ぼくの初恋の人。[n]夫を自殺で亡くす。	Yukino Kasuga[n]Maiden name: Tachibana[n]A classmate from high school, and my first love. Lost her husband to suicide.	
+logic:93c	logic_profile	春日雪乃。[n]死んでしまった。[n][n]	Yukino Kasuga[n]She's dead now.	
+logic:960	logic_profile	雪乃さんの隣人。[n]三雲荘２０１号室に住んでいる。[n][n]	Yukino-san's neighbor.[n]Lives in room 201 of Mikumo Apartments.	
+logic:998	logic_profile	雪乃さんの隣人。[n]三雲荘２０１号室に住んでいる。[n]２０２号室に幽霊が出ると[n]信じているらしいが……？	Yukino-san's neighbor.[n]Lives in room 201 of Mikumo Apartments. Seems to believe that room 202 is haunted, but...?	
+logic:a00	logic_profile	賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。[n]科学捜査研究所プロファイリングチームに[n]所属。[n]一言では形容しがたい性格の持ち主のようだ。	Kagome Kamoizumi[n]Lieutenant. Belongs to the Forensic Science Laboratory's Profiling Team. Her personality, it seems, defies any simple description.	
+logic:a8c	logic_profile	賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。科捜研のプロファイリングチームに[n]所属し、春日圭一の自殺事件を追っている。[n]性格に難あり。どうにもやりにくい相手だ。	Kagome Kamoizumi[n]Lieutenant, Forensic Science Lab Profiling Team. On the Keiichi Kasuga suicide case. A difficult, tricky character.	
+logic:b30	logic_profile	犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n][n]	Ranko Indou[n]Inspector. Reigns over the Compilation Office.	
+logic:b6c	logic_profile	犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を[n]持つ。	Ranko Indou[n]Inspector. Reigns over the Compilation Office. Spends every day watching TV or betting on the races: hardly the habits of a public servant.	
+logic:bfc	logic_profile	春日さん。雪乃さんの夫。[n]自殺で死亡。[n][n]	Kasuga-san. Yukino-san's husband.[n]Committed suicide.	
+logic:c2c	logic_profile	雪乃さんの夫。６月１日に自宅の[n]三雲荘２０２号室にて首吊り自殺。[n]銀座で画商をしていたが倒産。[n]	Yukino-san's husband. Hanged himself on June 1 at home, in room 202 of Mikumo Apartments. An art dealer in Ginza until he went bankrupt.	
+logic:c90	logic_profile	雪乃さんの夫。[n]三雲荘２０２号室にて首吊り自殺。[n]だが、その死には不審な点が見られる。[n]	Yukino-san's husband.[n]Hanged himself in room 202 of Mikumo Apartments. But there is something suspicious about his death.	
+logic:cec	logic_profile	雪乃の住むアパートの大家。[n][n][n]	The landlady of Yukino's apartment building.	
+logic:d10	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]突然の死を遂げる。[n]	Shizue Kozeki[n]Landlady of Mikumo Apartments.[n]Died a sudden death.	
+logic:d54	logic_profile	雪乃のアパートの大家である古関の娘。[n][n][n]	The daughter of Kozeki, landlady of Yukino's apartment building.	
+logic:d84	logic_profile	雨月霜苑（うづき・そうえん）[n]戦前から戦後にかけて活動していた女流画家。[n]幽霊画、地獄絵図など変わったモチーフばか[n]りを描いていた。	Soen Uzuki[n]Woman painter, active before and after the war. Painted only strange motifs, like ghosts and scenes of hell.	
+logic:e0c	logic_profile	雨月霜苑（うづき・そうえん）[n]戦前から戦後にかけて活動していた女流画家。[n]この世に相当な怒りや恨みを抱いて、[n]２０２号室の絵を描いたようだ。	Soen Uzuki[n]Woman painter, active before and after the war. Seems to have painted room 202's picture in deep rage at the world.	
+logic:e9c	logic_profile	今村浩二（いまむら・こうじ）[n]雪乃のアパートの隣人。[n][n]	Koji Imamura[n]Yukino's neighbor in the apartment building.	
+logic:ed8	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]何か隠しているように見える。[n]	Shizue Kozeki[n]Landlady of Mikumo Apartments.[n]Looks like she is hiding something.	
+logic:f28	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]２０２号室の怪異を知りながらも[n]アパートの賃貸を続けていた。	Shizue Kozeki[n]Landlady of Mikumo Apartments.[n]Knew of room 202's strange events, yet went on renting out rooms.	
+logic:f94	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]具合が悪くなり、床に伏せている。[n]黒い女を見たらしい。	Shizue Kozeki[n]Landlady of Mikumo Apartments.[n]Has fallen ill and is confined to bed. Seems to have seen a woman in black.	
+logic:ffc	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]具合が悪くなり、床に伏せている。[n]首筋に黒々とした痣。	Shizue Kozeki[n]Landlady of Mikumo Apartments.[n]Has fallen ill and is confined to bed. Deep black bruises on her neck.	
+logic:1064	logic_profile	古関和子（こぜき・かずこ）[n]三雲荘の大家の娘。[n]急に具合を悪くした母を心配している。[n]	Kazuko Kozeki[n]Daughter of the Mikumo Apartments landlady. Worried about her mother, who suddenly fell ill.	
+logic:10c0	logic_profile	古関和子（こぜき・かずこ）[n]三雲荘の大家の娘。[n]突然の母の死に憔悴しきった様子。[n]	Kazuko Kozeki[n]Daughter of the Mikumo Apartments landlady. Looks utterly drained by her mother's sudden death.	
+logic:1118	logic_profile	城崎豊（しろさき・ゆたか）[n]三雲荘２０２号室の元住人。[n]生活苦からくる餓死。[n]遺体の胃袋からは大量の新聞紙が検出された。	Yutaka Shirosaki[n]Former tenant of room 202, Mikumo Apartments. Starved to death in poverty, his stomach full of newspaper.	
+logic:1194	logic_profile	小野畑晶（おのはた・あきら）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年１１月１８日、[n]ガスによる無理心中で死亡。	Akira Onohata[n]Former tenant of room 202, Mikumo Apartments. Died in a murder-suicide by gas on November 18, 20XX.	
+logic:1208	logic_profile	小野畑昭江（おのはた・あきえ）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年１１月１８日、[n]ガスによる無理心中で死亡。	Akie Onohata[n]Former tenant of room 202, Mikumo Apartments. Died in a murder-suicide by gas on November 18, 20XX.	
+logic:127c	logic_profile	中上リツ子（なかがみ・りつこ）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年２月４日　失踪期間７年が[n]経過した為、失踪として認定される。	Ritsuko Nakagami[n]Former tenant of room 202, Mikumo Apartments. Declared legally missing on February 4, 20XX, after seven years.	
+logic:1304	logic_profile	鬼哭寺の住職。[n]古くから鬼子母神を祭っている。[n]非公認事件記録あ－１１『㊨』でお世話に[n]なった。	The head priest of Kikokuji Temple, where Kishimojin has long been enshrined. Helped us in Unofficial Case File A-11, 'Oni'.	
+logic:1368	logic_profile	鬼哭寺の住職。[n]古くから鬼子母神を祭っている。[n]非公認事件記録あ－１１『㊨』でお世話に[n]なった。[n]犬童警部と奇妙な縁があるらしい。	The head priest of Kikokuji Temple, where Kishimojin has long been enshrined. Helped us in Unofficial Case File A-11, 'Oni'. Seems to have some curious tie to Inspector Indou.	
+logic:2146	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:2176	logic_topic	隣人は春日圭一をギャンブルに誘った	The neighbor took Keiichi Kasuga gambling	45
+logic:21a6	logic_topic	隣人は春日圭一を自殺に追い込んだ	The neighbor drove Keiichi Kasuga to suicide	45
+logic:21d6	logic_topic	春日圭一の幽霊の噂を知っていた	He knew the rumors of Keiichi Kasuga's ghost	45
+logic:2206	logic_topic	隣人は圭一に噂を吹き込んだ	The neighbor fed Keiichi the rumors	45
+logic:223a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:226a	logic_topic	雪乃は圭一を自殺へ追い込んだ	Yukino drove Keiichi to suicide	45
+logic:229a	logic_topic	雪乃は圭一に日本画を教えた	Yukino taught Keiichi Japanese painting	45
+logic:22ca	logic_topic	雪乃は黒闇天の力で圭一を呪い殺した	Yukino killed Keiichi with Kokuanten's curse	45
+logic:22fa	logic_topic	雪乃は圭一の死を願った	Yukino wished for Keiichi's death	45
+logic:232a	logic_topic	雪乃は圭一を殺した	Yukino killed Keiichi	45
+logic:235e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:238e	logic_topic	圭一は雪乃にギャンブルを教えた	Keiichi taught Yukino to gamble	45
+logic:23be	logic_topic	圭一の初恋は雪乃だった	Keiichi's first love was Yukino	45
+logic:23ee	logic_topic	圭一は雪乃の為に御札を買った	Keiichi bought the charm for Yukino	45
+logic:241e	logic_topic	圭一は雪乃に女の絵を描かせた	Keiichi had Yukino paint the woman's picture	45
+logic:244e	logic_topic	圭一は雪乃との無理心中を図った	Keiichi tried murder-suicide with Yukino	45
+logic:247e	logic_topic	圭一は雪乃にＤＶをはたらいていた	Keiichi was violent toward Yukino	45
+logic:24ae	logic_topic	圭一は雪乃に贋作を作らせていた	Keiichi was making Yukino paint forgeries	45
+logic:24e2	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:2512	logic_topic	賀茂泉警部補は蕎麦アレルギーだ	Lieutenant Kamoizumi is allergic to soba	45
+logic:2542	logic_topic	賀茂泉警部補は幽霊だ	Lieutenant Kamoizumi is a ghost	45
+logic:2572	logic_topic	賀茂泉警部補は観測者だ	Lieutenant Kamoizumi is an observer	45
+logic:25a2	logic_topic	賀茂泉警部補はプロファイリングが得意だ	Lieutenant Kamoizumi is skilled at profiling	45
+logic:25d6	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:2606	logic_topic	圭一の自殺に関して雪乃を疑っている	She suspects Yukino over Keiichi's suicide	45
+logic:2636	logic_topic	雪乃が美術部であったことを疑っている	She suspects Yukino was in the art club	45
+logic:2666	logic_topic	雪乃は幽霊ではないかと疑っている	She suspects Yukino may be a ghost	45
+logic:2696	logic_topic	雪乃が情報隠匿していると疑っている	She suspects Yukino is hiding information	45
+logic:26ca	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:26fa	logic_topic	大家は雪乃のファンクラブ会員だった	The landlady was in Yukino's fan club	45
+logic:272a	logic_topic	大家は雪乃の美術部の顧問だった	The landlady was Yukino's art club adviser	45
+logic:275a	logic_topic	大家は画廊の客だった	The landlady was a gallery customer	45
+logic:278a	logic_topic	大家は雪乃の隣の部屋に暮らしている	The landlady lives next door to Yukino	45
+logic:27ba	logic_topic	雪乃の部屋の過去のことを黙っていた	She kept quiet on the past of Yukino's room	45
+logic:27ee	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:281e	logic_topic	大家の家系は自殺者が多い	Suicide runs in the landlady's family	45
+logic:284e	logic_topic	大家は画廊を経営している	The landlady runs a gallery	45
+logic:287e	logic_topic	大家の家系は貧血が多い	Anemia runs in the landlady's family	45
+logic:28ae	logic_topic	大家は雪乃のアパートを観測していた	The landlady observed Yukino's apartment	45
+logic:28de	logic_topic	古関家はシュウ君を救いたかった	The Kozekis wanted to save Shu-kun	45
+logic:290e	logic_topic	古関家は全員心不全で亡くなった	The Kozekis all died of heart failure	45
+logic:293e	logic_topic	先天性の病気の孫で悩んでいた	The grandson's inborn illness troubled them	45
+logic:296e	logic_topic	古関家はアパートが建て替えられずにいる	The Kozekis can't rebuild the apartments	45
+logic:29a2	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:29d2	logic_topic	雨月は雪乃に日本画を教えた	Uzuki taught Yukino Japanese painting	45
+logic:2a02	logic_topic	雨月は雪乃を画廊へ誘った	Uzuki invited Yukino to the gallery	45
+logic:2a32	logic_topic	雨月は雪乃のアパートで女の絵を描いた	Uzuki painted the woman at Yukino's place	45
+logic:2a62	logic_topic	雨月は雪乃に呪いをかけた	Uzuki put a curse on Yukino	45
+logic:2a96	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:2ac6	logic_topic	警部はギャンブルが大好きだ	The Inspector loves gambling	45
+logic:2af6	logic_topic	警部は日本画が大好きだ	The Inspector loves Japanese paintings	45
+logic:2b26	logic_topic	警部は御札を持っている	The Inspector has a paper charm	45
+logic:2b56	logic_topic	警部は呪いをかけれる	The Inspector can cast curses	45
+logic:2b86	logic_topic	警部はぼくに貧乏神をなすりつけた	The Inspector stuck me with a god of poverty	45
+logic:2bb6	logic_topic	警部はぼくに死神をなすりつけた	The Inspector stuck me with a god of death	45
+logic:2bea	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:2c1a	logic_topic	二人は美術部で出会った	The two met in the art club	45
+logic:2c4a	logic_topic	二人は柔道部で出会った	The two met in the judo club	45
+logic:2c7a	logic_topic	二人は画廊を経営していた	The two ran a gallery	45
+logic:2caa	logic_topic	二人は雨月霜苑のファンだった	The two were fans of Soen Uzuki	45
+logic:2cda	logic_topic	二人は２０２号室で出会った	The two met in room 202	45
+logic:2d0e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:2d3e	logic_topic	とあるアイドルのファンクラブ会員だった	He was in a certain idol's fan club	45
+logic:2d6e	logic_topic	小暮さんは学生時代、美術部だった	Kogure-san was in the art club as a student	45
+logic:2d9e	logic_topic	小暮さんは学生時代、柔道部だった	Kogure-san was in the judo club as a student	45
+logic:2dce	logic_topic	小暮さんは貧血気味だ	Kogure-san is slightly anemic	45
+logic:2dfe	logic_topic	小暮さんは恋人募集中だ	Kogure-san is looking for a girlfriend	45
+logic:2e2e	logic_topic	小暮さんは血液が苦手だ	Kogure-san can't stand blood	45
+logic:2e62	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:2e92	logic_topic	霜苑は呪いを込めて描いた	Soen put a curse into this picture	45
+logic:2ec2	logic_topic	霜苑は巴の死から、この絵を描いた	Soen painted this because of Tomoe's death	45
+logic:2ef2	logic_topic	霜苑は血液を使ってこの絵を描いた	Soen painted this picture with blood	45
+logic:2f22	logic_topic	霜苑は自分の魂をこの絵に込めた	Soen put her soul into this picture	45
+logic:2f56	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:2f86	logic_topic	黒闇天をモチーフに描かれた絵	A picture based on Kokuanten	45
+logic:2fb6	logic_topic	吉祥天をモチーフに描かれた絵	A picture based on Kisshoten	45
+logic:2fe6	logic_topic	貧乏神をモチーフに描かれた絵	A picture based on the god of poverty	45
+logic:3016	logic_topic	黒い女というタイトルの絵	A picture titled 'The Woman in Black'	45
+logic:3046	logic_topic	死神をモチーフに描かれた絵	A picture based on the god of death	45
+logic:3076	logic_topic	巴をモチーフに描かれた絵	A picture based on Tomoe	45
+logic:30aa	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:30da	logic_topic	女の絵が住人をギャンブルに走らせた	The woman's picture drove tenants to gamble	45
+logic:310a	logic_topic	女の絵が住人を自殺に追い込んだ	The woman's picture drove tenants to suicide	45
+logic:313a	logic_topic	女の絵が住人に呪いをかけた	The woman's picture put a curse on tenants	45
+logic:316a	logic_topic	女の絵が住人を心不全にした	The woman's picture made tenants' hearts fail	45
+logic:319a	logic_topic	女の絵が住人を餓死に追い込んだ	The woman's picture starved tenants to death	45
+logic:31ca	logic_topic	女の絵が住人を失踪させた	The woman's picture made tenants disappear	45
+logic:31fa	logic_topic	女の絵によって住人は無理心中した	The woman's picture caused murder-suicides	45
+logic:322a	logic_topic	女の絵から出る毒素に住人はやられた	Toxins in the woman's picture felled tenants	45
+logic:325a	logic_topic	女の絵は住人の願いをかなえた	The woman's picture granted tenants' wishes	45
+logic:328e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:32be	logic_topic	御札は住職が作ったものだった	The priest made the paper charm	45
+logic:32ee	logic_topic	住職は御札の贋作を売っている	The priest sells fake paper charms	45
+logic:331e	logic_topic	住職は鬼哭寺を私物化している	The priest treats Kikokuji Temple as his own	45
+logic:3352	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:3382	logic_topic	警部補は圭一に恋をしてしまった	The Lieutenant fell in love with Keiichi	45
+logic:33b2	logic_topic	警部補は画廊経営に興味があった	The Lieutenant was keen on running a gallery	45
+logic:33e2	logic_topic	警部補は圭一が失踪したと考えている	The Lieutenant thinks Keiichi disappeared	45
+logic:3412	logic_topic	警部補は贋作の捜査をしていた	The Lieutenant was investigating forgeries	45
+logic:3c70	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n][n]	Soichiro Kogure[n]Sergeant. My colleague in the Compilation Office.	
+logic:3cb4	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n]ごつい外見とは裏腹に、血や怪談が大の苦手。[n]そのくせ霊感は強い。	Soichiro Kogure[n]Sergeant, my Compilation Office colleague. Looks tough, but hates blood and ghost stories. Strong sixth sense.	
+logic:3d38	logic_profile	春日雪乃（かすが・ゆきの）[n]旧姓・橘（たちばな）[n]高校時代の同級生で、ぼくの初恋の人。[n]	Yukino Kasuga[n]Maiden name: Tachibana[n]A classmate from high school, and my first love.	
+logic:3d94	logic_profile	春日雪乃（かすが・ゆきの）[n]旧姓・橘（たちばな）[n]高校時代の同級生で、ぼくの初恋の人。[n]夫を自殺で亡くす。	Yukino Kasuga[n]Maiden name: Tachibana[n]A classmate from high school, and my first love. Lost her husband to suicide.	
+logic:3e04	logic_profile	春日雪乃。[n]死んでしまった。[n][n]	Yukino Kasuga[n]She's dead now.	
+logic:3e28	logic_profile	雪乃さんの隣人。[n]三雲荘２０１号室に住んでいる。[n][n]	Yukino-san's neighbor.[n]Lives in room 201 of Mikumo Apartments.	
+logic:3e60	logic_profile	雪乃さんの隣人。[n]三雲荘２０１号室に住んでいる。[n]２０２号室に幽霊が出ると[n]信じているらしいが……？	Yukino-san's neighbor.[n]Lives in room 201 of Mikumo Apartments. Seems to believe that room 202 is haunted, but...?	
+logic:3ec8	logic_profile	賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。[n]科学捜査研究所プロファイリングチームに[n]所属。[n]一言では形容しがたい性格の持ち主のようだ。	Kagome Kamoizumi[n]Lieutenant. Belongs to the Forensic Science Laboratory's Profiling Team. Her personality, it seems, defies any simple description.	
+logic:3f54	logic_profile	賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。科捜研のプロファイリングチームに[n]所属し、春日圭一の自殺事件を追っている。[n]性格に難あり。どうにもやりにくい相手だ。	Kagome Kamoizumi[n]Lieutenant, Forensic Science Lab Profiling Team. On the Keiichi Kasuga suicide case. A difficult, tricky character.	
+logic:3ff8	logic_profile	犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n][n]	Ranko Indou[n]Inspector. Reigns over the Compilation Office.	
+logic:4034	logic_profile	犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を[n]持つ。	Ranko Indou[n]Inspector. Reigns over the Compilation Office. Spends every day watching TV or betting on the races: hardly the habits of a public servant.	
+logic:40c4	logic_profile	春日さん。雪乃さんの夫。[n]自殺で死亡。[n][n]	Kasuga-san. Yukino-san's husband.[n]Committed suicide.	
+logic:40f4	logic_profile	雪乃さんの夫。６月１日に自宅の[n]三雲荘２０２号室にて首吊り自殺。[n]銀座で画商をしていたが倒産。[n]	Yukino-san's husband. Hanged himself on June 1 at home, in room 202 of Mikumo Apartments. An art dealer in Ginza until he went bankrupt.	
+logic:4158	logic_profile	雪乃さんの夫。[n]三雲荘２０２号室にて首吊り自殺。[n]だが、その死には不審な点が見られる。[n]	Yukino-san's husband.[n]Hanged himself in room 202 of Mikumo Apartments. But there is something suspicious about his death.	
+logic:41b4	logic_profile	雪乃の住むアパートの大家。[n][n][n]	The landlady of Yukino's apartment building.	
+logic:41d8	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]突然の死を遂げる。[n]	Shizue Kozeki[n]Landlady of Mikumo Apartments.[n]Died a sudden death.	
+logic:421c	logic_profile	雪乃のアパートの大家である古関の娘。[n][n][n]	The daughter of Kozeki, landlady of Yukino's apartment building.	
+logic:424c	logic_profile	雨月霜苑（うづき・そうえん）[n]戦前から戦後にかけて活動していた女流画家。[n]幽霊画、地獄絵図など変わったモチーフばか[n]りを描いていた。	Soen Uzuki[n]Woman painter, active before and after the war. Painted only strange motifs, like ghosts and scenes of hell.	
+logic:42d4	logic_profile	雨月霜苑（うづき・そうえん）[n]戦前から戦後にかけて活動していた女流画家。[n]この世に相当な怒りや恨みを抱いて、[n]２０２号室の絵を描いたようだ。	Soen Uzuki[n]Woman painter, active before and after the war. Seems to have painted room 202's picture in deep rage at the world.	
+logic:4364	logic_profile	今村浩二（いまむら・こうじ）[n]雪乃のアパートの隣人。[n][n]	Koji Imamura[n]Yukino's neighbor in the apartment building.	
+logic:43a0	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]何か隠しているように見える。[n]	Shizue Kozeki[n]Landlady of Mikumo Apartments.[n]Looks like she is hiding something.	
+logic:43f0	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]２０２号室の怪異を知りながらも[n]アパートの賃貸を続けていた。	Shizue Kozeki[n]Landlady of Mikumo Apartments.[n]Knew of room 202's strange events, yet went on renting out rooms.	
+logic:445c	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]具合が悪くなり、床に伏せている。[n]黒い女を見たらしい。	Shizue Kozeki[n]Landlady of Mikumo Apartments.[n]Has fallen ill and is confined to bed. Seems to have seen a woman in black.	
+logic:44c4	logic_profile	古関静江（こぜき・しずえ）[n]三雲荘の大家。[n]具合が悪くなり、床に伏せている。[n]首筋に黒々とした痣。	Shizue Kozeki[n]Landlady of Mikumo Apartments.[n]Has fallen ill and is confined to bed. Deep black bruises on her neck.	
+logic:452c	logic_profile	古関和子（こぜき・かずこ）[n]三雲荘の大家の娘。[n]急に具合を悪くした母を心配している。[n]	Kazuko Kozeki[n]Daughter of the Mikumo Apartments landlady. Worried about her mother, who suddenly fell ill.	
+logic:4588	logic_profile	古関和子（こぜき・かずこ）[n]三雲荘の大家の娘。[n]突然の母の死に憔悴しきった様子。[n]	Kazuko Kozeki[n]Daughter of the Mikumo Apartments landlady. Looks utterly drained by her mother's sudden death.	
+logic:45e0	logic_profile	城崎豊（しろさき・ゆたか）[n]三雲荘２０２号室の元住人。[n]生活苦からくる餓死。[n]遺体の胃袋からは大量の新聞紙が検出された。	Yutaka Shirosaki[n]Former tenant of room 202, Mikumo Apartments. Starved to death in poverty, his stomach full of newspaper.	
+logic:465c	logic_profile	小野畑晶（おのはた・あきら）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年１１月１８日、[n]ガスによる無理心中で死亡。	Akira Onohata[n]Former tenant of room 202, Mikumo Apartments. Died in a murder-suicide by gas on November 18, 20XX.	
+logic:46d0	logic_profile	小野畑昭江（おのはた・あきえ）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年１１月１８日、[n]ガスによる無理心中で死亡。	Akie Onohata[n]Former tenant of room 202, Mikumo Apartments. Died in a murder-suicide by gas on November 18, 20XX.	
+logic:4744	logic_profile	中上リツ子（なかがみ・りつこ）[n]三雲荘２０２号室の元住人。[n]２０ＸＸ年２月４日　失踪期間７年が[n]経過した為、失踪として認定される。	Ritsuko Nakagami[n]Former tenant of room 202, Mikumo Apartments. Declared legally missing on February 4, 20XX, after seven years.	
+logic:47cc	logic_profile	鬼哭寺の住職。[n]古くから鬼子母神を祭っている。[n]非公認事件記録あ－１１『㊨』でお世話に[n]なった。	The head priest of Kikokuji Temple, where Kishimojin has long been enshrined. Helped us in Unofficial Case File A-11, 'Oni'.	
+logic:4830	logic_profile	鬼哭寺の住職。[n]古くから鬼子母神を祭っている。[n]非公認事件記録あ－１１『㊨』でお世話に[n]なった。[n]犬童警部と奇妙な縁があるらしい。	The head priest of Kikokuji Temple, where Kishimojin has long been enshrined. Helped us in Unofficial Case File A-11, 'Oni'. Seems to have some curious tie to Inspector Indou.	
+logic:560e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:563e	logic_topic	隣人は春日圭一をギャンブルに誘った	The neighbor took Keiichi Kasuga gambling	45
+logic:566e	logic_topic	隣人は春日圭一を自殺に追い込んだ	The neighbor drove Keiichi Kasuga to suicide	45
+logic:569e	logic_topic	春日圭一の幽霊の噂を知っていた	He knew the rumors of Keiichi Kasuga's ghost	45
+logic:56ce	logic_topic	隣人は圭一に噂を吹き込んだ	The neighbor fed Keiichi the rumors	45
+logic:5702	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:5732	logic_topic	雪乃は圭一を自殺へ追い込んだ	Yukino drove Keiichi to suicide	45
+logic:5762	logic_topic	雪乃は圭一に日本画を教えた	Yukino taught Keiichi Japanese painting	45
+logic:5792	logic_topic	雪乃は黒闇天の力で圭一を呪い殺した	Yukino killed Keiichi with Kokuanten's curse	45
+logic:57c2	logic_topic	雪乃は圭一の死を願った	Yukino wished for Keiichi's death	45
+logic:57f2	logic_topic	雪乃は圭一を殺した	Yukino killed Keiichi	45
+logic:5826	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:5856	logic_topic	圭一は雪乃にギャンブルを教えた	Keiichi taught Yukino to gamble	45
+logic:5886	logic_topic	圭一の初恋は雪乃だった	Keiichi's first love was Yukino	45
+logic:58b6	logic_topic	圭一は雪乃の為に御札を買った	Keiichi bought the charm for Yukino	45
+logic:58e6	logic_topic	圭一は雪乃に女の絵を描かせた	Keiichi had Yukino paint the woman's picture	45
+logic:5916	logic_topic	圭一は雪乃との無理心中を図った	Keiichi tried murder-suicide with Yukino	45
+logic:5946	logic_topic	圭一は雪乃にＤＶをはたらいていた	Keiichi was violent toward Yukino	45
+logic:5976	logic_topic	圭一は雪乃に贋作を作らせていた	Keiichi was making Yukino paint forgeries	45
+logic:59aa	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:59da	logic_topic	賀茂泉警部補は蕎麦アレルギーだ	Lieutenant Kamoizumi is allergic to soba	45
+logic:5a0a	logic_topic	賀茂泉警部補は幽霊だ	Lieutenant Kamoizumi is a ghost	45
+logic:5a3a	logic_topic	賀茂泉警部補は観測者だ	Lieutenant Kamoizumi is an observer	45
+logic:5a6a	logic_topic	賀茂泉警部補はプロファイリングが得意だ	Lieutenant Kamoizumi is skilled at profiling	45
+logic:5a9e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:5ace	logic_topic	圭一の自殺に関して雪乃を疑っている	She suspects Yukino over Keiichi's suicide	45
+logic:5afe	logic_topic	雪乃が美術部であったことを疑っている	She suspects Yukino was in the art club	45
+logic:5b2e	logic_topic	雪乃は幽霊ではないかと疑っている	She suspects Yukino may be a ghost	45
+logic:5b5e	logic_topic	雪乃が情報隠匿していると疑っている	She suspects Yukino is hiding information	45
+logic:5b92	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:5bc2	logic_topic	大家は雪乃のファンクラブ会員だった	The landlady was in Yukino's fan club	45
+logic:5bf2	logic_topic	大家は雪乃の美術部の顧問だった	The landlady was Yukino's art club adviser	45
+logic:5c22	logic_topic	大家は画廊の客だった	The landlady was a gallery customer	45
+logic:5c52	logic_topic	大家は雪乃の隣の部屋に暮らしている	The landlady lives next door to Yukino	45
+logic:5c82	logic_topic	雪乃の部屋の過去のことを黙っていた	She kept quiet on the past of Yukino's room	45
+logic:5cb6	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:5ce6	logic_topic	大家の家系は自殺者が多い	Suicide runs in the landlady's family	45
+logic:5d16	logic_topic	大家は画廊を経営している	The landlady runs a gallery	45
+logic:5d46	logic_topic	大家の家系は貧血が多い	Anemia runs in the landlady's family	45
+logic:5d76	logic_topic	大家は雪乃のアパートを観測していた	The landlady observed Yukino's apartment	45
+logic:5da6	logic_topic	古関家はシュウ君を救いたかった	The Kozekis wanted to save Shu-kun	45
+logic:5dd6	logic_topic	古関家は全員心不全で亡くなった	The Kozekis all died of heart failure	45
+logic:5e06	logic_topic	先天性の病気の孫で悩んでいた	The grandson's inborn illness troubled them	45
+logic:5e36	logic_topic	古関家はアパートが建て替えられずにいる	The Kozekis can't rebuild the apartments	45
+logic:5e6a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:5e9a	logic_topic	雨月は雪乃に日本画を教えた	Uzuki taught Yukino Japanese painting	45
+logic:5eca	logic_topic	雨月は雪乃を画廊へ誘った	Uzuki invited Yukino to the gallery	45
+logic:5efa	logic_topic	雨月は雪乃のアパートで女の絵を描いた	Uzuki painted the woman at Yukino's place	45
+logic:5f2a	logic_topic	雨月は雪乃に呪いをかけた	Uzuki put a curse on Yukino	45
+logic:5f5e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:5f8e	logic_topic	警部はギャンブルが大好きだ	The Inspector loves gambling	45
+logic:5fbe	logic_topic	警部は日本画が大好きだ	The Inspector loves Japanese paintings	45
+logic:5fee	logic_topic	警部は御札を持っている	The Inspector has a paper charm	45
+logic:601e	logic_topic	警部は呪いをかけれる	The Inspector can cast curses	45
+logic:604e	logic_topic	警部はぼくに貧乏神をなすりつけた	The Inspector stuck me with a god of poverty	45
+logic:607e	logic_topic	警部はぼくに死神をなすりつけた	The Inspector stuck me with a god of death	45
+logic:60b2	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:60e2	logic_topic	二人は美術部で出会った	The two met in the art club	45
+logic:6112	logic_topic	二人は柔道部で出会った	The two met in the judo club	45
+logic:6142	logic_topic	二人は画廊を経営していた	The two ran a gallery	45
+logic:6172	logic_topic	二人は雨月霜苑のファンだった	The two were fans of Soen Uzuki	45
+logic:61a2	logic_topic	二人は２０２号室で出会った	The two met in room 202	45
+logic:61d6	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:6206	logic_topic	とあるアイドルのファンクラブ会員だった	He was in a certain idol's fan club	45
+logic:6236	logic_topic	小暮さんは学生時代、美術部だった	Kogure-san was in the art club as a student	45
+logic:6266	logic_topic	小暮さんは学生時代、柔道部だった	Kogure-san was in the judo club as a student	45
+logic:6296	logic_topic	小暮さんは貧血気味だ	Kogure-san is slightly anemic	45
+logic:62c6	logic_topic	小暮さんは恋人募集中だ	Kogure-san is looking for a girlfriend	45
+logic:62f6	logic_topic	小暮さんは血液が苦手だ	Kogure-san can't stand blood	45
+logic:632a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:635a	logic_topic	霜苑は呪いを込めて描いた	Soen put a curse into this picture	45
+logic:638a	logic_topic	霜苑は巴の死から、この絵を描いた	Soen painted this because of Tomoe's death	45
+logic:63ba	logic_topic	霜苑は血液を使ってこの絵を描いた	Soen painted this picture with blood	45
+logic:63ea	logic_topic	霜苑は自分の魂をこの絵に込めた	Soen put her soul into this picture	45
+logic:641e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:644e	logic_topic	黒闇天をモチーフに描かれた絵	A picture based on Kokuanten	45
+logic:647e	logic_topic	吉祥天をモチーフに描かれた絵	A picture based on Kisshoten	45
+logic:64ae	logic_topic	貧乏神をモチーフに描かれた絵	A picture based on the god of poverty	45
+logic:64de	logic_topic	黒い女というタイトルの絵	A picture titled 'The Woman in Black'	45
+logic:650e	logic_topic	死神をモチーフに描かれた絵	A picture based on the god of death	45
+logic:653e	logic_topic	巴をモチーフに描かれた絵	A picture based on Tomoe	45
+logic:6572	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:65a2	logic_topic	女の絵が住人をギャンブルに走らせた	The woman's picture drove tenants to gamble	45
+logic:65d2	logic_topic	女の絵が住人を自殺に追い込んだ	The woman's picture drove tenants to suicide	45
+logic:6602	logic_topic	女の絵が住人に呪いをかけた	The woman's picture put a curse on tenants	45
+logic:6632	logic_topic	女の絵が住人を心不全にした	The woman's picture made tenants' hearts fail	45
+logic:6662	logic_topic	女の絵が住人を餓死に追い込んだ	The woman's picture starved tenants to death	45
+logic:6692	logic_topic	女の絵が住人を失踪させた	The woman's picture made tenants disappear	45
+logic:66c2	logic_topic	女の絵によって住人は無理心中した	The woman's picture caused murder-suicides	45
+logic:66f2	logic_topic	女の絵から出る毒素に住人はやられた	Toxins in the woman's picture felled tenants	45
+logic:6722	logic_topic	女の絵は住人の願いをかなえた	The woman's picture granted tenants' wishes	45
+logic:6756	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:6786	logic_topic	御札は住職が作ったものだった	The priest made the paper charm	45
+logic:67b6	logic_topic	住職は御札の贋作を売っている	The priest sells fake paper charms	45
+logic:67e6	logic_topic	住職は鬼哭寺を私物化している	The priest treats Kikokuji Temple as his own	45
+logic:681a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:684a	logic_topic	警部補は圭一に恋をしてしまった	The Lieutenant fell in love with Keiichi	45
+logic:687a	logic_topic	警部補は画廊経営に興味があった	The Lieutenant was keen on running a gallery	45
+logic:68aa	logic_topic	警部補は圭一が失踪したと考えている	The Lieutenant thinks Keiichi disappeared	45
+logic:68da	logic_topic	警部補は贋作の捜査をしていた	The Lieutenant was investigating forgeries	45
+logic:731c	logic_profile	宮本舞（みやもと・まい）[n]ストーカー被害に遭っている女性。[n]庁内をたらい回しにされているところを[n]賀茂泉警部補が連れてきた。	Mai Miyamoto[n]Woman with a stalker. Was being sent from desk to desk at headquarters until Lieutenant Kamoizumi brought her to us.	
+logic:739c	logic_profile	宮本舞（みやもと・まい）[n]ストーカー被害に遭っている女性。[n]占い師。夢の中で見たストーカーに[n]狙われていると言うが……。	Mai Miyamoto[n]Woman with a stalker. A diviner. Says she is being targeted by the stalker she saw in her dreams, but...	
+logic:7418	logic_profile	宮本舞（みやもと・まい）[n]ストーカー被害に遭っている女性。[n]ＪＯＦ事件の唯一の目撃者であり、[n]夢の中で見たストーカーに狙われている。	Mai Miyamoto[n]Woman with a stalker. The only witness in the JOF case, now targeted by the stalker she saw in her dreams.	
+logic:74a0	logic_profile	宮本舞（みやもと・まい）[n]ストーカー被害に遭っている女性。[n]ＪＯＦ事件の唯一の目撃者。本人は夢の中で[n]見たストーカーに狙われていると言うが……。	Mai Miyamoto[n]Woman with a stalker. The only witness in the JOF case. Says the stalker she saw in her dreams is after her, but...	
+logic:7534	logic_profile	宮本篤（みやもと・あつし）[n]都議会議員。宮本舞の父親。[n]威圧的で、警察が娘の周囲をうろつくのを[n]嫌っている。国政に打って出る予定らしい。	Atsushi Miyamoto[n]Tokyo assemblyman, Mai Miyamoto's father. Overbearing. Wants no police near her. Plans to enter national politics.	
+logic:75c0	logic_profile	宮本篤（みやもと・あつし）[n]死亡。[n][n]	Atsushi Miyamoto[n]Deceased.	
+logic:75ec	logic_profile	曽我若菜（そが・わかな）[n]舞さんは本当は若菜さんだったのだ。[n][n]	Wakana Soga[n]Mai-san was really Wakana-san.	
+logic:7630	logic_profile	曽我哲治（そが・てつじ）[n]宮本舞が住むマンションの管理人。[n]亡くなった奥さんは宮本舞の母と双子の姉妹。[n]宮本舞の実の叔父にあたる。	Tetsuji Soga[n]Manager of Mai Miyamoto's building, and her real uncle. His late wife and Mai's mother were twin sisters.	
+logic:76b8	logic_profile	曽我哲治（そが・てつじ）[n]宮本舞の叔父で、マンションの管理人。[n]ＪＯＦ事件で娘の若菜を失っており、[n]舞を実の娘のように可愛がっている。	Tetsuji Soga[n]Mai Miyamoto's uncle and building manager. Lost his daughter Wakana in the JOF case; loves Mai like his own.	
+logic:7744	logic_profile	曽我哲治（そが・てつじ）[n]死亡。[n][n]	Tetsuji Soga[n]Deceased.	
+logic:776c	logic_profile	草壁太一（くさかべ・たいち）[n]宮本舞の幼馴染み。[n]幼い頃に引っ越したきりになっていたが、[n]３ヶ月前に帰国した。	Taichi Kusakabe[n]Mai Miyamoto's childhood friend. Moved away when he was small, and came back to Japan three months ago.	
+logic:77e0	logic_profile	草壁太一（くさかべ・たいち）[n]宮本舞の幼馴染み。初恋の相手である舞に[n]心を寄せている。幼い頃に引っ越したきりに[n]なっていたが、３ヶ月前に帰国した。[n]元・左利き。	Taichi Kusakabe[n]Mai Miyamoto's childhood friend. In love with Mai, his first love. Moved away when he was small; came back to Japan three months ago. Once left-handed.	
+logic:7884	logic_profile	草壁太一（くさかべ・たいち）[n]死亡。[n][n]	Taichi Kusakabe[n]Deceased.	
+logic:78b0	logic_profile	野上和志（のがみ・かずし）[n]占い師の宮本舞にしつこく付きまとう人物。[n]彼がストーカーなのか……？[n]	Kazushi Nogami[n]Persistently follows the diviner Mai Miyamoto around. Is he the stalker...?	
+logic:7918	logic_profile	野上和志（のがみ・かずし）[n]占い師の宮本舞にしつこく付きまとう人物。[n]元刑事で、ＪＯＦ事件を追っていた。[n]	Kazushi Nogami[n]Persistently follows the diviner Mai Miyamoto around. A former detective who was pursuing the JOF case.	
+logic:7988	logic_profile	野上和志（のがみ・かずし）[n]占い師の宮本舞にしつこく付きまとっていた[n]人物。元刑事で、ＪＯＦ事件を追っていた。[n]自宅アパートにて無残な最期を遂げる。	Kazushi Nogami[n]Persistently followed the diviner Mai Miyamoto. Ex-detective on the JOF case. Met a gruesome end in his apartment.	
+logic:7a20	logic_profile	ＪＯＦ事件で目撃されたと言われる[n]黒いレインコートの人物。[n][n]	The figure in the black raincoat, said to have been seen in the JOF case.	
+logic:7a64	logic_profile	アーミーナイフで、ぼくらに襲いかかってき[n]た人物。[n]『これいじょう　みやもとまいに　ちかづく[n]な』と書いた紙を残していった。[n]	The figure who attacked us with an army knife.[n]Left behind a note that read, 'Come no closer to Mai Miyamoto.'	
+logic:7ae4	logic_profile	アーミーナイフで、ぼくらに襲いかかってき[n]た人物。[n]『これいじょう　みやもとまいに　ちかづく[n]な』と書いた紙を残していった。左利き。[n]	The figure who attacked us with an army knife.[n]Left behind a note that read, 'Come no closer to Mai Miyamoto.' Left-handed.	
+logic:7b6c	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n]ごつい外見とは裏腹に、血や怪談が大の苦手。[n]そのくせ霊感は強い。	Soichiro Kogure[n]Sergeant, my Compilation Office colleague. Looks tough, but hates blood and ghost stories. Strong sixth sense.	
+logic:7bf0	logic_profile	賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。編纂室のメンバーとして配属される。[n]プロファイラーとしての能力以外にも多彩な[n]才能を持つが、性格に大いに難あり。	Kagome Kamoizumi[n]Lieutenant, assigned to the Compilation Office. Many talents besides profiling, but a very difficult woman.	
+logic:7c90	logic_profile	間宮ゆうか（まみや・ゆうか）[n]須未乃大学の学生で、霧崎の教え子。[n]自称・オカルトジャーナリスト。[n]何かと編纂室の事件に首を突っ込みたがる。	Yuuka Mamiya[n]Kirisaki's student at Sumino University. Self-styled occult journalist. Meddles in Compilation Office cases.	
+logic:7d20	logic_profile	霧崎水明（きりさき・すいめい）[n]須未乃大学で講師を務める民俗学者。[n]ぼくの義理の兄。怪異事件の捜査では[n]貴重な知識・情報を提供してくれる。	Suimei Kirisaki[n]Folklorist, lecturer at Sumino University. My adoptive brother. A valued source of knowledge on strange cases.	
+logic:7db0	logic_profile	式部人見（しきぶ・ひとみ）[n]鴨根大学付属病院の監察医にして、同大学の[n]助教授として教鞭をとっている。法医学の[n]プロフェッショナルで、彼女の意見は[n]捜査方針の決定に欠かせない。	Hitomi Shikibu[n]Medical examiner at Kamone University Hospital, and associate professor there. A forensic medicine expert whose opinion is vital to our cases.	
+logic:7e60	logic_profile	犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を[n]持つ。	Ranko Indou[n]Inspector. Reigns over the Compilation Office. Spends every day watching TV or betting on the races: hardly the habits of a public servant.	
+logic:7ef0	logic_profile	道明寺秋彦（どうみょうじ・あきひこ）[n]あ－１１号『㊨』事件で、情報提供してくれ[n]た捜査一課の刑事。だが、実際にはそのよう[n]な刑事は存在せず、正体は謎に包まれている。	Akihiko Domyoji[n]First Investigation Division detective who gave us tips in A-11, the 'Oni' case. But no such man exists. A mystery.	
+logic:7f98	logic_profile	宮本舞（みやもと・まい）[n]実は彼女が宮本舞さんだったのだ。[n][n]	Mai Miyamoto[n]She really was Mai Miyamoto-san after all.	
+logic:7fdc	logic_profile	曽我若菜（そが・わかな）[n]曽我哲治の娘で宮本舞の従姉妹。[n]何者かに殺されたらしい。[n]	Wakana Soga[n]Tetsuji Soga's daughter and Mai Miyamoto's cousin. It seems she was murdered by someone.	
+logic:8034	logic_profile	曽我若菜（そが・わかな）[n]曽我哲治の娘で宮本舞の従姉妹。[n]１０年前、ＪＯＦ事件で殺された[n]最後の犠牲者。	Wakana Soga[n]Tetsuji Soga's daughter and Mai Miyamoto's cousin. The last victim killed in the JOF case, ten years ago.	
+logic:8d6a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:8d9a	logic_topic	二人は親子の関係にある	The two are parent and child	45
+logic:8dca	logic_topic	二人は叔父と姪の関係にある	The two are uncle and niece	45
+logic:8dfa	logic_topic	彼女は曽我さんに殺された	She was killed by Soga-san	45
+logic:8e2e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:8e5e	logic_topic	曽我さんは舞さんを心配しすぎる	Soga-san worries too much about Mai-san	45
+logic:8e8e	logic_topic	曽我さんは舞さんの夢占いに反対している	Soga-san opposes Mai-san's dream divination	45
+logic:8ebe	logic_topic	二人は親子の関係にある	The two are parent and child	45
+logic:8eee	logic_topic	曽我さんは舞さんを監視している	Soga-san is watching Mai-san	45
+logic:8f1e	logic_topic	二人は叔父と姪の関係にある	The two are uncle and niece	45
+logic:8f52	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:8f82	logic_topic	二人は親子の関係にある	The two are parent and child	45
+logic:8fb2	logic_topic	二人は叔父と姪の関係にある	The two are uncle and niece	45
+logic:8fe2	logic_topic	曽我さんは舞さんの仕事の客だった	Soga-san was a client of Mai-san's	45
+logic:9012	logic_topic	舞さんは曽我さんのせいで記憶を失った	Mai-san lost her memory because of Soga-san	45
+logic:9042	logic_topic	舞さんは曽我さんを監視していた	Mai-san was watching Soga-san	45
+logic:9076	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:90a6	logic_topic	二人は予知夢で繋がっている	The two are linked by precognitive dreams	45
+logic:90d6	logic_topic	二人は夢占いで繋がっている	The two are linked by dream divination	45
+logic:9106	logic_topic	二人は双子の関係にある	The two are twins	45
+logic:9136	logic_topic	二人は幼馴染みの関係にある	The two are childhood friends	45
+logic:9166	logic_topic	二人は従姉妹の関係にある	The two are cousins	45
+logic:9196	logic_topic	舞さんは若菜さんに憑依されている	Mai-san is possessed by Wakana-san	45
+logic:91c6	logic_topic	舞さんは若菜さんと入れ替わっている	Mai-san has traded places with Wakana-san	45
+logic:91f6	logic_topic	舞さんは人格を自作自演している	Mai-san is acting out a false personality	45
+logic:922a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:925a	logic_topic	宮本篤は心配性だ	Atsushi Miyamoto is a worrier	45
+logic:928a	logic_topic	宮本篤は夢占い師だ	Atsushi Miyamoto is a dream diviner	45
+logic:92ba	logic_topic	宮本篤はマンションの管理人をしている	Atsushi Miyamoto is a building manager	45
+logic:92ea	logic_topic	宮本篤は地元の名士だ	Atsushi Miyamoto is a prominent local man	45
+logic:931a	logic_topic	宮本篤は都議会議員	Atsushi Miyamoto is a Tokyo assemblyman	45
+logic:934a	logic_topic	宮本篤は元刑事だ。	Atsushi Miyamoto is a former detective	45
+logic:937a	logic_topic	宮本篤は選挙に出る予定だ	Atsushi Miyamoto plans to run for office	45
+logic:93ae	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:93de	logic_topic	二人は親子の関係にある	The two are parent and child	45
+logic:940e	logic_topic	二人はスキャンダルを恐れている	The two fear a scandal	45
+logic:943e	logic_topic	舞さんを盗聴したのは宮本篤だ	Atsushi Miyamoto eavesdropped on Mai-san	45
+logic:946e	logic_topic	二人はテニスで世界一を目指していた	The two aimed to be tennis world champions	45
+logic:949e	logic_topic	二人は叔父と姪の関係にある	The two are uncle and niece	45
+logic:94d2	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:9502	logic_topic	野上さんは曽我さんの予知夢を見た	Nogami-san's precognitive dream: Soga-san	45
+logic:9532	logic_topic	野上さんは曽我さんをストーキングした	Nogami-san stalked Soga-san	45
+logic:9562	logic_topic	曽我さんのスキャンダルが欲しかった	He wanted a scandal on Soga-san	45
+logic:9592	logic_topic	野上さんは曽我さんの何かを見てしまった	Nogami-san saw something about Soga-san	45
+logic:95c2	logic_topic	野上さんは曽我さんを監視していた	Nogami-san was watching Soga-san	45
+logic:95f6	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:9626	logic_topic	黒いレインコートは野上さんに恋していた	The Raincoat was in love with Nogami-san	45
+logic:9656	logic_topic	黒いレインコートは野上さんに憑依した	The Raincoat possessed Nogami-san	45
+logic:9686	logic_topic	黒いレインコートは野上さんを監視していた	The Raincoat was watching Nogami-san	45
+logic:96b6	logic_topic	黒いレインコートは野上さんに圧力をかけた	The Raincoat put pressure on Nogami-san	45
+logic:96e6	logic_topic	黒いレインコートは野上さんに興味は無い	The Raincoat has no interest in Nogami-san	45
+logic:9716	logic_topic	黒いレインコートは野上さんを殺害した	The Raincoat murdered Nogami-san	45
+logic:974a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:977a	logic_topic	草壁さんは舞さんを心配していた	Kusakabe-san was worried about Mai-san	45
+logic:97aa	logic_topic	草壁さんは舞さんに手紙を送っていた	Kusakabe-san was sending Mai-san letters	45
+logic:97da	logic_topic	草壁さんは舞さんの独り暮らしを#サポートする	Kusakabe-san helps Mai-san live on her own	45
+logic:980a	logic_topic	草壁さんは舞さんをストーキングしていた	Kusakabe-san was stalking Mai-san	45
+logic:983a	logic_topic	二人は幼馴染みだ	The two are childhood friends	45
+logic:986a	logic_topic	二人は友人以上恋人未満といったところ	More than friends, less than lovers	45
+logic:989a	logic_topic	二人は恋心を抱いている	The two are in love	45
+logic:98ca	logic_topic	二人は実はお互いに関心が無い	The two have no real interest in each other	45
+logic:98fe	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:992e	logic_topic	事件のせいで舞さんは血液恐怖症になった	The case gave Mai-san a fear of blood	45
+logic:995e	logic_topic	舞さんは夢占いでＪＯＦ事件を知った	Dream divination told Mai-san of the JOF case	45
+logic:998e	logic_topic	ＪＯＦ事件は舞さんの狂言だ	The JOF case is a hoax by Mai-san	45
+logic:99be	logic_topic	舞さんがＪＯＦ事件を目撃したというのは嘘	Mai-san lied about witnessing the JOF case	45
+logic:99ee	logic_topic	舞さんはＪＯＦ事件の一部を目撃した	Mai-san witnessed part of the JOF case	45
+logic:9a1e	logic_topic	ＪＯＦ事件後、テニスをしなくなった	She quit playing tennis after the JOF case	45
+logic:9a4e	logic_topic	舞さんはＪＯＦ事件の犯人を知っている	Mai-san knows the culprit in the JOF case	45
+logic:9a82	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:9ab2	logic_topic	野上はＪＯＦ事件の予知夢を見た	Nogami's precognitive dream: the JOF case	45
+logic:9ae2	logic_topic	野上はＪＯＦ事件と夢占いを関連付けた	Nogami tied the JOF case to dream divination	45
+logic:9b12	logic_topic	野上はＪＯＦ事件を狂言だと思っていた	Nogami thought the JOF case was a hoax	45
+logic:9b42	logic_topic	野上はＪＯＦ事件を目撃した	Nogami witnessed the JOF case	45
+logic:9b72	logic_topic	野上はＪＯＦ事件の捜査を中断していた	Nogami had halted the JOF case investigation	45
+logic:9ba2	logic_topic	野上はＪＯＦ事件の時効を待っている	Nogami is waiting for the JOF case to expire	45
+logic:9bd2	logic_topic	野上は元刑事だ	Nogami is a former detective	45
+logic:9c02	logic_topic	刑事を辞めてまでＪＯＦ事件に固執した	He quit the force to pursue the JOF case	45
+logic:9c36	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:9c66	logic_topic	黒いレインコートの正体は舞さんだ	Mai-san is the one in the black raincoat	45
+logic:9c96	logic_topic	黒いレインコートの正体は曽我さんだ	Soga-san is the one in the black raincoat	45
+logic:9cc6	logic_topic	黒いレインコートの正体は宮本さんだ	Miyamoto-san is the one in the black raincoat	45
+logic:9cf6	logic_topic	黒いレインコートの正体は草壁さんだ	Kusakabe-san is the one in the black raincoat	45
+logic:9d26	logic_topic	黒いレインコートの正体は若菜さんだ	Wakana-san is the one in the black raincoat	45
+logic:9d5a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:9d8a	logic_topic	黒いレインコートはＪＯＦ事件の目撃者だ	The Raincoat witnessed the JOF case	45
+logic:9dba	logic_topic	黒いレインコートはＪＯＦ事件を#監視していた	The Raincoat was watching the JOF case	45
+logic:9dea	logic_topic	黒いレインコートはＪＯＦ事件をもみ消した	The Raincoat covered up the JOF case	45
+logic:9e1a	logic_topic	黒いレインコートはＪＯＦ事件に興味が無い	The Raincoat has no interest in the JOF case	45
+logic:9e4a	logic_topic	黒いレインコートはＪＯＦ事件の犯人だ	The Raincoat is the culprit in the JOF case	45
+logic:9e7e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:9eae	logic_topic	野上は彼女に対して心配性だった	Nogami worried too much about her	45
+logic:9ede	logic_topic	野上は彼女に手紙を送った	Nogami sent her letters	45
+logic:9f0e	logic_topic	彼女の部屋に血文字を書いたのは野上だ	Nogami wrote the words in blood in her room	45
+logic:9f3e	logic_topic	野上は彼女のストーカーだ	Nogami is her stalker	45
+logic:9f6e	logic_topic	野上は彼女に夢占いを頼んだ	Nogami asked her for dream divination	45
+logic:9f9e	logic_topic	野上は彼女のスキャンダルを追っていた	Nogami was after a scandal about her	45
+logic:9fce	logic_topic	野上は彼女に脅迫状を送った	Nogami sent her threatening letters	45
+logic:9ffe	logic_topic	野上は彼女を盗聴していた	Nogami was eavesdropping on her	45
+logic:a02e	logic_topic	野上は彼女の部屋に御札を貼った	Nogami put a paper charm up in her room	45
+logic:a05e	logic_topic	野上は彼女を記憶喪失だと思っていた	Nogami thought she had amnesia	45
+logic:a092	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:a0c2	logic_topic	黒いレインコートの人物は実は道明寺	Domyoji is the one in the black raincoat	45
+logic:a0f2	logic_topic	道明寺は正体不明としか言いようが無い	Domyoji's identity is a complete mystery	45
+logic:a122	logic_topic	道明寺も監視しているのかもしれない	Domyoji may be watching, too	45
+logic:a152	logic_topic	道明寺の中身は入れ替わっている	Domyoji has been swapped with someone else	45
+logic:a182	logic_topic	犯人は道明寺	The culprit is Domyoji	45
+logic:a1b6	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:a1e6	logic_topic	二人は友人以上恋人未満？	More than friends, less than lovers?	45
+logic:a216	logic_topic	二人とも演技性人格障害の疑いがある	Both may have histrionic personality disorder	45
+logic:a246	logic_topic	二人はプレッシャーをかけあっている	The two are putting pressure on each other	45
+logic:a27a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:a2aa	logic_topic	警部補は小暮さんが心配でたまらない	The Lieutenant is so worried for Kogure-san	45
+logic:a2da	logic_topic	警部補は小暮さんをビクビクさせるのが趣味	The Lieutenant's hobby: scaring Kogure-san	45
+logic:a30a	logic_topic	警部補は小動物を#見るかのように・・・・・・	To the Lieutenant, he's like a critter...	45
+logic:a33a	logic_topic	警部補は小暮さんをストーキングしている	The Lieutenant is stalking Kogure-san	45
+logic:a36a	logic_topic	小暮さんは警部補のペットだ	Kogure-san is the Lieutenant's pet	45
+logic:a39a	logic_topic	警部補は小暮さんを監視している	The Lieutenant is watching Kogure-san	45
+logic:a3ca	logic_topic	警部補は小暮さんに関心が無い	The Lieutenant has no interest in Kogure-san	45
+logic:a3fe	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:a42e	logic_topic	草壁さんは彼女を心配していた	Kusakabe-san was worried about her	45
+logic:a45e	logic_topic	草壁さんは彼女に手紙を送っていた	Kusakabe-san was sending her letters	45
+logic:a48e	logic_topic	草壁さんは彼女の独り暮らしをサポートする	Kusakabe-san helps her live on her own	45
+logic:a4be	logic_topic	草壁さんは彼女をストーキングしていた	Kusakabe-san was stalking her	45
+logic:a4ee	logic_topic	二人は幼馴染みだ	The two are childhood friends	45
+logic:a51e	logic_topic	二人は友達以上恋人未満といったとこ	More than friends, less than lovers	45
+logic:a54e	logic_topic	二人は恋心を抱いている	The two are in love	45
+logic:a57e	logic_topic	二人は実はお互いに関心が無い	The two have no real interest in each other	45
+logic:a5b2	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:a5e2	logic_topic	二人は親子の関係にある	The two are parent and child	45
+logic:a612	logic_topic	二人は叔父と姪の関係にある	The two are uncle and niece	45
+logic:a642	logic_topic	曽我さんは彼女の仕事の客だった	Soga-san was a client of hers	45
+logic:a672	logic_topic	彼女は曽我さんのせいで記憶を失った	She lost her memory because of Soga-san	45
+logic:a6a2	logic_topic	彼女は曽我さんを監視していた	She was watching Soga-san	45
+logic:a6d6	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:a706	logic_topic	曽我さんは彼女に対して心配性だ	Soga-san worries too much about her	45
+logic:a736	logic_topic	曽我さんは彼女の夢占いに反対している	Soga-san opposes her dream divination	45
+logic:a766	logic_topic	二人は親子の関係にある	The two are parent and child	45
+logic:a796	logic_topic	曽我さんは彼女に強迫観念を植え付けた	Soga-san planted an obsession in her	45
+logic:a7c6	logic_topic	曽我さんは彼女を監視している	Soga-san is watching her	45
+logic:a7f6	logic_topic	二人は叔父と姪の関係にある	The two are uncle and niece	45
+logic:aec4	logic_profile	安藤誠（あんどう・まこと）[n]劇団千年紀の代表。[n]盲目でありながら舞台という芸術を[n]作り上げる天才。	Makoto Ando[n]Chief of the Sennenki Theater Company. A genius who creates the art of the stage despite being blind.	
+logic:af2c	logic_profile	安藤誠（あんどう・まこと）[n]劇団千年紀の代表。[n]盲目でありながら舞台という芸術を[n]作り上げる天才。[n]実は目が見えている可能性が……。	Makoto Ando[n]Chief of the Sennenki Theater Company. A genius who creates the art of the stage despite being blind.[n]He may actually be able to see...	
+logic:afb4	logic_profile	岩永陽一（いわなが・よういち）[n]劇団千年紀の大道具。根っからの職人気質。[n]瀬戸礼人の遺体の第一発見者。[n]	Yoichi Iwanaga[n]Stagehand at the Sennenki Theater Company. A craftsman to the core. The first to find Reito Seto's body.	
+logic:b020	logic_profile	岩永陽一（いわなが・よういち）[n]劇団千年紀の大道具。根っからの職人気質。[n]瀬戸礼人の遺体の第一発見者。[n]よそ見運転の車にはねられる。	Yoichi Iwanaga[n]Stagehand, Sennenki Theater Company. True craftsman. First to find Reito Seto's body. Hit by an inattentive driver.	
+logic:b0a8	logic_profile	五十嵐理緒（いがらし・りお）[n]劇団千年紀の看板女優。[n]舞台初日を目前に控え、死亡。死因は不明。[n]他殺と事故の両方の可能性がある。	Rio Igarashi[n]Star of the Sennenki Theater Company. Died just before opening night, cause unknown. Murder or accident?	
+logic:b12c	logic_profile	佐伯竜彦（さえき・たつひこ）[n]劇団千年紀の制作担当。[n]五十嵐理緒の遺体の第一発見者。[n]	Tatsuhiko Saeki[n]Production manager of the Sennenki Theater Company. The first to find Rio Igarashi's body.	
+logic:b188	logic_profile	佐伯竜彦（さえき・たつひこ）[n]劇団千年紀の制作担当。[n]五十嵐理緒の遺体の第一発見者。[n]代表の安藤とは大学時代からの付き合い。	Tatsuhiko Saeki[n]Production manager, Sennenki Theater Company. First to find Rio Igarashi's body. Knows Chief Ando from college.	
+logic:b208	logic_profile	初芝貴子（はつしば・たかこ）[n]劇団千年紀の女優。[n]心霊写真のことが気がかりな様子。[n]	Takako Hatsushiba[n]Actress in the Sennenki Theater Company. Seems troubled by the spirit photo.	
+logic:b260	logic_profile	瀬戸礼人（せと・れいと）[n]劇団千年紀の俳優。[n]死んだ五十嵐理緒とは恋人同士だった。[n]彼女の死に取り乱している。	Reito Seto[n]Actor in the Sennenki Theater Company. Lover of the late Rio Igarashi. Distraught over her death.	
+logic:b2d4	logic_profile	瀬戸礼人（せと・れいと）[n]劇団千年紀の俳優。[n]死んだ五十嵐理緒とは恋人同士だった。[n]彼自身も後を追うように死亡。	Reito Seto[n]Actor in the Sennenki Theater Company. Lover of the late Rio Igarashi. Died himself, as if to follow her.	
+logic:b348	logic_profile	瀬戸礼人（せと・れいと）[n]死んだ五十嵐理緒とは恋人同士だった。[n]可動式の床と舞台の間に挟まれて[n]なかば胴体が切断され、死に至る。	Reito Seto[n]Lover of the late Rio Igarashi. Died caught between the moving floor and the stage, his torso half severed.	
+logic:b3cc	logic_profile	瀬戸礼人（せと・れいと）[n]可動式の床と舞台の間に挟まれて[n]なかば胴体が切断され、死に至る。[n]遺体からは大量のアルコールが検出された。	Reito Seto[n]Died caught between the moving floor and the stage, torso half severed. Much alcohol was found in his body.	
+logic:b454	logic_profile	辻さやか（つじ・さやか）[n]劇団千年紀の元看板女優。[n]舞台初日の前日に交通事故で死亡。[n]	Sayaka Tsuji[n]Former star of the Sennenki Theater Company. Died in a traffic accident the day before opening night.	
+logic:b4b0	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n]ごつい外見とは裏腹に、血や怪談が大の苦手。[n]そのくせ霊感は強い。	Soichiro Kogure[n]Sergeant, my Compilation Office colleague. Looks tough, but hates blood and ghost stories. Strong sixth sense.	
+logic:b534	logic_profile	賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。編纂室のメンバーとして配属される。[n]プロファイラーとしての能力以外にも多彩な[n]才能を持つが、性格に大いに難あり。	Kagome Kamoizumi[n]Lieutenant, assigned to the Compilation Office. Many talents besides profiling, but a very difficult woman.	
+logic:b5d4	logic_profile	間宮ゆうか（まみや・ゆうか）[n]須未乃大学の学生で、霧崎の教え子。[n]自称・オカルトジャーナリスト。[n]何かと編纂室の事件に首を突っ込みたがる。	Yuuka Mamiya[n]Kirisaki's student at Sumino University. Self-styled occult journalist. Meddles in Compilation Office cases.	
+logic:b664	logic_profile	霧崎水明（きりさき・すいめい）[n]須未乃大学で講師を務める民俗学者。[n]ぼくの義理の兄。怪異事件の捜査では[n]貴重な知識・情報を提供してくれる。	Suimei Kirisaki[n]Folklorist, lecturer at Sumino University. My adoptive brother. A valued source of knowledge on strange cases.	
+logic:b6f4	logic_profile	式部人見（しきぶ・ひとみ）[n]鴨根大学付属病院の監察医にして、同大学の[n]助教授として教鞭もとる。法医学の[n]プロフェッショナルで、彼女の意見は[n]捜査方針の決定に欠かせない。	Hitomi Shikibu[n]Medical examiner at Kamone University Hospital, and associate professor there. A forensic medicine expert whose opinion is vital to our cases.	
+logic:b7a0	logic_profile	犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を[n]持つ。	Ranko Indou[n]Inspector. Reigns over the Compilation Office. Spends every day watching TV or betting on the races: hardly the habits of a public servant.	
+logic:b830	logic_profile	佐々木規行（ささき・のりゆき）[n]警視庁捜査一課の課長。階級は警視正。[n]元・ぼくの上司でもある。[n]	Noriyuki Sasaki[n]Chief of the Metropolitan Police First Investigation Division. Rank: Senior Superintendent. Also my former boss.	
+logic:c43e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:c46e	logic_topic	彼らは劇団を創立時から支えてきた	They've backed the company since it began	45
+logic:c49e	logic_topic	彼らは相性抜群だった	They got along perfectly	45
+logic:c4ce	logic_topic	彼らは自己顕示欲が強い	They crave attention	45
+logic:c4fe	logic_topic	彼らはライバル関係にある	They are rivals	45
+logic:c52e	logic_topic	彼らは親友だ	They are best friends	45
+logic:c562	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:c592	logic_topic	安藤さんは目が見えない	Ando-san is blind	45
+logic:c5c2	logic_topic	安藤さんは演出家だ	Ando-san is a director	45
+logic:c5f2	logic_topic	安藤さんがパソコンで心霊写真を作った	Ando-san made the spirit photo by computer	45
+logic:c622	logic_topic	安藤さんは高所恐怖症だ	Ando-san is afraid of heights	45
+logic:c652	logic_topic	安藤さんはアルコールに依存している	Ando-san is dependent on alcohol	45
+logic:c682	logic_topic	安藤さんは視力が回復している	Ando-san has regained his sight	45
+logic:c6b6	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:c6e6	logic_topic	佐々木課長は演出家だ	Chief Sasaki is a director	45
+logic:c716	logic_topic	佐々木課長は心霊写真を信じている	Chief Sasaki believes in spirit photos	45
+logic:c746	logic_topic	佐々木課長はセキュリティーカードを盗んだ	Chief Sasaki stole the keycard	45
+logic:c776	logic_topic	佐々木課長は捜査一課所属だ	Chief Sasaki: First Investigation Division	45
+logic:c7a6	logic_topic	佐々木課長は自己顕示欲が無い	Chief Sasaki does not crave attention	45
+logic:c7d6	logic_topic	佐々木課長は職務怠慢だ	Chief Sasaki neglects his duties	45
+logic:c80a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:c83a	logic_topic	安藤さんは『死の道行』を呪っている	Ando-san is cursing 'The Road to Death'	45
+logic:c86a	logic_topic	安藤さんは『死の道行』をストライキした	Ando-san boycotted 'The Road to Death'	45
+logic:c89a	logic_topic	安藤さんは『死の道行』を復讐に使った	'The Road to Death' was Ando-san's revenge	45
+logic:c8ca	logic_topic	安藤さんは『死の道行』を延期したい	Ando-san wants to delay 'The Road to Death'	45
+logic:c8fa	logic_topic	安藤さんは『死の道行』を中止したい	Ando-san wants to cancel 'The Road to Death'	45
+logic:c92a	logic_topic	安藤さんは『死の道行』を公演したい	Ando-san wants to stage 'The Road to Death'	45
+logic:c95e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:c98e	logic_topic	安藤さんは初芝さんを主演として認めている	Ando-san accepts Hatsushiba-san as the lead	45
+logic:c9be	logic_topic	二人は見返りを求める関係だ	The two each want something in return	45
+logic:c9ee	logic_topic	二人には秘密の場所がある	The two have a secret place	45
+logic:ca1e	logic_topic	安藤さんと初芝さんはメル友だ	Ando-san and Hatsushiba-san are mail friends	45
+logic:ca4e	logic_topic	二人は恋をしている	The two are in love	45
+logic:ca82	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:cab2	logic_topic	辻さんは安藤さんにとって主演女優だ	Tsuji-san is Ando-san's leading lady	45
+logic:cae2	logic_topic	安藤さんと辻さんは恋人同士だ	Ando-san and Tsuji-san are lovers	45
+logic:cb12	logic_topic	安藤さんは辻さんを天才と評している	Ando-san calls Tsuji-san a genius	45
+logic:cb42	logic_topic	安藤さんと辻さんの間には秘密がある	Ando-san and Tsuji-san share a secret	45
+logic:cb72	logic_topic	安藤さんは辻さんの為に復讐している	Ando-san is avenging Tsuji-san	45
+logic:cba2	logic_topic	安藤さんは辻さんの霊に憑依されている	Ando-san is possessed by Tsuji-san's ghost	45
+logic:cbd6	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:cc06	logic_topic	二人はセキュリティーカードを#貸し借りしていた	The two used to lend each other the keycard	45
+logic:cc36	logic_topic	初芝さんは辻さんのヘアブラシを貰った	Hatsushiba-san got Tsuji-san's hairbrush	45
+logic:cc66	logic_topic	初芝さんと辻さんはライバルだった	Tsuji-san was Hatsushiba-san's rival	45
+logic:cc96	logic_topic	初芝さんと辻さんは親友だった	Tsuji-san was Hatsushiba-san's best friend	45
+logic:ccc6	logic_topic	初芝さんと辻さんはメル友だった	Tsuji-san was Hatsushiba-san's mail friend	45
+logic:ccfa	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:cd2a	logic_topic	この写真は心霊写真だ	This photo is a spirit photo	45
+logic:cd5a	logic_topic	この写真は祟られている	This photo is cursed	45
+logic:cd8a	logic_topic	この写真は自己顕示欲の表れだ	This photo is a bid for attention	45
+logic:cdba	logic_topic	この写真は客寄せの為だ	This photo is meant to draw crowds	45
+logic:cdea	logic_topic	この写真は復讐のサインだ	This photo is a sign of revenge	45
+logic:ce1e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:ce4e	logic_topic	二人は相性が良かった	The two got along well	45
+logic:ce7e	logic_topic	辻の死は五十嵐が仕組んだものだった	Igarashi arranged Tsuji's death	45
+logic:ceae	logic_topic	五十嵐は辻に呪われた	Igarashi was cursed by Tsuji	45
+logic:cede	logic_topic	二人はライバル関係だった	The two were rivals	45
+logic:cf0e	logic_topic	二人には秘密があった	The two had a secret	45
+logic:cf3e	logic_topic	五十嵐は辻の死を客寄せに使った	Igarashi used Tsuji's death to draw crowds	45
+logic:cf72	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:cfa2	logic_topic	ゆうかさんは心霊写真を求めている	Yuuka-san is after spirit photos	45
+logic:cfd2	logic_topic	ゆうかさんはスノコを求めている	Yuuka-san is after the grid	45
+logic:d002	logic_topic	ゆうかさんはストーカーだ	Yuuka-san is a stalker	45
+logic:d032	logic_topic	ゆうかさんはぼくの恋人だ	Yuuka-san is my girlfriend	45
+logic:d062	logic_topic	ゆうかさんはオカルトジャーナリストだ	Yuuka-san is an occult journalist	45
+logic:d092	logic_topic	ゆうかさんは呪いを求めている	Yuuka-san is after curses	45
+logic:d0c2	logic_topic	ゆうかさんと小暮さんはライバル関係にある	Yuuka-san and Kogure-san are rivals	45
+logic:d0f2	logic_topic	ゆうかさんは恋の季節だ	It's the season of love for Yuuka-san	45
+logic:d126	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:d156	logic_topic	兄さんは高所恐怖症だ	My brother is afraid of heights	45
+logic:d186	logic_topic	兄さんは恋人募集中だ	My brother is looking for a girlfriend	45
+logic:d1b6	logic_topic	兄さんは祟りを調査中だ	My brother is investigating the curse	45
+logic:d1e6	logic_topic	兄さんは民俗学に没頭している	My brother is absorbed in folklore	45
+logic:d216	logic_topic	兄さんは警部の論文を読んだことがある	My brother has read the Inspector's thesis	45
+logic:d24a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:d27a	logic_topic	五十嵐さんが主演女優になる為協力した	He helped Igarashi-san become the lead	45
+logic:d2aa	logic_topic	二人は恋人同士だった	The two were lovers	45
+logic:d2da	logic_topic	二人ともセリに挟まれて死亡した	Both died crushed by the stage lift	45
+logic:d30a	logic_topic	二人は痴情のもつれで事件に遭った	The two fell victim to a lovers' quarrel	45
+logic:d33e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:d36e	logic_topic	五十嵐さんはスノコから転落した	Igarashi-san fell from the grid	45
+logic:d39e	logic_topic	五十嵐さんは内気な人だった	Igarashi-san was shy	45
+logic:d3ce	logic_topic	五十嵐さんは自己顕示欲の塊だった	Igarashi-san lived for attention	45
+logic:d3fe	logic_topic	五十嵐さんの死因は失血死だ	Igarashi-san died of blood loss	45
+logic:d42e	logic_topic	五十嵐さんは天才と呼ばれていた	Igarashi-san was called a genius	45
+logic:d45e	logic_topic	五十嵐さんは客寄せが上手い	Igarashi-san is good at drawing crowds	45
+logic:d492	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:d4c2	logic_topic	佐伯さんが五十嵐さんを殺害した	Saeki-san murdered Igarashi-san	45
+logic:d4f2	logic_topic	佐伯さんは五十嵐さんをストーキングしてた	Saeki-san was stalking Igarashi-san	45
+logic:d522	logic_topic	佐伯さんは制作側として思うところがあった	As production manager, Saeki-san had doubts	45
+logic:d552	logic_topic	佐伯さんは五十嵐さんの恋人になった	Saeki-san became Igarashi-san's lover	45
+logic:d582	logic_topic	佐伯さんは五十嵐さんに惚れていた	Saeki-san was in love with Igarashi-san	45
+logic:e180	logic_profile	安曇優（あずみ・すぐる）[n]兄さん、人見さんの大学時代の親友。[n]人見さんとは恋人同士だった。[n]１０年前に死んだはずだというが……？	Suguru Azumi[n]Best friend of my brother and Hitomi-san in college, and Hitomi-san's lover. Supposedly died ten years ago, but...?	
+logic:e204	logic_profile	安曇優（あずみ・すぐる）[n]人見さんとは恋人同士だった。[n]彼女の証言では１０年前に死んだはずの人物。[n]谷さんとともに海に沈み、行方不明に。	Suguru Azumi[n]Was Hitomi-san's lover. By her account, he died ten years ago. Sank into the sea with Tani-san and is now missing.	
+logic:e290	logic_profile	安曇優（あずみ・すぐる）[n]人見さんの証言では１０年前に死んだはずの[n]人物。常世島ホテルの一連の事件の犯人？[n]谷さんとともに海に沈み、行方不明に。	Suguru Azumi[n]Died ten years ago, says Hitomi-san. The Tokoyo Island Hotel culprit? Sank into the sea with Tani-san; missing.	
+logic:e324	logic_profile	七原のぞみ（ななはら・のぞみ）[n]常世島ホテル専属の医師。[n][n]	Nozomi Nanahara[n]Resident doctor at the Tokoyo Island Hotel.	
+logic:e364	logic_profile	七原のぞみ（ななはら・のぞみ）[n]常世島ホテル専属の医師。[n]青山医師の証言によると、かつて医療事故を[n]起こし、患者を死なせたことがあるらしい。	Nozomi Nanahara[n]Resident doctor at the Tokoyo Island Hotel. Dr. Aoyama says she once caused a medical accident and let a patient die.	
+logic:e3f4	logic_profile	七原のぞみ（ななはら・のぞみ）[n]常世島ホテル専属の医師。[n]かつて医療事故を起こし、患者を死なせたが、[n]それは濡れ衣だった可能性が出てきた。	Nozomi Nanahara[n]Resident doctor, Tokoyo Island Hotel. Once caused a fatal medical accident, but may have been falsely blamed.	
+logic:e484	logic_profile	青山正純（あおやま・まさずみ）[n]常世島ホテルの非常勤医師。[n]島内で青山医院を経営している。[n]一連の事件は七原さんの仕業だと思っている。	Masazumi Aoyama[n]Part-time doctor, Tokoyo Island Hotel. Runs Aoyama Clinic on the island. Thinks Nanahara-san is behind the incidents.	
+logic:e510	logic_profile	青山正純（あおやま・まさずみ）[n]常世島ホテルの非常勤医師。[n]一連の事件は七原さんの仕業だと思っている。[n]犯人に襲われ、負傷する。	Masazumi Aoyama[n]Part-time doctor, Tokoyo Island Hotel. Thinks Nanahara-san is behind the incidents. Wounded by the culprit.	
+logic:e594	logic_profile	福井佳奈美（ふくい・かなみ）[n]常世島ホテルの看護師。[n][n]	Kanami Fukui[n]Nurse at the Tokoyo Island Hotel.	
+logic:e5d0	logic_profile	福井佳奈美（ふくい・かなみ）[n]常世島ホテルの看護師。[n]なぜか、人見さんとともに、ゆうかさんを[n]連れ去る。	Kanami Fukui[n]Nurse at the Tokoyo Island Hotel.[n]For some reason, took Yuuka-san away together with Hitomi-san.	
+logic:e63c	logic_profile	福井佳奈美（ふくい・かなみ）[n]常世島ホテルの看護師。[n]なぜか、人見さんとともに、ゆうかさんを[n]連れ去る。[n]元は鴨根大学付属病院の看護師だった。	Kanami Fukui[n]Nurse at the Tokoyo Island Hotel, formerly at Kamone University Hospital.[n]For some reason, took Yuuka-san away together with Hitomi-san.	
+logic:e6cc	logic_profile	楡枝澄子（にれえだ・すみこ）[n]常世島ホテルの支配人。[n]物腰柔らかい女性だが、気は弱そう。[n]	Sumiko Nireeda[n]Manager of the Tokoyo Island Hotel. A gentle-mannered woman who seems rather timid.	
+logic:e72c	logic_profile	鳳基晴（おおとり・もとはる）[n]常世島ホテルの副支配人。[n]威圧的で、事件の解決に非協力的。[n]	Motoharu Otori[n]Assistant manager of the Tokoyo Island Hotel. Overbearing, and no help in solving the case.	
+logic:e78c	logic_profile	谷圭一郎（たに・けいいちろう）[n]にこやかな笑顔のホテルマン。[n]気難しい柿崎さんにも気に入られている。[n]	Keiichiro Tani[n]A hotel man with a beaming smile. Even the prickly Kakizaki-san has taken to him.	
+logic:e7f8	logic_profile	柿崎幸之助（かきざき・こうのすけ）[n]気難しい作家。[n]常世島ホテルの常連客。[n]	Konosuke Kakizaki[n]A prickly author.[n]Regular guest at the Tokoyo Island Hotel.	
+logic:e848	logic_profile	落合圭三（おちあい・けいぞう）[n]三流スポーツ誌『東東スポーツ』の記者。[n]常世島ホテルの事件をかぎまわっている様子。[n]	Keizo Ochiai[n]Reporter for Toto Sports, a third-rate sports tabloid. Seems to be sniffing around the Tokoyo Island Hotel case.	
+logic:e8c0	logic_profile	大野原剛（おおのはら・つよし）[n]常世島駐在所勤務の巡査。[n]なんとも形容しがたい風貌。[n]	Tsuyoshi Onohara[n]Officer at the Tokoyo Island police substation. His looks quite defy description.	
+logic:e91c	logic_profile	式部人見（しきぶ・ひとみ）[n]鴨根大学付属病院の監察医にして、[n]同大学の助教授として教鞭をとっている。[n]法医学のプロフェッショナル。	Hitomi Shikibu[n]Medical examiner at Kamone University Hospital, and associate professor at the university. A forensic medicine expert.	
+logic:e9a4	logic_profile	式部人見（しきぶ・ひとみ）[n]鴨根大学付属病院の監察医にして、[n]法医学のプロフェッショナル。[n]安曇優とは恋人関係にあった。	Hitomi Shikibu[n]Medical examiner at Kamone University Hospital, and a forensic medicine expert. Suguru Azumi was once her lover.	
+logic:ea20	logic_profile	式部人見（しきぶ・ひとみ）[n]鴨根大学付属病院の監察医。[n]安曇優とは恋人関係にあった。[n]なぜか、福井さんとともに、ゆうかさんを[n]連れ去る。	Hitomi Shikibu[n]Medical examiner at Kamone University Hospital. Suguru Azumi was once her lover. For some reason, took Yuuka-san away together with Fukui-san.	
+logic:eaac	logic_profile	間宮ゆうか（まみや・ゆうか）[n]須未乃大学の学生で、兄さんの教え子。[n]自称・オカルトジャーナリスト。[n]何かと編纂室の事件に首を突っ込みたがる。	Yuuka Mamiya[n]My brother's student at Sumino University. Self-styled occult journalist. Meddles in Compilation Office cases.	
+logic:eb3c	logic_profile	間宮ゆうか（まみや・ゆうか）[n]須未乃大学の学生で、兄さんの教え子。[n]自称・オカルトジャーナリスト。[n]突如豹変して、ぼくを襲ってきた。[n]原因は不明。	Yuuka Mamiya[n]My brother's student at Sumino University. Self-styled occult journalist. Suddenly changed completely and attacked me. Cause unknown.	
+logic:ebd0	logic_profile	間宮ゆうか（まみや・ゆうか）[n]須未乃大学の学生で、兄さんの教え子。[n]突如豹変して、ぼくを襲ってきた。[n]原因は不明。[n]なぜか人見さんと福井さんに連れ去られる。	Yuuka Mamiya[n]My brother's student at Sumino University. Suddenly changed and attacked me, cause unknown. Hitomi-san and Fukui-san took her away. Why?	
+logic:ec70	logic_profile	霧崎水明（きりさき・すいめい）[n]須未乃大学で講師を務める民俗学者。[n]ぼくの義理の兄。怪異事件の捜査では[n]貴重な知識・情報を提供してくれる。	Suimei Kirisaki[n]Folklorist, lecturer at Sumino University. My adoptive brother. A valued source of knowledge on strange cases.	
+logic:ed00	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]巡査部長。編纂室の同僚。[n]ごつい外見とは裏腹に、血や怪談が大の苦手。[n]そのくせ霊感は強い。	Soichiro Kogure[n]Sergeant, my Compilation Office colleague. Looks tough, but hates blood and ghost stories. Strong sixth sense.	
+logic:ed84	logic_profile	賀茂泉かごめ（かもいずみ・かごめ）[n]警部補。編纂室のメンバーとして配属される。[n]プロファイラーとしての能力以外にも多彩な[n]才能を持つが、性格に大いに難あり。	Kagome Kamoizumi[n]Lieutenant, assigned to the Compilation Office. Many talents besides profiling, but a very difficult woman.	
+logic:ee24	logic_profile	犬童蘭子（いんどう・らんこ）[n]警部。編纂室のヌシ。[n]毎日テレビを見ているか、公営ギャンブルに[n]いそしむという公務員とは思えない生態を[n]持つ。	Ranko Indou[n]Inspector. Reigns over the Compilation Office. Spends every day watching TV or betting on the races: hardly the habits of a public servant.	
+logic:eeb4	logic_profile	道明寺秋彦（どうみょうじ・あきひこ）[n]警視庁の人間を名乗っているが、その正体は[n]謎に包まれた男。ぼく達が捜査に加われるよ[n]う便宜を図るが、その真意は分からない。	Akihiko Domyoji[n]Mystery man who claims to be Metropolitan Police. Got us onto the case, but his real motive is unclear.	
+logic:ef58	logic_profile	豊島達志（とよしま・たつし）[n]４０代男性。事件の２番目の犠牲者。[n]島に住む知り合いを訪ねて来ていた。[n]	Tatsushi Toyoshima[n]Man in his 40s. The second victim. Was here to visit an acquaintance who lives on the island.	
+logic:efc4	logic_profile	茂原義和（もはら・よしかず）[n]３０代男性。事件の最初の被害者。[n]単身、重機の営業に来ていた。[n]	Yoshikazu Mohara[n]Man in his 30s. The first victim. Had come alone to sell heavy machinery.	
+logic:f028	logic_profile	天羽修（あもう・おさむ）[n]２０代男性客。事件の４番目の犠牲者。[n]マリンスポーツをしに来た行楽客。[n]	Osamu Amo[n]Male guest in his 20s. The fourth victim. A vacationer who came for the marine sports.	
+logic:f090	logic_profile	河西真人（かさい・まさと）[n]３０代男性。事件の３番目の犠牲者。[n]旅行ジャーナリスト。[n]	Masato Kasai[n]Man in his 30s. The third victim. A travel journalist.	
+logic:f0ec	logic_profile	中畑友哉（なかはた・ともや）[n]事件の５番目の犠牲者。[n]常世島に営業に来ていたサラリーマン。[n]	Tomoya Nakahata[n]The fifth victim.[n]An office worker who had come to Tokoyo Island on a sales trip.	
+logic:f14c	logic_profile	徳増健二（とくます・けんじ）[n]事件の６番目の犠牲者。[n]連れのいない行楽客。[n]	Kenji Tokumasu[n]The sixth victim.[n]A vacationer traveling alone.	
+logic:f19c	logic_profile	谷圭一郎（たに・けいいちろう）[n]常世島ホテルの一連の事件の犯人？[n]崖から転落し、海に沈み、死亡。[n]	Keiichiro Tani[n]The culprit in the Tokoyo Island Hotel case? Fell from a cliff, sank into the sea, and died.	
+logic:f204	logic_profile	谷圭一郎（たに・けいいちろう）[n]常世島ホテルの一連の事件の重要参考人。[n]崖から転落し、海に沈み、死亡。[n]その死体からは内臓が抜き取られていた。	Keiichiro Tani[n]Key suspect in the Tokoyo Island Hotel case. Fell from a cliff into the sea and died. His organs had been taken.	
+logic:101a2	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:101d2	logic_topic	楡枝さんは支配人だ	Nireeda-san is the manager	45
+logic:10202	logic_topic	楡枝さんは何かの商売をしている	Nireeda-san runs some kind of business	45
+logic:10232	logic_topic	楡枝さんは実質お飾りだ	Nireeda-san is really just a figurehead	45
+logic:10266	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:10296	logic_topic	青山先生は七原さんがいる為仕事をしない	Dr. Aoyama is idle because of Nanahara-san	45
+logic:102c6	logic_topic	青山先生は七原先生に仕事を便宜した	Dr. Aoyama arranged work for Dr. Nanahara	45
+logic:102f6	logic_topic	青山先生は七原先生に医院を譲りたい	Dr. Aoyama would give Dr. Nanahara his clinic	45
+logic:10326	logic_topic	青山先生は七原先生を疑っている	Dr. Aoyama suspects Dr. Nanahara	45
+logic:1035a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:1038a	logic_topic	鳳さんはストライキ中だ	Otori-san is on strike	45
+logic:103ba	logic_topic	鳳さんは別館に住み込んでいる	Otori-san lives in the annex	45
+logic:103ea	logic_topic	鳳さんはホテルの忠犬だ	Otori-san is the hotel's faithful dog	45
+logic:1041a	logic_topic	鳳さんは副支配人だ	Otori-san is the assistant manager	45
+logic:1044a	logic_topic	鳳さんは海千山千のつわものだ	Otori-san is a wily old fox	45
+logic:1047a	logic_topic	鳳さんはマスコミ対策に敏感だ	Otori-san is touchy about the press	45
+logic:104ae	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:104de	logic_topic	二人は常世島出身だ	The two are from Tokoyo Island	45
+logic:1050e	logic_topic	二人はストライキを画策している	The two are plotting a strike	45
+logic:1053e	logic_topic	二人はリゾートホテルを盛り上げたい	The two want to liven up the resort hotel	45
+logic:1056e	logic_topic	二人は土着宗教を復興させたい	The two want to revive the local religion	45
+logic:1059e	logic_topic	ビーチは二人のものだ	The beach belongs to the two of them	45
+logic:105ce	logic_topic	二人は恋人だった	The two were lovers	45
+logic:105fe	logic_topic	二人は医療事故を起こした	The two caused a medical accident	45
+logic:10632	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:10662	logic_topic	柿崎氏は谷さんに幽霊の話を聞かせた	Kakizaki told Tani-san a ghost story	45
+logic:10692	logic_topic	柿崎氏は谷さんから土着宗教の話を聞いた	Tani-san told Kakizaki of the local religion	45
+logic:106c2	logic_topic	柿崎氏は谷さんがいるから常連客になった	Kakizaki is a regular because of Tani-san	45
+logic:106f2	logic_topic	柿崎氏は谷さんの為に本を書く	Kakizaki writes books for Tani-san	45
+logic:10722	logic_topic	柿崎氏は谷さんに仕事の便宜を図った	Kakizaki arranged work for Tani-san	45
+logic:10756	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:10786	logic_topic	二人は生贄を求めた	The two sought sacrifices	45
+logic:107b6	logic_topic	二人は臓器移植を目的としていた	The two were after organ transplants	45
+logic:107e6	logic_topic	二人は火蜥蜴に操られていた	The fire salamander was controlling the two	45
+logic:10816	logic_topic	二人は臓器売買を目的としていた	The two aimed to sell organs	45
+logic:1084a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:1087a	logic_topic	谷さんは幽霊だった	Tani-san was a ghost	45
+logic:108aa	logic_topic	谷さんは土着宗教にはまっている	Tani-san is hooked on the local religion	45
+logic:108da	logic_topic	谷さんは看護師だ	Tani-san is a nurse	45
+logic:1090a	logic_topic	谷さんが犯人だ	Tani-san is the culprit	45
+logic:1093e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:1096e	logic_topic	二人は被害者達に臓器を移植した	The two transplanted organs into the victims	45
+logic:1099e	logic_topic	二人は被害者達から臓器を奪った	The two stole organs from the victims	45
+logic:109ce	logic_topic	二人は被害者達の治療をした	The two treated the victims	45
+logic:10a02	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:10a32	logic_topic	落合は七原先生が幽霊だと疑っていた	Ochiai suspected Dr. Nanahara was a ghost	45
+logic:10a62	logic_topic	落合は七原先生の別の仕事を調べていた	Ochiai was probing Dr. Nanahara's other job	45
+logic:10a92	logic_topic	落合は七原先生が犯人だと見ていた	Ochiai saw Dr. Nanahara as the culprit	45
+logic:10ac2	logic_topic	落合は七原先生のスクープを狙っている	Ochiai is after a scoop on Dr. Nanahara	45
+logic:10af2	logic_topic	落合は医療ミスの真相を追っていた	Ochiai sought the truth of the medical error	45
+logic:10b26	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:10b56	logic_topic	彼らはリゾートホテルの関係者だ	They are involved with the resort hotel	45
+logic:10b86	logic_topic	彼らは土着宗教の関係者だ	They are involved with the local religion	45
+logic:10bb6	logic_topic	彼らは常連客だった	They were regulars	45
+logic:10be6	logic_topic	彼らの共通点はシングルルームだ	They have single rooms in common	45
+logic:10c16	logic_topic	彼らの共通点はビーチだ	They have the beach in common	45
+logic:10c46	logic_topic	彼らの共通点はダブルルームだ	They have double rooms in common	45
+logic:10c76	logic_topic	彼らは全員臓器ブローカーだ	They are all organ brokers	45
+logic:10ca6	logic_topic	彼らの共通点はスイートルームだ	They have suite rooms in common	45
+logic:10cd6	logic_topic	彼らの共通点は一人客であることだ	They were all traveling alone	45
+logic:10d0a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:10d3a	logic_topic	大野原巡査は警部補の言いなりだ	Officer Onohara does as the Lieutenant says	45
+logic:10d6a	logic_topic	大野原巡査は警部補の電話番だ	Officer Onohara takes the Lieutenant's calls	45
+logic:10d9a	logic_topic	大野原巡査は警部補の運転手だ	Officer Onohara is the Lieutenant's driver	45
+logic:10dca	logic_topic	大野原巡査は警部補に噛み付いた	Officer Onohara snapped at the Lieutenant	45
+logic:10dfe	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:10e2e	logic_topic	七原先生は安曇さんに臓器移植を施したい	Dr. Nanahara wants to give Azumi-san organs	45
+logic:10e5e	logic_topic	安曇さんは七原先生の言うがままだ	Azumi-san does whatever Dr. Nanahara says	45
+logic:10e8e	logic_topic	七原先生は安曇さんに手術をした	Dr. Nanahara operated on Azumi-san	45
+logic:10ebe	logic_topic	七原先生は安曇さんが犯人だと考えた	Dr. Nanahara thought Azumi-san the culprit	45
+logic:10eee	logic_topic	安曇さんは七原先生のお兄さんだ	Azumi-san is Dr. Nanahara's older brother	45
+logic:10f22	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:10f52	logic_topic	安曇さんは幽霊だ	Azumi-san is a ghost	45
+logic:10f82	logic_topic	安曇さんは臓器を求めている	Azumi-san wants organs	45
+logic:10fb2	logic_topic	安曇さんが犯人だ	Azumi-san is the culprit	45
+logic:10fe2	logic_topic	安曇さんは一度死んでいる	Azumi-san has died once	45
+logic:11012	logic_topic	安曇さんはゾンビだ	Azumi-san is a zombie	45
+logic:11042	logic_topic	安曇さんは風土病にかかっている	Azumi-san has the endemic disease	45
+logic:11076	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:110a6	logic_topic	青山先生は安曇さんにマスクを与えた	Dr. Aoyama gave Azumi-san a mask	45
+logic:110d6	logic_topic	青山先生は安曇さんを幽霊だと思っている	Dr. Aoyama thinks Azumi-san is a ghost	45
+logic:11106	logic_topic	青山先生は安曇さんに臓器移植した	Dr. Aoyama gave Azumi-san organ transplants	45
+logic:11136	logic_topic	青山先生は安曇さんを雇った	Dr. Aoyama hired Azumi-san	45
+logic:11166	logic_topic	青山先生は安曇さんに火蜥蜴を与えた	Dr. Aoyama gave Azumi-san a fire salamander	45
+logic:11196	logic_topic	青山先生は安曇さんを匿っていた	Dr. Aoyama was hiding Azumi-san	45
+logic:111c6	logic_topic	青山先生は安曇さんに蘇生方法を教えた	Dr. Aoyama taught Azumi-san to revive people	45
+logic:111f6	logic_topic	青山先生は安曇さんについて手記を残した	Dr. Aoyama left notes about Azumi-san	45
+logic:1122a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:1125a	logic_topic	福井さんは人見さんに病院を紹介した	Fukui-san referred Hitomi-san to a hospital	45
+logic:1128a	logic_topic	福井さんは人見さんの主治医だ	Fukui-san is Hitomi-san's doctor	45
+logic:112ba	logic_topic	福井さんは人見さんに裏の仕事を教えた	Fukui-san got Hitomi-san into shady work	45
+logic:112ea	logic_topic	福井さんは人見さんを匿っていた	Fukui-san was hiding Hitomi-san	45
+logic:1131a	logic_topic	福井さんと人見さんは繋がりがあった	Fukui-san and Hitomi-san were connected	45
+logic:1134e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:1137e	logic_topic	人見さんは常世島に来ていた	Hitomi-san had come to Tokoyo Island	45
+logic:113ae	logic_topic	人見さんは現在ストライキ中だ	Hitomi-san is currently on strike	45
+logic:113de	logic_topic	人見さんは電話が大好きだ	Hitomi-san loves the telephone	45
+logic:1140e	logic_topic	この事件の犯人は人見さんだ	Hitomi-san is the culprit in this case	45
+logic:1143e	logic_topic	人見さんは新宿での事件で忙しい	Hitomi-san is busy with the Shinjuku case	45
+logic:1146e	logic_topic	人見さんは風土病に効く薬を持っている	Hitomi-san has a drug for the endemic disease	45
+logic:114a2	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:114d2	logic_topic	人見さんは安曇さんの主治医だ	Hitomi-san is Azumi-san's doctor	45
+logic:11502	logic_topic	人見さんは安曇さんの臓器を奪った	Hitomi-san stole Azumi-san's organs	45
+logic:11532	logic_topic	二人は共犯者だ	The two are accomplices	45
+logic:11562	logic_topic	二人は恋人だった	The two were lovers	45
+logic:11596	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:115c6	logic_topic	３人はリゾートホテルで知り合った	The three met at the resort hotel	45
+logic:115f6	logic_topic	３人は病院で知り合った	The three met at a hospital	45
+logic:11626	logic_topic	３人はこのホテルの常連だった	The three were regulars at this hotel	45
+logic:11656	logic_topic	３人は都市伝説サークル仲間だった	The three were in an urban legend club	45
+logic:11686	logic_topic	３人はフィールドワーク仲間だった	The three did fieldwork together	45
+logic:116ba	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:116ea	logic_topic	道明寺は医者だった	Domyoji was a doctor	45
+logic:1171a	logic_topic	道明寺は本当は偉い人物だった	Domyoji was really someone important	45
+logic:1174a	logic_topic	道明寺はぼくらに便宜を図った	Domyoji pulled strings for us	45
+logic:1177a	logic_topic	ぼくらが解決すると踏んでいるのではないか	Perhaps he expects us to solve it	45
+logic:117aa	logic_topic	彼の目的はぼくらの阻害だろうか	Is his goal to hinder us?	45
+logic:117de	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:1180e	logic_topic	人見さんはゆうかさんが死んだと考えた	Hitomi-san thought Yuuka-san was dead	45
+logic:1183e	logic_topic	人見さんはゆうかさんを生贄にささげた	Hitomi-san offered Yuuka-san as a sacrifice	45
+logic:1186e	logic_topic	人見さんはゆうかさんに臓器移植を施す	Hitomi-san will give Yuuka-san new organs	45
+logic:1189e	logic_topic	人見さんはゆうかさんの臓器を奪った	Hitomi-san stole Yuuka-san's organs	45
+logic:118ce	logic_topic	人見さんはゆうかさんを治療した	Hitomi-san treated Yuuka-san	45
+logic:11dfc	logic_profile	おかっぱのカワイイ女の子。[n]この子となら仲良くなれる。[n]そんな確信めいた予感があった。[n]	A cute girl with bobbed hair.[n]I could be friends with her.[n]Somehow, I felt certain of it.	
+logic:11e58	logic_profile	ちーちゃん。私の初めての友達で、[n]唯一の親友だった。[n]もうあんな気持ちになることはないだろう。[n]	Chii-chan. My first friend, and the only best friend I ever had.[n]I doubt I will ever feel that way again.	
+logic:11ebc	logic_profile	ちーちゃん。[n]彼女はいったい、どこから来て、[n]どこに行ってしまったのだろう？[n]	Chii-chan.[n]Where in the world did she come from, and where did she go?	
+logic:11f10	logic_profile	火事の現場で私を殺そうとした女。[n]その瞳には強い憎しみと悲しみが[n]浮かんでいた。[n]	The woman who tried to kill me at the fire.[n]Fierce hatred and sorrow showed in her eyes.	
+logic:11f68	logic_profile	ちーちゃんの母親。[n]私の家を放火した犯人でもある。[n][n]	Chii-chan's mother.[n]Also the culprit who set fire to my house.	
+logic:11fa4	logic_profile	不気味な老婆。[n]瞳には薄暗い炎が宿っている。[n][n]	An eerie old woman.[n]A dim flame smolders in her eyes.	
+logic:11fd8	logic_profile	ちーちゃんの母親。[n]賀茂泉家に強い恨みを抱いている。[n][n]	Chii-chan's mother.[n]Bears a deep grudge against the Kamoizumi family.	
+logic:12014	logic_profile	大好きだったお祖母様。[n]どんなときでも、私の味方だった。[n][n]	The grandmother I loved so dearly.[n]She was always on my side, no matter what.	
+logic:12054	logic_profile	あの日の火事で死亡。[n]お祖母様が死んで、[n]私を守ってくれる人はいなくなった。[n]	Died in the fire that day.[n]With Grandmother dead, there was no one left to protect me.	
+logic:120a8	logic_profile	お父様。いつも怖い顔をしていた。[n]私やお母様に怒っていた記憶しかない。[n]礼儀作法や格式に異常にこだわる父だった。[n]	Father. His face was always frightening.[n]I remember only his anger at Mother and me, and his abnormal fixation on manners and standing.	
+logic:12120	logic_profile	お父様。あの日の火事で死亡。[n]悲しみはなく、怖いお父様はいないという[n]事実だけを冷静に認識していた。[n]	Father. Died in the fire that day.[n]I felt no sorrow. I merely noted, coolly, that the frightening Father was gone.	
+logic:1218c	logic_profile	お母様。寂しそうな表情で、[n]毎日お父様の顔色ばかり[n]窺って生きている人だった。[n]	Mother. A woman with a lonely face, who spent every day of her life watching Father's moods.	
+logic:121e0	logic_profile	お母様。あの日の火事で死亡。[n]少し悲しい気もしたけど、ちーちゃんとの[n]お別れのほうが、もっと悲しかった。[n]	Mother. Died in the fire that day.[n]I felt a little sad, but parting from Chii-chan was much sadder.	
+logic:12250	logic_profile	県警の小倉と名乗った男。[n]軽薄な態度だが、油断ならない印象だった。[n][n]	The man who introduced himself as Ogura of the prefectural police.[n]Flippant, but he struck me as someone to be wary of.	
+logic:12cf6	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:12d26	logic_topic	あの人は賀茂泉家のお手伝いさんだった	That woman was the Kamoizumis' housemaid	45
+logic:12d56	logic_topic	あの人が賀茂泉家に放火をした	That woman set fire to the Kamoizumi house	45
+logic:12d86	logic_topic	あの人は賀茂泉家に復讐した	That woman took revenge on the Kamoizumis	45
+logic:12dba	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:12dea	logic_topic	父にとって彼女は恋人だった	To my father, she was a lover	45
+logic:12e1a	logic_topic	父は彼女と子宝に恵まれた	My father was blessed with a child by her	45
+logic:12e4a	logic_topic	父は彼女を捨てた	My father abandoned her	45
+logic:12e7a	logic_topic	父はオバサンを妾にしていた	My father kept the old lady as a concubine	45
+logic:12eae	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:12ede	logic_topic	彼女は父にとって、いい人だった	To my father, she was someone special	45
+logic:12f0e	logic_topic	彼女は血縁になることを望んでいた	She wished to become family	45
+logic:12f3e	logic_topic	彼女は父に復讐をした	She took revenge on my father	45
+logic:12f6e	logic_topic	彼女は父を捨てた	She abandoned my father	45
+logic:12f9e	logic_topic	彼女は遺産目当てに父と付き合っていた	She was with my father for the inheritance	45
+logic:12fce	logic_topic	彼女は父の愛人だった	She was my father's mistress	45
+logic:13002	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:13032	logic_topic	賀茂泉家は封建的だった	The Kamoizumi family was feudal	45
+logic:13062	logic_topic	賀茂泉家は時代錯誤だった	The Kamoizumi family was behind the times	45
+logic:13092	logic_topic	賀茂泉家は厳格だった	The Kamoizumi family was strict	45
+logic:130c2	logic_topic	賀茂泉家は宮司の家系だった	The Kamoizumi family were Shinto priests	45
+logic:130f2	logic_topic	賀茂泉家は私にとって忌むべきものだ	To me, the Kamoizumi family is an abomination	45
+logic:13122	logic_topic	賀茂泉家は歴史ある神社だ	The Kamoizumis run a historic shrine	45
+logic:13152	logic_topic	賀茂泉家はなくなってしまえばいいのだ	The Kamoizumi family ought to just vanish	45
+logic:13186	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:131b6	logic_topic	両親は恋愛結婚だった	My parents married for love	45
+logic:131e6	logic_topic	両親は政略結婚だった	My parents' marriage was a political match	45
+logic:13216	logic_topic	両親はいつもピリピリしている	My parents are always on edge	45
+logic:13246	logic_topic	二人ともいなくなってしまえばいい	I wish they would both just vanish	45
+logic:1327a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:132aa	logic_topic	彼女達は鬼であった	Those women were demons	45
+logic:132da	logic_topic	彼女は千鶴ちゃんのお母さんだ	She is Chizuru-chan's mom	45
+logic:1330a	logic_topic	火事の時の彼女は山姥になった	At the fire, she became a mountain hag	45
+logic:1333e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:1336e	logic_topic	老婆はちーちゃんの母だ	The old woman is Chii-chan's mother	45
+logic:1339e	logic_topic	老婆は恨むべき犯人だ	The old woman is the culprit I should hate	45
+logic:133ce	logic_topic	老婆は私の血縁者だ	The old woman is my blood relative	45
+logic:133fe	logic_topic	老婆は私の討つべき仇だ	The old woman is the foe I must strike down	45
+logic:1342e	logic_topic	この老婆は山姥だ	This old woman is a mountain hag	45
+logic:13462	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:13492	logic_topic	千鶴ちゃんは跡取り娘だ	Chizuru-chan is the family heiress	45
+logic:134c2	logic_topic	千鶴ちゃんはお人形だった	Chizuru-chan was a doll	45
+logic:134f2	logic_topic	千鶴ちゃんと彼女は親子だった	Chizuru-chan was her child	45
+logic:13522	logic_topic	写真には千鶴ちゃんが写っていた	Chizuru-chan was in the photograph	45
+logic:13556	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:13586	logic_topic	千鶴ちゃんは賀茂泉家の座敷わらしだった	Chizuru-chan: the Kamoizumi zashiki-warashi	45
+logic:135b6	logic_topic	千鶴ちゃんは父への恨みから放火した	Chizuru-chan set the fire to spite my father	45
+logic:135e6	logic_topic	千鶴ちゃんと私の父は親子だった	Chizuru-chan was my father's child	45
+logic:13616	logic_topic	千鶴ちゃんは私の父にとって不要なもの	Chizuru-chan was unwanted by my father	45
+logic:1364a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:1367a	logic_topic	千鶴ちゃんは私のお友達だ	Chizuru-chan is my friend	45
+logic:136aa	logic_topic	千鶴ちゃんは私の妹だ	Chizuru-chan is my little sister	45
+logic:136da	logic_topic	千鶴ちゃんは私の姉だ	Chizuru-chan is my big sister	45
+logic:1370a	logic_topic	千鶴ちゃんと私は双子だ	Chizuru-chan and I are twins	45
+logic:1373a	logic_topic	千鶴ちゃんは犯人だ	Chizuru-chan is the culprit	45
+logic:1376a	logic_topic	千鶴ちゃんが指輪を持っている	Chizuru-chan has the ring	45
+logic:1379e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:137ce	logic_topic	千鶴ちゃんを座敷わらしだと考えていた	I thought Chizuru-chan was a zashiki-warashi	45
+logic:137fe	logic_topic	放火の犯人として千鶴ちゃんを疑っていた	I suspected Chizuru-chan of the arson	45
+logic:1382e	logic_topic	千鶴ちゃんを抱っこした	I held Chizuru-chan in my arms	45
+logic:1385e	logic_topic	千鶴ちゃんとお人形ごっこした	I played dolls with Chizuru-chan	45
+logic:13c78	logic_profile	警視庁捜査一課の佐々木規行課長。[n]階級は警視正。怖いであります。[n][n]	Noriyuki Sasaki, Chief of the Metropolitan Police First Investigation Division.[n]Rank: Senior Superintendent. He is scary, sir.	
+logic:13cc0	logic_profile	御園管理官。清楚で可憐な女性だ。[n]嫁にしたいタイプ。[n][n]	Superintendent Misono. A pure and lovely lady.[n]The type I would like to marry.	
+logic:13cfc	logic_profile	御園管理官。自分を隠密捜査に加えて[n]くださった清楚で可憐で有能な女性だ。[n]尊敬するであります。[n]	Superintendent Misono. The pure, lovely, and capable lady who let me join her covert investigation. I respect her, sir.	
+logic:13d60	logic_profile	御園管理官と思っていた女性。[n]彼女は何者だったのか……？[n][n]	The woman I took for Superintendent Misono.[n]Who was she...?	
+logic:13da0	logic_profile	どんよりとした目をした女性。[n]ぴしっと糊の利いたスーツに身を包んでいる。[n]嫁にしたくないタイプ。[n]	A woman with dull, gloomy eyes, dressed in a crisply starched suit. The type I would not like to marry.	
+logic:13e08	logic_profile	本物の御園雛子管理官。[n]１０年前の爆発事故？で死亡。[n][n]	The real Superintendent Hinako Misono.[n]Died ten years ago in an explosion (an accident?).	
+logic:13e44	logic_profile	隠密捜査の為詳細は不明だが、[n]御園管理官が捜している女性。[n]警視庁内で殺害されたらしい。[n]	The woman Superintendent Misono seeks. No details, as the investigation is covert. It seems she was killed inside the Metropolitan Police.	
+logic:1477e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:147ae	logic_topic	あの女性は幽霊……	That woman is a ghost...	45
+logic:147de	logic_topic	あの女性は美人だった	That woman was a beauty	45
+logic:1480e	logic_topic	あの女性を嫁さんに迎えたい	I want that woman for my wife	45
+logic:1483e	logic_topic	あの女性が御園雛子	That woman is Hinako Misono	45
+logic:1486e	logic_topic	あの女性は殺人事件担当だ	That woman handles murder cases	45
+logic:148a2	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:148d2	logic_topic	内部告発に関する事件の捜査	An investigation involving a whistleblower	45
+logic:14902	logic_topic	施設に関する事件の捜査	An investigation involving a facility	45
+logic:14932	logic_topic	研究所に関する事件の捜査	An investigation involving a laboratory	45
+logic:14962	logic_topic	誘拐事件の捜査	An investigation of a kidnapping	45
+logic:14992	logic_topic	連続猟奇殺人事件の捜査	An investigation of grisly serial murders	45
+logic:149c6	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:149f6	logic_topic	管理官はあの女性を殺してしまった！？	The Superintendent killed that woman!?	45
+logic:14a26	logic_topic	管理官はあの女性を内部告発した	The Superintendent informed on that woman	45
+logic:14a56	logic_topic	あの女性は管理官の協力者だ	That woman is helping the Superintendent	45
+logic:14a86	logic_topic	管理官があの女性に協力要請した	The Superintendent asked that woman to help	45
+logic:14aba	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:14aea	logic_topic	あの女性が内密な捜査をしていた	That woman was investigating in secret	45
+logic:14b1a	logic_topic	あの女性がサイコメトリーを依頼した	That woman requested the psychometry	45
+logic:14b4a	logic_topic	あの女性が管理官に協力要請した	That woman asked the Superintendent to help	45
+logic:14b7a	logic_topic	あの女性が管理官を誘拐した	That woman kidnapped the Superintendent	45
+logic:14baa	logic_topic	あの女性が連続猟奇殺人事件の犯人だ	That woman is the grisly serial killer	45
+logic:14bde	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:14c0e	logic_topic	彼女はエレベーターの自縛霊だ	She is a spirit bound to the elevator	45
+logic:14c3e	logic_topic	彼女はエレベーターで大流血した	She bled heavily in the elevator	45
+logic:14c6e	logic_topic	エレベーターでよく見かける奇妙な人だ	A strange person often seen in the elevator	45
+logic:14c9e	logic_topic	彼女はエレベーターでミイラ化した	She turned into a mummy in the elevator	45
+logic:14cd2	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:14d02	logic_topic	タクシーの奇妙な客達であります	They are the odd taxi passengers, sir	45
+logic:14d32	logic_topic	彼女達は同一人物であります	They are the same person, sir	45
+logic:14d62	logic_topic	彼女達は被害者であります	They are the victims, sir	45
+logic:14d96	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:14dc6	logic_topic	被害者に関する資料を探していた	She sought files on the victim	45
+logic:14df6	logic_topic	被害者の殺害現場を探していた	She sought the victim's murder scene	45
+logic:14e26	logic_topic	被害者の事件に関する証拠を探していた	She sought evidence on the victim's case	45
+logic:14e56	logic_topic	被害者の遺体を探していた	She sought the victim's body	45
+logic:14e8a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:14eba	logic_topic	管理官は警視庁内のみを捜査しておられる	She only investigates inside headquarters	45
+logic:14eea	logic_topic	施設とは証拠品保管倉庫のことだった	The facility was the evidence storeroom	45
+logic:14f1a	logic_topic	研究所とは証拠品保管倉庫のことだった	The laboratory was the evidence storeroom	45
+logic:14f4a	logic_topic	管理官はここで超能力を使用された	The Superintendent used psychic powers here	45
+logic:14f7e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:14fae	logic_topic	注目箇所は血糊だ	Point of interest: the sticky blood	45
+logic:14fde	logic_topic	注目箇所は腐乱死体だ	Point of interest: the rotting corpse	45
+logic:1500e	logic_topic	注目箇所は爆発事故だ	Point of interest: the explosion	45
+logic:1503e	logic_topic	注目箇所は大きな裂け目だ	Point of interest: the large crack	45
+logic:15072	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:150a2	logic_topic	２つの場所は１０階で繋がっている	The two places are linked on the 10th floor	45
+logic:150d2	logic_topic	２つの場所は１２階で繋がっている	The two places are linked on the 12th floor	45
+logic:15106	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:15136	logic_topic	佐々木課長は乾署所属であります	Chief Sasaki is with Inui Station, sir	45
+logic:15166	logic_topic	佐々木課長はまだまだ新人であります	Chief Sasaki is still just a rookie, sir	45
+logic:15196	logic_topic	タクシーの奇妙な客とは#佐々木課長であります	The odd taxi passenger is Chief Sasaki, sir	45
+logic:151c6	logic_topic	佐々木課長は捜査一課の方であります	Chief Sasaki: First Investigation Division	45
+logic:151f6	logic_topic	佐々木課長は枯れているであります	Chief Sasaki is past his prime, sir	45
+logic:15226	logic_topic	佐々木課長が被害者であります	Chief Sasaki is the victim, sir	45
+logic:1525a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:1528a	logic_topic	管理官は幽霊だ	The Superintendent is a ghost	45
+logic:152ba	logic_topic	管理官は美人だ	The Superintendent is a beauty	45
+logic:152ea	logic_topic	管理官を嫁さんに迎えたい	I want the Superintendent for my wife	45
+logic:1531a	logic_topic	御園雛子さんは管理官である	Hinako Misono-san is the Superintendent	45
+logic:1534a	logic_topic	御園雛子さんは御園雛子さんである！	Hinako Misono-san is Hinako Misono-san!	45
+logic:1537a	logic_topic	御園雛子さんは原朋子？	Hinako Misono-san is Tomoko Hara?	45
+logic:153aa	logic_topic	管理官は施設で育った	The Superintendent was raised in a facility	45
+logic:153da	logic_topic	管理官はサイコメトリーが出来る	The Superintendent can do psychometry	45
+logic:15bf0	logic_profile	菱田桃代（ひしだ・ももよ）[n]Ｂ事件の犠牲者。須未乃大学の学生。[n]穂坂先生と付き合っていたという噂。[n]妊娠中だった？	Momoyo Hishida[n]Victim of the B Incident. Sumino University student. Rumored to be dating Professor Hosaka. Was she pregnant?	
+logic:15c68	logic_profile	菱田桃代（ひしだ・ももよ）[n]Ｂ事件の犠牲者。須未乃大学の学生。妊娠中[n]に殺された。穂坂先生と付き合っていたとい[n]う噂だが、別に本命がいたという情報も。	Momoyo Hishida[n]B Incident victim, Sumino University student. Killed while pregnant. Rumored with Hosaka; true love elsewhere?	
+logic:15d04	logic_profile	穂坂和臣（ほさか・かずおみ）[n]須未乃大学で一般教養を教えている講師。[n]Ｂ事件の犠牲者、菱田桃代と付き合っていた[n]という噂。	Kazuomi Hosaka[n]Lecturer in general studies at Sumino University. Rumored to have dated B Incident victim Momoyo Hishida.	
+logic:15d84	logic_profile	穂坂和臣（ほさか・かずおみ）[n]須未乃大学で一般教養を教えている講師。[n]菱田桃代と付き合っていたという噂だが、[n]本人は否定。[n]２人目の犠牲者、湯川果歩は婚約者。	Kazuomi Hosaka[n]General studies lecturer at Sumino University. Rumored to have dated Momoyo Hishida; denies it. Second victim Kaho Yugawa was his fiancée.	
+logic:15e24	logic_profile	穂坂和臣（ほさか・かずおみ）[n]Ｂ事件の２人目の犠牲者、湯川果歩は婚約者[n]で最初の犠牲者、菱田桃代は教え子だった。[n]何者かに殺害される。	Kazuomi Hosaka[n]Fiancé of the B Incident's second victim, Kaho Yugawa; taught the first, Momoyo Hishida. Now murdered, too.	
+logic:15eb0	logic_profile	湯川果歩（ゆかわ・かほ）[n]清桜女子大学の学生。[n]Ｂ事件の２人目の犠牲者。[n]清桜女子大学は穂坂先生が以前勤務していた[n]大学だ。	Kaho Yugawa[n]Seio Women's University student.[n]The B Incident's second victim.[n]Professor Hosaka used to teach at Seio Women's University.	
+logic:15f30	logic_profile	湯川果歩（ゆかわ・かほ）[n]清桜女子大学の学生。[n]Ｂ事件の２人目の犠牲者。[n]穂坂先生と婚約していた。	Kaho Yugawa[n]Seio Women's University student.[n]The B Incident's second victim.[n]Was engaged to Professor Hosaka.	
+logic:15f98	logic_profile	藤原朝希（ふじわら・あさき）[n]傷心の私を癒してくれたメル友。[n]同じ大学に通っているが会ったことはない。[n]訛りの為、極度の人見知り。	Asaki Fujiwara[n]The mail friend who healed my broken heart. Goes to my school, but we've never met. Super shy over an accent.	
+logic:16020	logic_profile	藤原朝希（ふじわら・あさき）[n]傷心の私を癒してくれたメル友。[n]Ｂ事件にまつわる都市伝説を作ったのが[n]私だと知る唯一の人物。まさか彼女が……？	Asaki Fujiwara[n]The mail friend who healed my broken heart. Only Asaki knows I made up the B Incident's urban legend. It couldn't be...?	
+logic:160b0	logic_profile	藤原朝希（ふじわら・あさき）[n]傷心の私を癒してくれたメル友。[n]Ｂ事件の犯人。男だったなんて……。[n]	Asaki Fujiwara[n]The mail friend who healed my broken heart. The B Incident's culprit. And a man, of all things...	
+logic:16118	logic_profile	羽黒薫（はぐろ・かおる）[n]狗山女学校時代の同級生で、親友。[n]神隠し事件を一緒に体験した。[n]	Kaoru Haguro[n]Classmate and best friend from Inuyama Girls' School. We went through the spiriting-away incident together.	
+logic:16178	logic_profile	羽黒薫（はぐろ・かおる）[n]狗山女学校時代の同級生で、親友。[n]神隠し事件で行方不明に……。[n]でも、どこかで生きていると信じている。	Kaoru Haguro[n]Classmate and best friend from Inuyama Girls' School. Lost in the spiriting-away... But I believe she's alive.	
+logic:161fc	logic_profile	羽黒薫（はぐろ・かおる）[n]狗山女学校時代の同級生で、親友。[n]神隠し事件で行方不明に……。[n]でも、生きていてくれた！	Kaoru Haguro[n]Classmate and best friend from Inuyama Girls' School. Lost in the spiriting-away incident... But she was alive!	
+logic:16274	logic_profile	下橋ミキ（しもはし・みき）[n]狗山女学校時代の同級生。[n]神隠し事件を一緒に体験した。[n]元気にしてるかな？	Miki Shimohashi[n]Classmate from Inuyama Girls' School. Went through the spiriting-away incident with me. Hope she's doing okay!	
+logic:162e0	logic_profile	佐倉智子（さくら・ともこ）[n]狗山女学校時代の先輩。[n]神隠し事件を一緒に体験した。[n]今頃、どうしてるだろ……？	Tomoko Sakura[n]My senior at Inuyama Girls' School. Went through the spiriting-away incident with me. What's she up to now...?	
+logic:16350	logic_profile	小暮宗一郎（こぐれ・そういちろう）[n]怪人・デカおじさん。オカルトが苦手みたい。[n]そのくせ霊感はあるらしい。うらやましい。[n]	Soichiro Kogure[n]The Mysterious Mister Cop. Can't handle the occult, looks like. But he's got a sixth sense, they say. I'm so jealous!	
+logic:163d0	logic_profile	賀茂泉かごめ（かもいずみ・かごめ）[n]……この人とは合わない。何もかも。[n][n]	Kagome Kamoizumi[n]...This woman and I do not click. Like, at all.	
+logic:16420	logic_profile	霧崎水明（きりさき・すいめい）[n]私が通う須未乃大学で民俗学を教えている[n]講師。オカルト関連の知識は半端ではなく、[n]我が師匠とも言える人物だ。	Suimei Kirisaki[n]Lecturer in folklore at my school, Sumino University. His occult knowledge is no joke. You could call him my mentor!	
+logic:164b0	logic_profile	オカルトジャーナリストを目指す、[n]将来有望な女子大生……つまり私だ。[n]『狗山女学校神隠し事件』の体験者。[n]	A future occult journalist, a college girl with loads of promise... Yep, me! Lived through the Inuyama Girls' School spiriting-away incident.	
+logic:16520	logic_profile	霧崎先生の義理の弟さん。[n]ちょっぴり優柔不断な警視庁の刑事。[n]怪異事件を担当しているので、[n]私とは切っても切り離せない関係だ。	Professor Kirisaki's adoptive brother. A teeny bit wishy-washy Metropolitan Police detective. Works strange cases, so we're totally inseparable!	
+logic:1702e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:1705e	logic_topic	編纂室の皆がＢ事件をもみ消した	The Compilation Office buried the B Incident	45
+logic:1708e	logic_topic	編纂室の皆はＢ事件を妄想や幻覚だと言う	Compilation Office: 'B Incident a delusion'	45
+logic:170be	logic_topic	編纂室の皆は言霊を調査していた	The Compilation Office was studying kotodama	45
+logic:170ee	logic_topic	編纂室の皆はＢ事件の捜査をしていた	The Compilation Office worked the B Incident	45
+logic:17122	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:17152	logic_topic	霧崎先生は私に留年確定を言い渡した	Professor Kirisaki says I must repeat a year	45
+logic:17182	logic_topic	霧崎先生は偏屈だ	Professor Kirisaki is cranky	45
+logic:171b2	logic_topic	霧崎先生は悪趣味な人だ	Professor Kirisaki has bad taste	45
+logic:171e2	logic_topic	霧崎先生は都市伝説にのめりこんでいる	Professor Kirisaki is hooked on urban legends	45
+logic:17212	logic_topic	霧崎先生は須未乃大学の教授だ	Professor Kirisaki is at Sumino University	45
+logic:17246	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:17276	logic_topic	神隠し事件は狗山女学校で起こった	Inuyama Girls' School had a spiriting-away	45
+logic:172a6	logic_topic	狗山女学校は霧崎先生の母校だ	Inuyama Girls' School grad Professor Kirisaki	45
+logic:172d6	logic_topic	狗山女学校のある場所は訛りのある地方だ	The Inuyama Girls' School area has an accent	45
+logic:17306	logic_topic	狗山女学校は私のトラウマだ	Inuyama Girls' School is my trauma	45
+logic:17336	logic_topic	Ｂ事件の中心は狗山女学校だ	Inuyama Girls' School is the B Incident's hub	45
+logic:17366	logic_topic	狗山女学校はオカルトジャーナリストの聖地	Inuyama Girls' School: an occult press mecca	45
+logic:1739a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:173ca	logic_topic	Ｂ事件は薫が作った都市伝説だ	The B Incident is an urban legend by Kaoru	45
+logic:173fa	logic_topic	Ｂ事件は薫にもみ消された	Kaoru buried the B Incident	45
+logic:1742a	logic_topic	Ｂ事件は薫に抹消された	Kaoru erased the B Incident	45
+logic:1745a	logic_topic	Ｂ事件は薫から生まれた妄想や幻覚だ	The B Incident is a delusion born of Kaoru	45
+logic:1748a	logic_topic	Ｂ事件は薫の言霊から始まった	The B Incident began with Kaoru's kotodama	45
+logic:174be	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:174ee	logic_topic	薫はオカルトマニアだ	Kaoru is an occult fanatic	45
+logic:1751e	logic_topic	薫はメル友だ	Kaoru is my mail friend	45
+logic:1754e	logic_topic	薫は親友だ	Kaoru is my best friend	45
+logic:1757e	logic_topic	薫は学生をしている	Kaoru is a student	45
+logic:175ae	logic_topic	薫は悪趣味だ	Kaoru has bad taste	45
+logic:175de	logic_topic	薫は清桜女子大学に通っている	Kaoru attends Seio Women's University	45
+logic:17612	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:17642	logic_topic	佐倉先輩は訛りがある	Sakura-senpai has an accent	45
+logic:17672	logic_topic	佐倉先輩は偏屈な人だ	Sakura-senpai is a cranky person	45
+logic:176a2	logic_topic	佐倉先輩は親友だ	Sakura-senpai is my best friend	45
+logic:176d2	logic_topic	佐倉先輩は妊娠していた	Sakura-senpai was pregnant	45
+logic:17702	logic_topic	佐倉先輩は魅力的な人だった	Sakura-senpai was a charming person	45
+logic:17732	logic_topic	佐倉先輩には恋人がいた	Sakura-senpai had a lover	45
+logic:17762	logic_topic	佐倉先輩は妄想や幻覚にとり付かれている	Sakura-senpai is haunted by delusions	45
+logic:17796	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:177c6	logic_topic	桃代は穂坂のせいで留年確定だった	Momoyo had to repeat a year due to Hosaka	45
+logic:177f6	logic_topic	桃代の子の親は穂坂だ	Hosaka is the father of Momoyo's child	45
+logic:17826	logic_topic	桃代と穂坂の間にはトラブルがあった	Momoyo and Hosaka had some trouble	45
+logic:17856	logic_topic	桃代と穂坂は惹かれあっていた	Momoyo and Hosaka fell for each other	45
+logic:17886	logic_topic	桃代と穂坂は憎しみあっていた	Momoyo and Hosaka hated each other	45
+logic:178b6	logic_topic	桃代と穂坂は婚約していた	Momoyo and Hosaka were engaged	45
+logic:178e6	logic_topic	妊娠は桃代の言いがかりだった	Momoyo's pregnancy claim was trumped up	45
+logic:1791a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:1794a	logic_topic	穂坂は果歩を焼却炉へ押し込んだ	Hosaka pushed Kaho into the incinerator	45
+logic:1797a	logic_topic	穂坂は果歩をトラブルの元だと考えていた	Hosaka saw Kaho as a source of trouble	45
+logic:179aa	logic_topic	穂坂と果歩は清桜女子大学で出会った	Hosaka met Kaho at Seio Women's University	45
+logic:179da	logic_topic	穂坂は果歩との関係を遊びと考えていた	Hosaka was only toying with Kaho	45
+logic:17a0a	logic_topic	穂坂と果歩は須未乃大学で出会った	Hosaka met Kaho at Sumino University	45
+logic:17a3a	logic_topic	穂坂と果歩は婚約していた	Hosaka and Kaho were engaged	45
+logic:17a6e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:17a9e	logic_topic	桃代は朝希の子を妊娠していた	Momoyo was pregnant with Asaki's child	45
+logic:17ace	logic_topic	桃代は朝希に穂坂とのトラブルを持ち込んだ	Momoyo brought her Hosaka trouble to Asaki	45
+logic:17afe	logic_topic	桃代の本命は朝希だった	Momoyo's true love was Asaki	45
+logic:17b2e	logic_topic	桃代は朝希と婚約していた	Momoyo was engaged to Asaki	45
+logic:17b5e	logic_topic	桃代は朝希の恋人だった	Momoyo was Asaki's lover	45
+logic:17b92	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:17bc2	logic_topic	朝希は穂坂とのトラブルを嫌った	Asaki disliked the trouble with Hosaka	45
+logic:17bf2	logic_topic	朝希は穂坂を憎んでいた	Asaki hated Hosaka	45
+logic:17c22	logic_topic	朝希は穂坂の仏頂面が気に入らなかった	Asaki disliked Hosaka's sour face	45
+logic:17c52	logic_topic	朝希は穂坂を抹消した	Asaki erased Hosaka	45
+logic:17c82	logic_topic	穂坂という人物は朝希の妄想である	Hosaka is a figment of Asaki's imagination	45
+logic:17cb6	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:17ce6	logic_topic	朝希にとって果歩は親友だ	To Asaki, Kaho is a best friend	45
+logic:17d16	logic_topic	朝希は果歩を妊娠させた	Asaki got Kaho pregnant	45
+logic:17d46	logic_topic	朝希は果歩を焼却炉へ押し込んだ	Asaki pushed Kaho into the incinerator	45
+logic:17d76	logic_topic	朝希は果歩の魅力にメロメロだ	Asaki is smitten with Kaho's charms	45
+logic:17da6	logic_topic	朝希は果歩の恋人になりたい	Asaki wants to be Kaho's lover	45
+logic:17dda	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:17e0a	logic_topic	朝希は私のレポートの為にＢ事件を犯した	Asaki caused the B Incident for my report	45
+logic:17e3a	logic_topic	朝希はＢ事件をもみ消した	Asaki buried the B Incident	45
+logic:17e6a	logic_topic	朝希は都市伝説に便乗して事件を続けた	Asaki used the urban legend to keep going	45
+logic:17e9a	logic_topic	朝希はＢ事件の魅力に取り付かれていた	Asaki was hooked on the B Incident's allure	45
+logic:17eca	logic_topic	朝希はＢ事件を憎悪していた	Asaki loathed the B Incident	45
+logic:17efa	logic_topic	Ｂ事件の全ての犯人は朝希だ	Asaki is the culprit behind every B Incident	45
+logic:17f2a	logic_topic	朝希はＢ事件を抹消したい	Asaki wants to erase the B Incident	45
+logic:17f5e	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:17f8e	logic_topic	朝希は桃代をメル友だと思っていた	Asaki saw Momoyo as a mail friend	45
+logic:17fbe	logic_topic	朝希は桃代を焼却炉へ押し込んだ	Asaki pushed Momoyo into the incinerator	45
+logic:17fee	logic_topic	朝希は桃代に憎悪の念を抱いていた	Asaki loathed Momoyo	45
+logic:1801e	logic_topic	朝希は桃代とは遊びだった	Asaki was only toying with Momoyo	45
+logic:1804e	logic_topic	朝希の本命は桃代だった	Asaki's true love was Momoyo	45
+logic:1807e	logic_topic	朝希は桃代に婚約を申し込んでいた	Asaki had proposed to Momoyo	45
+logic:180ae	logic_topic	朝希は桃代を練習台にした	Asaki used Momoyo for practice	45
+logic:180e2	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:18112	logic_topic	朝希がレポートの題材を勧めた	Asaki suggested the topic of my report	45
+logic:18142	logic_topic	朝希は私と親友になりたい	Asaki wants to be my best friend	45
+logic:18172	logic_topic	朝希は私を焼却炉に入れたい	Asaki wants to put me in the incinerator	45
+logic:181a2	logic_topic	朝希は私を憎んでいる	Asaki hates me	45
+logic:181d2	logic_topic	朝希は私に婚約を迫っている	Asaki is pressing me to get engaged	45
+logic:18202	logic_topic	朝希は私を抹消したがっている	Asaki wants to erase me	45
+logic:18236	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:18266	logic_topic	Ｂ事件のせいで私は留年確定だ	The B Incident means I must repeat a year	45
+logic:18296	logic_topic	Ｂ事件は私のレポートの題材だ	The B Incident is the topic of my report	45
+logic:182c6	logic_topic	Ｂ事件は私のオカルトマニア魂だ	The B Incident is my occult-fanatic soul	45
+logic:182f6	logic_topic	Ｂ事件は私のトラウマになりつつある	The B Incident is becoming my trauma	45
+logic:18326	logic_topic	Ｂ事件で猟奇的な興奮を覚えた	The B Incident gave me a morbid thrill	45
+logic:18356	logic_topic	Ｂ事件は大変魅力的だ	The B Incident is very alluring	45
+logic:1838a	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:183ba	logic_topic	佐倉先輩は私を留年確定にしたがっている	Sakura-senpai wants me to repeat a year	45
+logic:183ea	logic_topic	佐倉先輩は私にトラウマを植え付けた	Sakura-senpai left me with trauma	45
+logic:1841a	logic_topic	佐倉先輩は私と親友になりたい	Sakura-senpai wants to be my best friend	45
+logic:1844a	logic_topic	佐倉先輩は私を憎んでいる	Sakura-senpai hates me	45
+logic:1847a	logic_topic	佐倉先輩は演劇の練習をしたがっている	Sakura-senpai wants to rehearse a play	45
+logic:184ae	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:184de	logic_topic	朝希は訛りがある	Asaki has an accent	45
+logic:1850e	logic_topic	朝希はトラウマをかかえている	Asaki carries a trauma	45
+logic:1853e	logic_topic	朝希は偏屈者だ	Asaki is a cranky person	45
+logic:1856e	logic_topic	朝希は猟奇的な性格をしている	Asaki has a morbid personality	45
+logic:1859e	logic_topic	朝希は魅力あふれる人物だ	Asaki is a person full of charm	45
+logic:185ce	logic_topic	朝希は憎悪の塊だ	Asaki is hatred through and through	45
+logic:185fe	logic_topic	朝希が全ての事件の犯人だ	Asaki is the culprit in every case	45
+logic:1862e	logic_topic	朝希は婚約者がいる	Asaki is engaged to someone	45
+logic:18662	logic_topic	空欄のまま保留	Leave blank for now	45
+logic:18692	logic_topic	朝希は私を超えるオカルトマニアだ	Asaki is a bigger occult fanatic than I am	45
+logic:186c2	logic_topic	朝希からのきっかけでメル友になった	Asaki's first move made us mail friends	45
+logic:186f2	logic_topic	朝希がＢ事件を教えてくれた	Asaki told me about the B Incident	45
+logic:18722	logic_topic	朝希は私に対して怒っている	Asaki is angry at me	45
+logic:18752	logic_topic	朝希は私に対して人見知りしている	Asaki is shy with me	45

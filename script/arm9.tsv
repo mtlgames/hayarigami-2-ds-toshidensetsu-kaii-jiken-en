@@ -31,8 +31,8 @@ arm9:6e478	prompt	プレイデータを削除しますか？	Delete this play da
 arm9:6e498	prompt	システムデータを削除しますか？	Delete the system data?	
 arm9:6e4b8	prompt	データを削除しました[n]Ａボタンを押すか[n]画面をタッチして下さい	The data was deleted.[n]Press the A Button or[n]touch the screen.	
 arm9:6e4fc	save_label	新規作成	New File	
-arm9:6e508	save_label	ＮＯ　ＤＡＴＡ		
-arm9:6e518	save_label	%s　%s		
+arm9:6e508	save_label	ＮＯ　ＤＡＴＡ	NO DATA	
+arm9:6e518	save_label	%s　%s	%s %s	
 arm9:6e520	chapter_label	シナリオ選択	Scenarios	
 arm9:6e530	menu_help	進行状況を記録します	Record your progress.	
 arm9:6e548	menu_help	タイトル画面に戻ります	Return to the title screen.	
@@ -82,7 +82,7 @@ arm9:6eba4	sound_condition	最終話㌻既読率１００％	Final Episode: 100%
 arm9:6ebbc	sound_condition	第零話㌻既読率１００％	Episode 0: 100% Read	
 arm9:6ebd4	sound_condition	第一話㌻既読率１００％	Episode 1: 100% Read	
 arm9:6ecac	prompt	退出してもよろしいですか？	Leave this screen?	
-arm9:6eccc	sound_locked	？？？		
+arm9:6eccc	sound_locked	？？？	???	
 arm9:6ecec	sukima_chapter	終章	Epilogue	
 arm9:6ecf4	sukima_chapter	第零話	Episode 0	
 arm9:6ecfc	sukima_name	羽黒薫	Kaoru Haguro	

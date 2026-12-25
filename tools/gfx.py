@@ -3,6 +3,7 @@
 
     python -X utf8 tools/gfx.py export NAME ..     -> work/gfx/jp/NAME.K.png (cell K as RGBA; 0 for a plain sheet)
     python -X utf8 tools/gfx.py check [NAME ..]    -> every gfx/out/**/NAME.K.png fits its image (what the build does)
+    python -X utf8 tools/gfx.py show NAME .. [--zoom 3] [--out X.png]  -> original beside redrawn, as the build stores it
 
 The build calls apply(): it writes every gfx/out/<group>/NAME.K.png over cell K of g2d/NAME.txp. Same size as the
 export, colours snapped to the palette the pixel already uses (a 4bpp sprite: its own 16), nothing else in the file
@@ -173,7 +174,21 @@ def redraw(job):
             sheet.put(k, Image.open(path))
         except (ValueError, IndexError) as e:
             raise ValueError(f"{path.relative_to(ROOT)}: {e}") from None
-    return sheet.bytes()
+    out = sheet.bytes()
+    if len(sheet.cells) > 1:  # cells share tiles: one picture may have changed what another cell shows
+        new = Sheet(out)
+        for k in range(len(sheet.cells)):
+            was = np.array(sheet.picture(k)).astype(int)
+            want = np.array(Image.open(cells[k]).convert("RGBA")).astype(int) if k in cells else was
+            got = np.array(new.picture(k)).astype(int)
+            kept = ((want == was).all(2) | (want[..., 3] < 128) & (was[..., 3] == 0)) & (got != was).any(2)
+            if kept.any():
+                y, x = np.argwhere(kept)[0]
+                name = next(iter(cells.values())).name.split(".")[0]
+                raise ValueError(f"{name} cell {k}: {int(kept.sum())} pixels that should stay were changed by another "
+                                 f"cell's picture, the first at ({x}, {y}): " + ("redraw both alike" if k in cells else
+                                                                               "this cell needs a picture too"))
+    return out
 
 
 def apply(image, only=()):
@@ -191,15 +206,48 @@ def apply(image, only=()):
     return len(todo)
 
 
+def pairs(image, names, zoom, width=1500):
+    """Contact sheet: each redrawn cell of the images, the original left of (or above) what the build stores."""
+    boxes = []
+    for name in names:
+        old = load(image.files, name)
+        done = art().get(name, {})
+        new = Sheet(redraw((image.files[f"g2d/{name}.txp"], done)))
+        for k in sorted(done):
+            (w, h), wide = old.cells[k][0], old.cells[k][0][0] > 160
+            box = Image.new("RGBA", (w, 2 * h + 2) if wide else (2 * w + 2, h), (90, 0, 90, 255))
+            box.alpha_composite(old.picture(k))
+            box.alpha_composite(new.picture(k), (0, h + 2) if wide else (w + 2, 0))
+            boxes.append(box.resize((box.width * zoom, box.height * zoom), Image.NEAREST))
+    x = y = row = 0
+    places = []
+    for box in boxes:
+        if x and x + box.width > width:
+            x, y, row = 0, y + row + 8, 0
+        places.append((x, y))
+        x, row = x + box.width + 8, max(row, box.height)
+    out = Image.new("RGB", (max(p[0] + b.width for p, b in zip(places, boxes)), y + row), (20, 60, 20))
+    for place, box in zip(places, boxes):
+        out.paste(box.convert("RGB"), place)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("what", choices=["export", "check"])
+    ap.add_argument("what", choices=["export", "check", "show"])
     ap.add_argument("names", nargs="*")
+    ap.add_argument("--zoom", type=int, default=3)
+    ap.add_argument("--out", type=Path, default=ROOT / "work" / "gfx" / "show.png")
     a = ap.parse_args()
     import build  # here: the build imports this module
     image = build.Image(build.ROM.read_bytes())
     if a.what == "check":
         print(f"{apply(image, a.names)} redrawn images fit")
+        return
+    if a.what == "show":
+        sheet = pairs(image, a.names, a.zoom)
+        sheet.save(a.out)
+        print(a.out, sheet.size)
         return
     JP.mkdir(parents=True, exist_ok=True)
     for name in a.names:
