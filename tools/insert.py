@@ -23,6 +23,14 @@ ENTRIES = 212  # characters, spaces and line breaks on a page, choices included:
 NAME = 48  # px reserved for a [name:N]
 BODY = 214  # px of an encyclopedia line
 PROFILE = 200  # px of a logic-diagram profile line
+# px and lines of every other box; [n] and, in logic topics, # break the line. Shots: docs/boxes.tsv
+BOX = {"logic_topic": (228, 2), "logic_slot": (150, 1), "question": (184, 1), "keyword": (144, 1),
+       "occult_title": (156, 1), "sound_title": (100, 1), "sound_locked": (52, 1),"sound_condition": (132, 1),
+       "sukima_title": (152, 1), "sukima_chapter": (56, 1), "sukima_name": (100, 1), "save_label": (100, 1),
+       "chapter_label": (72, 1), "prompt": (184, 3), "button": (40, 1),
+       "button_pair": (100, 1), "menu_help": (184, 1), "name_title": (100, 1), "name_prompt": (180, 1),
+       "name": (NAME, 1), "db_label": (156, 1), "notice": (184, 1), "notice_top": (134, 1),
+       "notice_bottom": (164, 1)}
 CODE = re.compile(r"(\[[^\]]*\])")
 BREAKS = ("[n]", "[w]", "[p]", "[np]", "[e]")
 
@@ -179,6 +187,16 @@ def fit(box, text, jp, words=None, lines=LINES):
         text = wrap_lines(text, BODY)
     elif box == "logic_profile":
         text = profile(text, jp)
+    else:
+        room, rows = BOX[box]
+        if jp.startswith("[n]") and not text.startswith("[n]"):  # the game puts the player's names before it
+            raise Fit("must start with [n], as the Japanese does")
+        parts = re.split(r"\[n\]|#" if box == "logic_topic" else r"\[n\]", text)
+        if len(parts) > max(rows, jp.count("[n]") + 1):
+            raise Fit(f"{len(parts)} lines, the {box} box holds {rows}")
+        for part in parts:
+            if latin.text_width(part) > room:
+                raise Fit(f"{latin.text_width(part)} px in the {room} px {box} box: {part}")
     return latin.to_sjis(text)
 
 

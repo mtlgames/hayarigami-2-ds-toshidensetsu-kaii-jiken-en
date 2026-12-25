@@ -41,6 +41,51 @@ PATCHES = {
     0x02017F18: (0xE2840001, NOP),
     0x02017F1C: (0xE2844002, NOP),
     0x02017F20: (0xE7C78000, NOP),
+    # strings centred or sized by byte length: database pop-up, sound room list (2) and monitor (2), side-story subject
+    0x02017770: (0xEB011606, ("bl", "six_pixels")),
+    0x0203C864: (0xEB0081C9, ("bl", "six_pixels")),
+    0x0203C8C0: (0xEB0081B2, ("bl", "six_pixels")),
+    0x0203CDB4: (0xEB008075, ("bl", "six_pixels")),
+    0x0203CE04: (0xEB008061, ("bl", "six_pixels")),
+    0x0203E6C8: (0xEB007A30, ("bl", "six_pixels")),
+    0x0203E6CC: (0xE3A0100D, 0xE3A0100C),  # was 6.5 px a byte
+    # given name before surname: save slot, side-story subject, name confirmation
+    0x02030818: (0xE1A02008, 0xE2882020),  # add r2, r8, #0x20
+    0x0203081C: (0xE2883020, 0xE1A03008),  # mov r3, r8
+    0x0203E6A4: (0xE28D2064, 0xE28D2044),
+    0x0203E6A8: (0xE28D3044, 0xE28D3064),
+    0x02031904: (0xE3A00000, 0xE3A00001),
+    0x02031924: (0xE3A00001, 0xE3A00000),
+    # name entry: 8 cells of 11 px (were 5 of 18), whatever length the caller asks for
+    0x0202EE2C: (0xE3500000, 0xE3A00008),  # mov r0, #8
+    0x0202EE34: (0xDA000001, 0xE1C100B6),  # strh r0, [r1, #6]
+    0x0202EE38: (0xE3500010, 0xE3A00001),  # mov r0, #1
+    0x0202EE3C: (0xBA000003, 0xE12FFF1E),  # bx lr
+    0x0202BBB8: (0xE0910140, 0xE09100C0),  # touched cell = x / 11: asr #1 and its multiplier
+    0x0202C1FC: (0x38E38E39, 0x2E8BA2E9),
+    0x0202D1E8: (0xE3A0901D, 0xE3A09019),  # cursor under a letter instead of a kanji
+    0x0202D2B8: (0xE2899012, 0xE289900B),
+    0x0202D2BC: (0xE28AA012, 0xE28AA00B),
+    0x0202DC18: (0xE28AA012, 0xE28AA00B),
+    # name entry opens on the letters page
+    0x0202B7A0: (0xE5C40002, 0xE3A01002),  # mov r1, #2
+    0x0202B7C4: (0xE5C40002, 0xE5C41002),  # strb r1, [r4, #2]
+}
+
+
+def letters():
+    """The name entry's letters page: 8 rows of 10 three-byte keys, one byte a letter, capitals first."""
+    empty = "\u3326".encode("cp932") + b"\0"
+    rows = ["ABCDEFGHIJ", "KLMNOPQRST", "UVWXYZ", "abcdefghij", "klmnopqrst", "uvwxyz", "1234567890", "-'."]
+    return b"".join(b"".join(c.encode() + b"\0\0" for c in row) + empty * (10 - len(row)) for row in rows)
+
+
+# address: (first bytes in the dump, what replaces them)
+DATA = {
+    0x0206C3F0: ("１".encode("cp932"), letters()),
+    0x0206E248: ("＊".encode("cp932"), b"*\0"),  # an empty name cell
+    0x0206E6F0: (b"\x87\x6e", b" \0"),  # between the names in their confirmation
+    0x0206EE38: (b"%s%s\0", b"%s %s\0"),  # a side story's subject when it is the player
 }
 
 
@@ -76,6 +121,11 @@ class Arm9:
             if isinstance(new, tuple):
                 new = branch(new[0], address, self.labels[new[1]])
             struct.pack_into("<I", self.raw, address - RAM, new)
+        for address, (old, new) in DATA.items():
+            at = address - RAM
+            if self.raw[at:at + len(old)] != old:
+                raise ValueError(f"{address:08x} does not hold the dump's data")
+            self.raw[at:at + len(new)] = new
 
     def pointers(self, address):
         """Offsets of every aligned word of the dump's image that equals an address."""

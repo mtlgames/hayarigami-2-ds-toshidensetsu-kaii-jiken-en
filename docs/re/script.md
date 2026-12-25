@@ -50,7 +50,7 @@ the same 0001 command in the new bytes.
 | `[rb:reading]base[/rb]` | 00D0 / 00D1 | ruby; drop both codes in English | verified (readings match) |
 | `[kw:N]word[/kw]` | 07DD after the word | keyword N marks the words just drawn; its string repeats them | verified layout, effect guessed |
 | `[kw:N=word]` | 07DD elsewhere | same, after a ruby base | |
-| `[name:0]`, `[name:1]` | 00D5 | protagonist's surname / given name | guess |
+| `[name:0]`, `[name:1]` | 00D5 | protagonist's surname / given name | verified (default names shown in the string viewer) |
 | `[var:XXXX]` | 07D1 | variable string | guess |
 | `[choice:XXXXXXXX]` ... `[/choice]` | 0074 / 0075 | one choice option (u16 id, u16 flag) | guess |
 | `[wait:N]`, `[pause:XXXXXXXX]` | 00C9 / 00CA | wait N frames / pause mid-line | guess |

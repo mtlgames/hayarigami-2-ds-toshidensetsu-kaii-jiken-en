@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Phase 2 check and state library: every scene from a cold boot, edited saves, and the string viewer.
 
-    python -X utf8 tools/debug/regen.py [--rom rom/hayarigami2.nds] [--jobs 6] [--resume] [--no-scenes]
+    python -X utf8 tools/debug/regen.py [--rom rom/hayarigami2.nds] [--out work/states] [--jobs 6] [--resume]
 
 Runs the skill's scene_states.py over tools/debug/scenes.tsv into work/states, then edits the save the menu_saved
 scene wrote (tools/debug/save.py) onto other chapters and boots each through Continue, then shoots three messages
@@ -42,12 +42,11 @@ def emu_run(rom, out, *args):
 scene_states.emu_run = emu_run
 
 
-def regen(extra):
+def regen(states, extra):
     """scene_states.py's own main; it exits non-zero on any miss."""
     try:
         return scene_states.main(["regen", str(ROOT / "tools" / "debug" / "scenes.tsv"), "--warp",
-                                  str(ROOT / "tools" / "debug" / "warp.lua"), "--out",
-                                  str(ROOT / "work" / "states"), *extra]) or 0
+                                  str(ROOT / "tools" / "debug" / "warp.lua"), "--out", str(states), *extra]) or 0
     except SystemExit as e:
         return e.code
 
@@ -58,21 +57,24 @@ def main():
     ap.add_argument("--jobs", type=int, default=6)
     ap.add_argument("--resume", action="store_true")
     ap.add_argument("--no-scenes", action="store_true", help="only the save cases and the viewer")
+    ap.add_argument("--out", type=Path, default=ROOT / "work" / "states", help="another folder for another ROM")
     a = ap.parse_args()
+    states = a.out.resolve()
     if not (ROOT / "work" / "unpack" / "dat" / "opening.dat").exists():  # the viewer reads the unpacked scripts
         subprocess.run(PY + [str(ROOT / "tools" / "unpack.py")], check=True)
     extra =["--rom", a.rom, "--jobs", str(a.jobs)] + (["--resume"] if a.resume else [])
-    if not a.no_scenes and regen(extra):
+    if not a.no_scenes and regen(states, extra):
         sys.exit("regen: scenes failed")
 
-    base = ROOT / "work" / "states" / "_run" / "menu_saved" / "hayarigami2.dsv"
-    saves = ROOT / "work" / "saves"
+    base = states / "_run" / "menu_saved" / f"{Path(a.rom).stem}.dsv"
+    saves = states / "_sav"
+    saves.mkdir(parents=True, exist_ok=True)
     for scene in SAVE_CASES:
         subprocess.run(PY + [str(ROOT / "tools" / "debug" / "save.py"), str(base), str(saves / f"case_{scene}.dsv"),
                              "--scene", scene], check=True)
 
     def save_case(scene):
-        out = ROOT / "work" / "states" / "_sav" / f"case_{scene}"
+        out = saves / f"case_{scene}"
         rc, text = emu_run(a.rom, str(out), "--sav", str(saves / f"case_{scene}.dsv"), "--route-str", LOAD_ROUTE,
                            "--script", str(ROOT / "tools" / "debug" / "warp.lua"), "--var", "SCENE_FLAG=0",
                            "--var", "SCENE_VAL=1", "--smoke")
@@ -86,7 +88,7 @@ def main():
     if misses:
         sys.exit(f"regen: save cases failed: {' '.join(misses)}")
     if subprocess.run(PY + [str(ROOT / "tools" / "debug" / "view.py"), *VIEW_IDS, "--rom", a.rom,
-                            "--out", str(ROOT / "work" / "states" / "_view")]).returncode:
+                            "--out", str(states / "_view")]).returncode:
         sys.exit("regen: string viewer failed")
     print("regen ok")
 

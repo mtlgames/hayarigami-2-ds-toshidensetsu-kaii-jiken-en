@@ -1,112 +1,112 @@
 id	box	jp	en	max
-arm9:69844	system	ファイルが読めません:%s		
-arm9:699b8	system	風海		
-arm9:699c0	system	純也		
-arm9:6a304	system	道明寺		
-arm9:6a30c	system	秋彦		
-arm9:6a314	system	風海		
-arm9:6a31c	system	純也		
-arm9:6b45c	system	はい		
-arm9:6b464	system	いいえ		
-arm9:6b46c	system	はい　いいえ		
-arm9:6b4e8	system	シナリオ選択中		
-arm9:6b908	system	入力を中止しますか？		
-arm9:6b920	system	これでよろしいですか？		
-arm9:6e264	system	終章		
-arm9:6e26c	system	序章		
-arm9:6e274	system	第零話		
-arm9:6e27c	system	第二話		
-arm9:6e284	system	人見編		
-arm9:6e28c	system	最終話		
-arm9:6e294	system	第一話		
-arm9:6e29c	system	小暮編		
-arm9:6e2a4	system	かごめ編		
-arm9:6e2b0	system	ゆうか編		
-arm9:6e364	system	データを読めませんでした。[n]電源を切って、カードを[n]差し込み直してください		
-arm9:6e3b0	system	セーブを実行しますか？		
-arm9:6e3c8	system	セーブ中です。[n]しばらくお待ちください。[n]		
-arm9:6e3f4	system	セーブしました[n]Ａボタンを押すか[n]画面をタッチして下さい		
-arm9:6e42c	system	データを書けませんでした。[n]電源を切って、カードを[n]差し込み直してください		
-arm9:6e478	system	プレイデータを削除しますか？		
-arm9:6e498	system	システムデータを削除しますか？		
-arm9:6e4b8	system	データを削除しました[n]Ａボタンを押すか[n]画面をタッチして下さい		
-arm9:6e4fc	system	新規作成		
-arm9:6e508	system	ＮＯ　ＤＡＴＡ		
-arm9:6e518	system	%s　%s		
-arm9:6e520	system	シナリオ選択		
-arm9:6e530	system	進行状況を記録します		
-arm9:6e548	system	タイトル画面に戻ります		
-arm9:6e560	system	主人公の名前を変更します		
-arm9:6e57c	system	セーブデータを削除します		
-arm9:6e598	system	推理ロジック画面に入ります		
-arm9:6e5b4	system	登録された単語を閲覧します		
-arm9:6e5d0	system	セーブしたところから遊べます		
-arm9:6e5f0	system	シナリオ選択画面に移動します		
-arm9:6e610	system	話の展開をツリー状で表示します		
-arm9:6e630	system	ゲームのプレイ環境を設定します		
-arm9:6e6c8	system	苗字の変更		
-arm9:6e6d4	system	風海		
-arm9:6e6dc	system	名前の変更		
-arm9:6e6e8	system	純也		
-arm9:6e6f4	system	[n]でよろしいですか？		
-arm9:6e708	system	シナリオ選択画面へ戻ります		
-arm9:6e724	system	タイトル画面へ戻ります		
-arm9:6e7c8	system	不明		
-arm9:6e7d0	system	未取得		
-arm9:6e860	system	隙間録に新しい		
-arm9:6e898	system	シナリオが追加されました		
-arm9:6e8b4	system	新しい音楽資料が追加されました		
-arm9:6e994	system	第二話㌻Ｂランク以上		
-arm9:6e9ac	system	第二話㌻Ａランク以上		
-arm9:6e9c4	system	第二話㌻Ｓランク以上		
-arm9:6e9dc	system	最終話㌻Ｄランク以上		
-arm9:6e9f4	system	最終話㌻Ｂランク以上		
-arm9:6ea0c	system	最終話㌻Ａランク以上		
-arm9:6ea24	system	第零話㌻Ｄランク以上		
-arm9:6ea3c	system	最終話㌻Ｓランク以上		
-arm9:6ea54	system	総合既読率８０％以上		
-arm9:6ea6c	system	第零話㌻Ｂランク以上		
-arm9:6ea84	system	総合既読率８５％以上		
-arm9:6ea9c	system	第零話㌻Ａランク以上		
-arm9:6eab4	system	総合既読率９０％以上		
-arm9:6eacc	system	総合既読率９５％以上		
-arm9:6eae4	system	第一話㌻Ｄランク以上		
-arm9:6eafc	system	第二話㌻Ｄランク以上		
-arm9:6eb14	system	第一話㌻Ｂランク以上		
-arm9:6eb2c	system	第一話㌻Ａランク以上		
-arm9:6eb44	system	第一話㌻Ｓランク以上		
-arm9:6eb5c	system	第零話㌻Ｓランク以上		
-arm9:6eb74	system	総合既読率１００％以上		
-arm9:6eb8c	system	第二話㌻既読率１００％		
-arm9:6eba4	system	最終話㌻既読率１００％		
-arm9:6ebbc	system	第零話㌻既読率１００％		
-arm9:6ebd4	system	第一話㌻既読率１００％		
-arm9:6ecac	system	退出してもよろしいですか？		
-arm9:6eccc	system	？？？		
-arm9:6ecec	system	終章		
-arm9:6ecf4	system	第零話		
-arm9:6ecfc	system	羽黒薫		
-arm9:6ed04	system	第二話		
-arm9:6ed0c	system	人見編		
-arm9:6ed14	system	最終話		
-arm9:6ed1c	system	第一話		
-arm9:6ed24	system	小暮編		
-arm9:6ed2c	system	未取得		
-arm9:6ed34	system	初芝貴子		
-arm9:6ed40	system	落合圭三		
-arm9:6ed4c	system	霧崎水明		
-arm9:6ed58	system	ゆうか編		
-arm9:6ed64	system	青山正純		
-arm9:6ed70	system	御園雛子		
-arm9:6ed7c	system	風海純也		
-arm9:6ed88	system	かごめ編		
-arm9:6ed94	system	福岡篤文		
-arm9:6eda0	system	間宮ゆうか		
-arm9:6edac	system	小暮宗一郎		
-arm9:6edb8	system	加茂泉かごめ		
-arm9:6ee30	system	未取得		
-arm9:6ee40	system	純也		
-arm9:6ee48	system	風海		
+arm9:699b8	name	風海		
+arm9:699c0	name	純也		
+arm9:6a304	name	道明寺		
+arm9:6a30c	name	秋彦		
+arm9:6a314	name	風海		
+arm9:6a31c	name	純也		
+arm9:6b45c	button	はい		
+arm9:6b464	button	いいえ		
+arm9:6b46c	button_pair	はい　いいえ		
+arm9:6b4e8	save_label	シナリオ選択中		14
+arm9:6b908	prompt	入力を中止しますか？		
+arm9:6b920	prompt	これでよろしいですか？		
+arm9:6e24c	button	初期値		
+arm9:6e264	chapter_label	終章		
+arm9:6e26c	chapter_label	序章		
+arm9:6e274	chapter_label	第零話		
+arm9:6e27c	chapter_label	第二話		
+arm9:6e284	chapter_label	人見編		
+arm9:6e28c	chapter_label	最終話		
+arm9:6e294	chapter_label	第一話		
+arm9:6e29c	chapter_label	小暮編		
+arm9:6e2a4	chapter_label	かごめ編		
+arm9:6e2b0	chapter_label	ゆうか編		
+arm9:6e364	prompt	データを読めませんでした。[n]電源を切って、カードを[n]差し込み直してください		
+arm9:6e3b0	prompt	セーブを実行しますか？		
+arm9:6e3c8	prompt	セーブ中です。[n]しばらくお待ちください。[n]		
+arm9:6e3f4	prompt	セーブしました[n]Ａボタンを押すか[n]画面をタッチして下さい		
+arm9:6e42c	prompt	データを書けませんでした。[n]電源を切って、カードを[n]差し込み直してください		
+arm9:6e478	prompt	プレイデータを削除しますか？		
+arm9:6e498	prompt	システムデータを削除しますか？		
+arm9:6e4b8	prompt	データを削除しました[n]Ａボタンを押すか[n]画面をタッチして下さい		
+arm9:6e4fc	save_label	新規作成		
+arm9:6e508	save_label	ＮＯ　ＤＡＴＡ		
+arm9:6e518	save_label	%s　%s		
+arm9:6e520	chapter_label	シナリオ選択		
+arm9:6e530	menu_help	進行状況を記録します		
+arm9:6e548	menu_help	タイトル画面に戻ります		
+arm9:6e560	menu_help	主人公の名前を変更します		
+arm9:6e57c	menu_help	セーブデータを削除します		
+arm9:6e598	menu_help	推理ロジック画面に入ります		
+arm9:6e5b4	menu_help	登録された単語を閲覧します		
+arm9:6e5d0	menu_help	セーブしたところから遊べます		
+arm9:6e5f0	menu_help	シナリオ選択画面に移動します		
+arm9:6e610	menu_help	話の展開をツリー状で表示します		
+arm9:6e630	menu_help	ゲームのプレイ環境を設定します		
+arm9:6e6c8	name_title	苗字の変更		
+arm9:6e6d4	name	風海		
+arm9:6e6dc	name_title	名前の変更		
+arm9:6e6e8	name	純也		
+arm9:6e6f4	prompt	[n]でよろしいですか？		
+arm9:6e708	prompt	シナリオ選択画面へ戻ります		
+arm9:6e724	prompt	タイトル画面へ戻ります		
+arm9:6e7c8	db_label	不明		
+arm9:6e7d0	db_label	未取得		
+arm9:6e860	notice_top	隙間録に新しい		
+arm9:6e898	notice_bottom	シナリオが追加されました		
+arm9:6e8b4	notice	新しい音楽資料が追加されました		
+arm9:6e994	sound_condition	第二話㌻Ｂランク以上		
+arm9:6e9ac	sound_condition	第二話㌻Ａランク以上		
+arm9:6e9c4	sound_condition	第二話㌻Ｓランク以上		
+arm9:6e9dc	sound_condition	最終話㌻Ｄランク以上		
+arm9:6e9f4	sound_condition	最終話㌻Ｂランク以上		
+arm9:6ea0c	sound_condition	最終話㌻Ａランク以上		
+arm9:6ea24	sound_condition	第零話㌻Ｄランク以上		
+arm9:6ea3c	sound_condition	最終話㌻Ｓランク以上		
+arm9:6ea54	sound_condition	総合既読率８０％以上		
+arm9:6ea6c	sound_condition	第零話㌻Ｂランク以上		
+arm9:6ea84	sound_condition	総合既読率８５％以上		
+arm9:6ea9c	sound_condition	第零話㌻Ａランク以上		
+arm9:6eab4	sound_condition	総合既読率９０％以上		
+arm9:6eacc	sound_condition	総合既読率９５％以上		
+arm9:6eae4	sound_condition	第一話㌻Ｄランク以上		
+arm9:6eafc	sound_condition	第二話㌻Ｄランク以上		
+arm9:6eb14	sound_condition	第一話㌻Ｂランク以上		
+arm9:6eb2c	sound_condition	第一話㌻Ａランク以上		
+arm9:6eb44	sound_condition	第一話㌻Ｓランク以上		
+arm9:6eb5c	sound_condition	第零話㌻Ｓランク以上		
+arm9:6eb74	sound_condition	総合既読率１００％以上		
+arm9:6eb8c	sound_condition	第二話㌻既読率１００％		
+arm9:6eba4	sound_condition	最終話㌻既読率１００％		
+arm9:6ebbc	sound_condition	第零話㌻既読率１００％		
+arm9:6ebd4	sound_condition	第一話㌻既読率１００％		
+arm9:6ecac	prompt	退出してもよろしいですか？		
+arm9:6eccc	sound_locked	？？？		
+arm9:6ecec	sukima_chapter	終章		
+arm9:6ecf4	sukima_chapter	第零話		
+arm9:6ecfc	sukima_name	羽黒薫		
+arm9:6ed04	sukima_chapter	第二話		
+arm9:6ed0c	sukima_chapter	人見編		
+arm9:6ed14	sukima_chapter	最終話		
+arm9:6ed1c	sukima_chapter	第一話		
+arm9:6ed24	sukima_chapter	小暮編		
+arm9:6ed2c	sukima_name	未取得		
+arm9:6ed34	sukima_name	初芝貴子		
+arm9:6ed40	sukima_name	落合圭三		
+arm9:6ed4c	sukima_name	霧崎水明		
+arm9:6ed58	sukima_chapter	ゆうか編		
+arm9:6ed64	sukima_name	青山正純		
+arm9:6ed70	sukima_name	御園雛子		
+arm9:6ed7c	sukima_name	風海純也		
+arm9:6ed88	sukima_chapter	かごめ編		
+arm9:6ed94	sukima_name	福岡篤文		
+arm9:6eda0	sukima_name	間宮ゆうか		
+arm9:6edac	sukima_name	小暮宗一郎		
+arm9:6edb8	sukima_name	加茂泉かごめ		
+arm9:6ee30	sukima_title	未取得		
+arm9:6ee40	name	純也		
+arm9:6ee48	name	風海		
 arm9:64178	sound_title	入境		19
 arm9:64190	sound_title	理		19
 arm9:641a8	sound_title	潜		19
@@ -136,19 +136,19 @@ arm9:643d0	sound_title	盛宴		19
 arm9:643e8	sound_title	始		19
 arm9:64400	sound_title	呪		19
 arm9:64418	sound_title	終焉		19
-arm9:644a8	sound_title	覗き		31
-arm9:644d0	sound_title	異動		31
-arm9:644f8	sound_title	カップル扮装		31
-arm9:64520	sound_title	血文字		31
-arm9:64548	sound_title	田井野くん		31
-arm9:64570	sound_title	ＩＣレコーダー		31
-arm9:64598	sound_title	作られた心霊写真		31
-arm9:645c0	sound_title	禁忌の島		31
-arm9:645e8	sound_title	虎穴に入らずんば		31
-arm9:64610	sound_title	伝言		31
-arm9:64638	sound_title	祖母の夢		31
-arm9:64660	sound_title	余韻		31
-arm9:64688	sound_title	彷徨う三人		31
-arm9:646b0	sound_title	小さなアドバイス		31
-arm9:646d8	sound_title	Ｂ事件		31
-arm9:64700	sound_title	新人の初仕事		31
+arm9:644a8	sukima_title	覗き		31
+arm9:644d0	sukima_title	異動		31
+arm9:644f8	sukima_title	カップル扮装		31
+arm9:64520	sukima_title	血文字		31
+arm9:64548	sukima_title	田井野くん		31
+arm9:64570	sukima_title	ＩＣレコーダー		31
+arm9:64598	sukima_title	作られた心霊写真		31
+arm9:645c0	sukima_title	禁忌の島		31
+arm9:645e8	sukima_title	虎穴に入らずんば		31
+arm9:64610	sukima_title	伝言		31
+arm9:64638	sukima_title	祖母の夢		31
+arm9:64660	sukima_title	余韻		31
+arm9:64688	sukima_title	彷徨う三人		31
+arm9:646b0	sukima_title	小さなアドバイス		31
+arm9:646d8	sukima_title	Ｂ事件		31
+arm9:64700	sukima_title	新人の初仕事		31

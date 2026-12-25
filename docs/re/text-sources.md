@@ -6,7 +6,7 @@
 |---|---|---|---|
 | `dat/Logic.dat` (100,360 B unpacked) | XOR 0xFF SJIS | logic diagrams: profiles and topic options (996 strings) | layout verified by rebuild + reparse |
 | `dat/OccultFile.dat` (191,856 B) | XOR 0xFF SJIS | urban-legend encyclopedia (200 entries) | layout verified by rebuild + reparse |
-| `dat/Selecter.dat` (800 B) | XOR 0xFF SJIS | chapter titles on the scenario select | verified roundtrip |
+| `dat/Selecter.dat` (800 B) | XOR 0xFF SJIS | chapter titles no code draws: not extracted (`text-engine.md`) | static |
 | `dat/keyword.dat` (18,966 B) | **plain** SJIS | keyword list (432 words, 119 readings) | layout verified by rebuild + reparse |
 | `arm9.bin` | **plain** SJIS, NUL-terminated | system prompts, menus, default names, unlock conditions, sound-room titles (171 strings) | verified roundtrip |
 | `dat/*.tre`, `dat/story.did` | - | flow-chart data (`TRE1`) and story index: no Japanese strings, no script offsets | scan only |
@@ -30,9 +30,8 @@ Extractor: `tools/extract.py` -> `script/*.tsv`; parsers in `tools/textfmt.py`; 
   repeat the pool's end and nothing points at them.
 - **arm9**: strings reached by a 32-bit pointer in 0x69800-0x6F000, plus two tables with none (sound-room titles:
   30 records of 24 bytes at 0x64178 with a 20-byte title, 16 of 40 bytes at 0x644A8 with a 32-byte title).
-  0x6B6B0-0x6E250 is the name-entry kana/kanji grid: data for the Japanese keyboard, not extracted (an English
-  name entry is engine work), except the two prompts stored inside it.
-  `tools/textfmt.py` only rewrites arm9 strings in their own slot; longer ones need relocation.
+  0x6B6B0-0x6E250 is the name-entry kana/kanji grid: data for the Japanese keyboard, not extracted, except the two prompts
+  and the "default" button stored inside it. The build relocates every translated arm9 string (`text-engine.md`).
 
 ## Compression
 

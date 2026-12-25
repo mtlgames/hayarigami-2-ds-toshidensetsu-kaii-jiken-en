@@ -107,7 +107,7 @@ def test_data_files_hold_no_other_japanese(sources, name):
 
 def test_arm9_holds_no_other_japanese(sources):
     source = sources["arm9"]
-    taken = {start for start, _ in source.spans}
+    taken = {start for start, _ in source.spans} | {textfmt.FILE_ERROR}  # never drawn
     grid = textfmt.NAME_GRID
     for offset in textfmt.arm9_pointers(source.data):
         if offset < 0x62000 or offset in taken or grid[0] <= offset < grid[1]:
@@ -119,7 +119,8 @@ def test_arm9_holds_no_other_japanese(sources):
         if all(char >= " " or char == "\n" for char in text):
             assert not WRITING.search(text), f"arm9:{offset:x} {text}"
     rest = bytearray(source.data)
-    for start, end in [*source.spans, grid]:
+    error = (textfmt.FILE_ERROR, textfmt.FILE_ERROR + len(textfmt.cstr(source.data, textfmt.FILE_ERROR)))
+    for start, end in [*source.spans, grid, error]:
         rest[start:end] = bytes(end - start)
     for run in re.finditer(rb"[^\x00]+", bytes(rest[0x62000:])):
         text = run.group().decode("cp932", "ignore")

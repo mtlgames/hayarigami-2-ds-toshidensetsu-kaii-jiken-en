@@ -84,6 +84,19 @@ width_done:
     mov r0, r6
     pop {r4, r5, r6, r7, pc}
 
+@ stands in for strlen where the game takes 6 px a byte to centre or size a string:
+@ r0 = string -> r0 = its width in units of 6 px, rounded up
+six_pixels:
+    push {r4, lr}
+    mov r2, #1
+    bl string_width
+    add r0, r0, #5
+    mov r1, #0x2a00
+    add r1, r1, #0xab
+    mul r2, r0, r1
+    lsr r0, r2, #16
+    pop {r4, pc}
+
 @ draw one queued string: r0 = text object, r1 = record (s16 x, y, z; u8 font; s8 colour; char *text; 3 flag bytes)
 draw_string:
     push {r4, r5, r6, r7, r8, r9, r10, r11, lr}

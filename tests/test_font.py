@@ -96,6 +96,26 @@ def test_page_height_comes_from_the_message(image):
 
 
 @needs_rom
+def test_one_line_boxes_refuse_what_does_not_fit():
+    assert insert.fit("button", "Yes", "はい", 0, 0) == "Yes"
+    with pytest.raises(insert.Fit):
+        insert.fit("button", "Affirmative", "はい", 0, 0)
+    with pytest.raises(insert.Fit):  # the player's names go in front
+        insert.fit("prompt", "Is this name correct?", "[n]でよろしいですか？", 0, 0)
+
+
+def test_name_entry_letters_page_keeps_its_size():
+    page = hooks.letters()
+    assert len(page) == 8 * 10 * 3
+    keys = [page[i:i + 3].rstrip(b"\0").decode("cp932") for i in range(0, len(page), 3)]
+    assert "".join(k for k in keys if k != "\u3326")[:52] == "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
+
+
+def test_copied_strings_are_written_in_place(image):
+    limits = {e.id: e.max for e in textfmt.sources(image)["arm9"].entries}
+    assert {f"arm9:{at:x}": size for at, size in textfmt.COPIED.items()}.items() <= limits.items()
+
+
 def test_moved_messages_are_found(image):
     script = textfmt.Script(image.files["dat/opening.dat"], "op")
     entry = next(e for e in script.entries if e.jp.endswith("[p]"))

@@ -8,3 +8,8 @@ One line each: the skill reference file it belongs in, then the fact.
 - `emulator-qa.md` §Debug tool: the JIT crashes (0xC0000005) on some screens, and `scene_states.py` can't pass `--debugger` to `emu.py`; `tools/debug/regen.py` wraps `emu_run` to retry a crash under the interpreter.
 - `platform-nds.md`: `ndspy.lz10.compress` matched none of this dump's blobs; greedy longest match taking the farthest one (distance 2+, no end padding) matched all 1,077 (`tools/lz10.py`). `ndspy.codeCompression.compress` differs from the dump's arm9 in one footer byte and boots.
 - `setup.md` §Emulators: the GUI keyboard check can't run unattended: `SetForegroundWindow` is refused for a background process, so DeSmuME never gets the key.
+- `emulator-qa.md` §Debug tool: `--route-str` input runs at fixed frames, before a warp script's own queued presses end; give the warp script its own "input after arrival" variable instead.
+- `emulator-qa.md` §Visual QA: `sheet.py --changed 0.02` drops frames that differ only by a small pop-up or cursor; list the frames by hand when a menu "does nothing".
+- `pipeline.md` §Marker: fill each string to its box's exact pixel budget with a visible `|` at the end (`tools/debug/measure.py`): one shot proves a width, where id markers only prove the group.
+- `platform-nds.md` §Text: look for `strlen` followed by a multiply (6, 12, 13): the game centres or sizes by bytes, which is wrong once text is proportional. Also for fixed-length copies of a string whose pointer you relocate.
+- `pipeline.md` §Width gate: `boxes.py` reads both tables without a header row (a header counts as a group); comment it with `#` in BOXES.tsv.

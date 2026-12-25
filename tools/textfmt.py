@@ -434,36 +434,14 @@ class Occult:
         return bytes(out)
 
 
-# ---- dat/Selecter.dat: chapter titles ----
-
-class Selecter:
-    """u32 count, u32 offsets; 0x4C-byte records: 32-byte XOR title, 16-byte XOR short title, then other data."""
-
-    def __init__(self, data):
-        self.data = data
-        self.entries, self.spans, self.at = [], [], []
-        for i in range(struct.unpack_from("<I", data, 0)[0]):
-            offset = struct.unpack_from("<I", data, 4 + 4 * i)[0]
-            for name, start, size in (("title", 0, 32), ("short", 32, 16)):
-                raw = data[offset + start:offset + start + size].split(b"\0")[0]
-                self.entries.append(Entry(f"select:{i}:{name}", f"chapter_{name}", decode(xor(raw)), size - 1))
-                self.spans.append((offset + start, offset + start + size))
-                self.at.append((offset + start, size))
-
-    def build(self, repl):
-        out = bytearray(self.data)
-        for entry, (start, size) in zip(self.entries, self.at):
-            out[start:start + size] = field(xor(encode(repl.get(entry.id, entry.jp))), size)
-        return bytes(out)
-
-
 # ---- dat/keyword.dat: the keyword list ----
 
 class Keywords:
     """u32 count; 7 u32 per keyword: (u16 id, u16 word bytes), word offset, category, (u16, u16 reading bytes),
     reading offset, reading offset, flags. Then plain Shift-JIS strings, each NUL-ended and padded to 2."""
 
-    PARTS = (("word", 1, "keyword"), ("family", 4, "keyword_reading"), ("given", 5, "keyword_reading"))
+    # the readings are kana printed over a name: not extracted, and dropped when the word is translated
+    PARTS = (("word", 1, "keyword"), ("family", 4, None), ("given", 5, None))
 
     def __init__(self, data):
         self.data = data
@@ -477,7 +455,8 @@ class Keywords:
             for name, column, box in self.PARTS:
                 raw = cstr(data, row[column])
                 if raw and raw != "\u3000".encode("cp932"):
-                    self.entries.append(Entry(f"keyword:{i}:{name}", box, decode(raw)))
+                    if box:
+                        self.entries.append(Entry(f"keyword:{i}:{name}", box, decode(raw)))
                     self.spans.append((row[column], row[column] + len(raw)))
 
     def build(self, repl):
@@ -487,9 +466,11 @@ class Keywords:
         for i, original in enumerate(self.rows):
             row = list(original)
             sizes = []
-            for name, column, _ in self.PARTS:
+            for name, column, box in self.PARTS:
                 key = f"keyword:{i}:{name}"
                 raw = encode(texts[key]) if key in texts else cstr(self.data, original[column])
+                if box is None and f"keyword:{i}:word" in repl:
+                    raw = b""
                 sizes.append(len(raw))
                 row[column] = head + len(pool)
                 pool += raw + bytes(2 - len(raw) % 2)
@@ -502,14 +483,32 @@ class Keywords:
 
 # ---- arm9: system messages, menus, names, sound-room titles ----
 
-# (first title, record size, title field, records): the sound room's two tables, strings found by no pointer
-SOUND_TABLES = ((0x64178, 24, 20, 30), (0x644A8, 40, 32, 16))
+# (first title, record size, title field, records, box): sound room and side stories, strings found by no pointer
+SOUND_TABLES = ((0x64178, 24, 20, 30, "sound_title"), (0x644A8, 40, 32, 16, "sukima_title"))
+COPIED = {0x6B4E8: 14}  # strings copied by a fixed-length loop: byte limit, written in place (debug/inline_reads.py)
+FILE_ERROR = 0x69844# "cannot read file: %s", formatted into a buffer nothing draws
+# first offset -> the box its strings are drawn in, up to the next row (seen in-game: docs/boxes.tsv)
+SYSTEM_BOXES = ((0x69800, "name"), (0x6B45C, "button"), (0x6B46C, "button_pair"), (0x6B4E8, "save_label"),
+                (0x6B908, "prompt"), (0x6E24C, "button"), (0x6E264, "chapter_label"), (0x6E364, "prompt"),
+                (0x6E4FC, "save_label"),
+                (0x6E520, "chapter_label"), (0x6E530, "menu_help"), (0x6E6C8, "name_title"), (0x6E6D4, "name"), (0x6E6DC, "name_title"),
+                (0x6E6E8, "name"), (0x6E6F4, "prompt"), (0x6E7C8, "db_label"), (0x6E860, "notice_top"),
+                (0x6E898, "notice_bottom"), (0x6E8B4, "notice"),
+                (0x6E994, "sound_condition"), (0x6ECAC, "prompt"), (0x6ECCC, "sound_locked"),
+                (0x6ECEC, "sukima_chapter"), (0x6ECFC, "sukima_name"), (0x6ED04, "sukima_chapter"),
+                (0x6ED2C, "sukima_name"), (0x6ED58, "sukima_chapter"), (0x6ED64, "sukima_name"),
+                (0x6ED88, "sukima_chapter"), (0x6ED94, "sukima_name"), (0x6EE30, "sukima_title"),
+                (0x6EE40, "name"))
 ARM9_TEXT = (0x69800, 0x6F000)  # pointer-reached strings live here
 NAME_GRID = (0x6B6B0, 0x6E250)  # name-entry kana and kanji pages: data for the Japanese keyboard, not text
-GRID_EXCEPT = (0x6B908, 0x6B920)  # the two prompts stored among those pages
+GRID_EXCEPT = (0x6B908, 0x6B920, 0x6E24C)  # the two prompts and the "default" button stored among those pages
 JAPANESE = re.compile("[\u3000-\u30ff\u4e00-\u9fff\uff01-\uff60\u337b]")
 # digits the code adds a value to (slot, track and file numbers, play time), their separators and blanks: not text
 COUNTER = re.compile("[０-９／－：\u3000]+")
+
+
+def system_box(offset):
+    return [box for first, box in SYSTEM_BOXES if first <= offset][-1]
 
 
 def arm9_pointers(data):
@@ -537,14 +536,14 @@ class Arm9:
                 text = raw.decode("cp932")
             except UnicodeDecodeError:
                 continue
-            if JAPANESE.search(text) and not COUNTER.fullmatch(text):
-                self.add(offset, raw, "system", (len(raw) + 4) // 4 * 4, 0)
-        for first, size, width, count in SOUND_TABLES:
+            if JAPANESE.search(text) and not COUNTER.fullmatch(text) and offset != FILE_ERROR:
+                self.add(offset, raw, system_box(offset), (len(raw) + 4) // 4 * 4, COPIED.get(offset, 0))
+        for first, size, width, count, box in SOUND_TABLES:
             for i in range(count):
                 offset = first + size * i
                 raw = data[offset:offset + width].split(b"\0")[0]
                 if JAPANESE.search(raw.decode("cp932")):
-                    self.add(offset, raw, "sound_title", width, width - 1)
+                    self.add(offset, raw, box, width, width - 1)
 
     def add(self, offset, raw, box, slot, limit):
         self.entries.append(Entry(f"arm9:{offset:x}", box, decode(raw), limit))
@@ -569,7 +568,9 @@ SCRIPTS = {"op": "opening", "ep0": "episode0", "ep1": "episode1", "ep2": "episod
            "kagome": "ex_kagome", "kogure": "ex_kogure", "yuuka": "ex_yuuka", "domyouji": "ex_domyouji",
            "new": "ex_newstory", "sukima": "sukima"}
 DATA = {"logic": ("dat/Logic.dat", Logic), "occult": ("dat/OccultFile.dat", Occult),
-        "select": ("dat/Selecter.dat", Selecter), "keyword": ("dat/keyword.dat", Keywords)}
+        "keyword": ("dat/keyword.dat", Keywords)}
+# Not text: dat/Selecter.dat holds 10 chapter titles (XOR), but the only code that reads them (0203a63c) has no
+# caller; the scenario select draws them as graphics.
 
 
 def sources(image):

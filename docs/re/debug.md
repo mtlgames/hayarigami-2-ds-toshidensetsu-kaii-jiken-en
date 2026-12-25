@@ -33,6 +33,19 @@ Scenes (`tools/debug/scenes.tsv`, from `scenes.py`): every chapter (label thousa
 a logic diagram per file that has one, the staff roll (`ep3_6001`, `new_7000`), the prologue and sukima labels,
 and every menu.
 
+A warp past a file's first chapter also writes `07DC` and `07D8 <file+1>` in front of the label, as that chapter does:
+without them the logic-diagram screens load a file that does not exist and hang, on the dump too.
+
+Other `--var` settings of `warp.lua`:
+
+- `AFTER='keys:frames;...'`: input once the scene is reached (`-` = none, `t30,20` = touch). `--route-str` runs before
+  the warp's own presses, so it can't be used for this.
+- `NODES=1`: every story flag reads as set (0x0200AE5C returns 1): unlocks the logic diagram's parts, the scenario
+  select, side stories and database entries. Use it with `--debugger`.
+- `VIEW='ep0:34a0'`: the string viewer's hook, below.
+
+To try many inputs on one screen, save a state there (`--state-out`) and branch from it (`--state-in`).
+
 ## String viewer (`tools/debug/view.py`)
 
 A string id is `<file>:<hex offset of the message's 0003 command>`. Inside a scene, the viewer writes a page break

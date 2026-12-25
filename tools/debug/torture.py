@@ -25,7 +25,7 @@ def exact(line, chars="abcdefghijklmnopqrstuvwxyz"):
         size += latin.width(chars[i % len(chars)])
         i += 1
     while size < room:  # fill the rest with 2 px glyphs, then a 3 px one
-        char = "i" if room - size != 3 else "."
+        char = "i" if room - size != 3 else ","
         if latin.width(char) > room - size:
             raise ValueError(f"cannot fill {room - size} px")
         out, size = out + char, size + latin.width(char)

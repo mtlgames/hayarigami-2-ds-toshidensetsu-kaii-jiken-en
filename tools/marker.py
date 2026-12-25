@@ -60,7 +60,9 @@ def mark(entry, ratio):
     if "%s" in jp:  # a format: keep what the game fills in
         return latin.to_sjis(jp).replace("\u3000", " ")
     short = ident.split(":", 1)[1].replace(":title", "t").replace(":short", "s")
-    return limited(f"{short} " + filler(ratio * len(jp), words), size=entry.max or max(8, int(ratio * len(jp))))
+    return ("[n]" if jp.startswith("[n]") else "") + limited(
+        f"{short} " + filler(ratio * len(jp), words), insert.BOX[entry.box][0],
+        entry.max or max(8, int(ratio * len(jp))))
 
 
 def main():
