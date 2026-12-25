@@ -228,6 +228,13 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 推理ロジック | Deduction Logic | | game system | |
 | セルフ・クエスチョン | Self-Question | | game system | |
 | カリッジ・ポイント | Courage Point | | game system | |
+| キーワードスロット | keyword slot | | Deduction Logic tutorial | |
+| 捜査評価 | investigation rating | | | |
+| 十字ボタン | +Control Pad | | with A Button, L Button | |
+| 百鬼夜行図巻 | Night Parade of One Hundred Demons | | a scroll | |
+| 鳥山石燕 | Toriyama Sekien | | Edo painter: surname first, as he is known in English | |
+| 狩野探幽 | Kano Tan'yu | | Edo painter, surname first | |
+| 円山応挙 | Maruyama Okyo | | Edo painter, surname first | |
 | 隙間録 | Interludes | | the side-story menu | |
 | 音物保管室 | Sound Archive | | the sound room | |
 | 逢魔が刻 | hour of demons | | dusk | |

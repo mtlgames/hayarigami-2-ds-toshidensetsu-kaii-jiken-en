@@ -327,7 +327,9 @@ def problems(entry, en, terms):
     if re.search(VARIABLE + r"(st|nd|rd|th)\b", en):
         out.append('ordinal suffix after a variable (write "No. [var]")')
     jp_plain = TOKEN.sub("", jp)
-    en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
+    en_terms = re.sub(r"\[c\d+\]", "", en)  # effects may stand inside a word: title cards type themselves out
+    en_terms = TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en_terms).replace(NEWLINE, " ")
+    en_terms = " ".join(en_terms.split()).lower()
     for jps, ens, avoid in terms:
         hit = any(has_term(jp_plain, j) for j in jps)
         if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):

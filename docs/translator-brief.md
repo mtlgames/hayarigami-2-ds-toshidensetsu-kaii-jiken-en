@@ -29,6 +29,13 @@ Read files over ~4 KB in parts (Read with offset/limit, about 60 lines a part); 
 | `[kw:5]word[/kw]` | marks a word for the database: wrap the English word or phrase that matches |
 | `[n]` | a line break that matters (a heading, a list, a letter). Elsewhere never write one: the game wraps the text itself |
 
+Special messages:
+- *Title cards* (警視庁非公認事件記録, one code per character) type themselves out. Spread the codes through the words:
+  `  [c1]Un[c2]offi[c3]cial [c4]Metro[c5]politan [c6]Po[c7]lice [c8]Case [c9]Fi[c10]le[c11][n]  [c12]Ka[c13]-[c14]2[c15]6[n][c16]  [c17]"[c18]Koku[c19]an[c20]ten[c21]"[c22][e]`
+  (か－２６ is Ka-26, 未登録 is Unregistered, 被験者 is Subject).
+- *Tutorials*: 【チュートリアル『推理ロジック』】 is `Tutorial: Deduction Logic`, no brackets (square ones are only for codes).
+  A code right before マーク draws the badge itself: "marked with a [c1] symbol".
+
 No length limit for messages: extra pages are added on their own. Boxes with a byte limit (`logic_topic` 45, titles) are
 hard limits: shorten the wording, not the names.
 
@@ -47,6 +54,9 @@ demands a glossary name that would read badly there, still use the name. Try one
   ("it seemed that it appeared"). 「…………」 alone is "...".
 - Keep the speaker audible: register markers become the English devices of the style table. A line any speaker could have
   said is a mistake.
+- Read each scene back as English only, once it is done. The usual failures: a dropped subject given to the wrong person
+  ("you" for "she", "sir" to a woman), a set phrase taken word by word (そうですね as "None"), three clauses piled up in
+  Japanese order, an idiom that means something else.
 - Two speakers in one message are divided by `[w]` or by closing and opening quotes: keep each speech in its own quotes.
 - A speech that runs over several messages opens with a quote in the first and closes in the last, as in the Japanese.
 - Clues are exact: times, numbers, left and right, who said what, colors, smells. Vague Japanese stays vague: 犯人, 人物,

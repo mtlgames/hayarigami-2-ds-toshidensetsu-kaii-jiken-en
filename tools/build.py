@@ -120,9 +120,11 @@ def main():
     ap.add_argument("--out", type=Path, default=OUT)
     a = ap.parse_args()
     check_rom.check()
-    import insert  # here: insert imports extract, which imports this module
+    import gfx  # here: both import modules that import this one
+    import insert
     image = Image(ROM.read_bytes())
     moved = insert.apply(image, insert.english())
+    print(f"{gfx.apply(image)} redrawn images")
     data = image.pack(a.recompress)
     insert.write(a.out, data, moved)
     print(f"{a.out} {len(data)} bytes, {'identical to the dump' if data == image.orig else 'differs from the dump'}")
