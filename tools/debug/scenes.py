@@ -18,7 +18,8 @@ FILES = {"op": "opening", "ep0": "episode0", "ep1": "episode1", "ep2": "episode2
          "new": "ex_newstory", "sukima": "sukima"}
 CREDITS = ["ep3_6001", "new_7000"]  # the labels that start the staff roll
 FRAMES = 2800
-LONG = {"kagome_64432": 4500, "ep2_38412": 4500}  # long silent intro: the frame is still black at 2800
+# long silent intros, still black at 2800; the diagram of ep0_17811 ends in a fade at 2800
+LONG = {"kagome_64432": 4500, "ep2_38412": 4500, "ep0_17811": 2600}
 SWAP = {"ep2_38411": "ep2_38412"}  # 38411 only sets the board up and stays black; 38412 draws it
 
 

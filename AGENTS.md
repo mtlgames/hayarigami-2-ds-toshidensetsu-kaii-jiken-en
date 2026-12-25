@@ -5,6 +5,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`        -> build/hayarigami2_en.nds (checks the dump against `rom.sha1` first; `--recompress` rebuilds every packed blob)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Boxes:    `python -X utf8 tools/boxes_check.py`  (width gate over `docs/boxes.tsv`, marker ROM boot; shots from `tools/debug/measure.py`)
+- Marker:   `python -X utf8 tools/marker.py`  -> build/marker.nds, every string replaced by its id and filler
 - Extract:  `python -X utf8 tools/extract.py`  -> `script/*.tsv` from the dump; keeps the `en` column
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayarigami2_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayarigami2_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 2800 --sheet` (scenes: `tools/debug/scenes.tsv`; add `--debugger` if the emulator crashes; never ask the user to play to a scene)
