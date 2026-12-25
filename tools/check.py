@@ -3,8 +3,8 @@
     python -X utf8 tools/check.py            # fast tests (ROM tests skip when rom/ is absent)
     python -X utf8 tools/check.py --slow     # also the slow tests (full rebuilds)
 
-Runs each tests/test_*.py in its own pytest, up to 4 at a time, then tools/lint.py and tools/batches.py check once
-they exist. Test files must not write to a shared path."""
+Runs each tests/test_*.py in its own pytest, up to 4 at a time, then tools/lint.py and tools/batches.py lint once
+they exist. Test files must not write to a shared path. The built ROM has its own check, tools/rom_check.py."""
 import concurrent.futures
 import subprocess
 import sys
@@ -36,7 +36,7 @@ def main():
     if failed:
         print("failed:", ", ".join(failed))
         return 1
-    for tool, extra in (("lint.py", []), ("batches.py", ["check"])):  # phase 7 turns this into lint
+    for tool, extra in (("lint.py", []), ("batches.py", ["lint"])):
         path = ROOT / "tools" / tool
         if path.exists() and (tool != "batches.py" or (ROOT / "work" / "tl").exists() or (ROOT / "script").exists()):
             rc = subprocess.call(PY + [str(path)] + extra, cwd=ROOT)

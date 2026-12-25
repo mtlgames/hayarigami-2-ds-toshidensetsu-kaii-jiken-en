@@ -83,6 +83,13 @@ def test_crowded_choices_leave_fewer_lines_above():
     assert "[np]" in out and not any(insert.crowded(page) for page in out.split("[np]"))
 
 
+def test_closing_codes_stay_on_the_last_page():
+    full = "one[n]two[n]three[n]four"
+    assert insert.wrap_message(full + "[n][p]") == full + "[p]"
+    assert insert.wrap_message(full + "[w][c:00cb][e]") == full + "[w][c:00cb][e]"
+    assert insert.wrap_message(full + "[w]five[p]") == full + "[np]five[p]"
+
+
 def test_leading_spaces_stay():
     assert insert.wrap_message("   A friend of a friend[n]  told me[p]") == "   A friend of a friend[n]  told me[p]"
 

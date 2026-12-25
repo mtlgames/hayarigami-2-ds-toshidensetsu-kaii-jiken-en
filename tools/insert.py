@@ -34,6 +34,7 @@ BOX = {"logic_topic": (228, 2), "logic_slot": (150, 1), "question": (184, 1), "k
        "notice_bottom": (164, 1)}
 CODE = re.compile(r"(\[[^\]]*\])")
 BREAKS = ("[n]", "[w]", "[p]", "[np]", "[e]")
+MOVE = "[c:00d4:"  # moves the text elsewhere (the choice shown in episode 0's tutorial): a new line for the wrap
 
 
 class Fit(ValueError):
@@ -68,6 +69,11 @@ def atoms(text, words):
             size += latin.text_width(part)
             continue
         if part in BREAKS or part.startswith("[choice:") or part == "[/choice]":
+            if piece:
+                out.append((size, piece))
+            out.append((None, part))
+            piece, size = "", 0
+        elif part.startswith(MOVE):
             if piece:
                 out.append((size, piece))
             out.append((None, part))
@@ -144,6 +150,13 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
                 out.append(piece)
             elif piece == "[n]" and after.startswith("[choice:"):
                 out.append(piece)  # the choices are on the other screen: no page break in between
+            elif piece.startswith(MOVE):
+                x, gap = 0, 0
+                out.append(piece)
+            elif piece in ("[n]", "[w]") and row >= lines and picked is None and \
+                    not any(width or code.startswith("[choice:") for width, code in pieces[i + 1:]):
+                if piece == "[w]":  # only effects follow: they belong to this page, not to an empty one after it
+                    out.append(piece)
             elif piece == "[w]" and row >= lines:
                 newline("[np]")
             else:

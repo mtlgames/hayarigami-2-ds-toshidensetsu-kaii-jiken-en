@@ -42,12 +42,12 @@
       "phase": 6,
       "name": "Translate",
       "check": "python -X utf8 tools/batches.py lint && python -X utf8 tools/gfx.py check && python -X utf8 \"$(python tools/skill.py)/scripts/qa_gate.py\" check work/qa/story/manifest.tsv work/qa/story/verdicts",
-      "passes": false
+      "passes": true
     },
     {
       "phase": 7,
       "name": "Insert, fit, check",
-      "check": "<one-command check>",
+      "check": "python -X utf8 tools/build.py && python -X utf8 tools/rom_check.py && python -X utf8 tools/check.py",
       "passes": false
     },
     {

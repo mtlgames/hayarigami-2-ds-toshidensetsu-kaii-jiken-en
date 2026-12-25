@@ -322,14 +322,17 @@ class Logic:
             for a, b in zip(records, records[1:] + [end]):
                 self.read(a, data[a:b])
 
-    @staticmethod
-    def kind(record):
+    WRITING = re.compile("[\u3040-\u30ff\u4e00-\u9fff]")  # what the first line of a profile holds
+    SHORTEST = 36  # bytes of the shortest profile record
+
+    @classmethod
+    def kind(cls, record):
         if record[1] and len(record) == 4 + 0x30 * record[1] and record[2:4] == b"\0\0":
             return "topic"
         lines = struct.unpack_from("<H", record, 2)[0]
-        if lines in (4, 5) and len(record) >= 36:
+        if lines in (4, 5) and len(record) >= cls.SHORTEST:
             body = record[4:].split(b"\0", lines)
-            if len(body) > lines and re.search("[\u3040-\u30ff\u4e00-\u9fff]", xor(body[0]).decode("cp932", "ignore")):
+            if len(body) > lines and cls.WRITING.search(xor(body[0]).decode("cp932", "ignore")):
                 return "profile"
         return None
 

@@ -32,6 +32,7 @@ name001, ofdb000/003, option001, otomono001, save001-004, select002/003, sina002
 | ci4000-4006, ci4100-4105, ci4200-4209, ci4300-4304, ci4400-4401, ci4500-4501, ci4600-4603 | logic topic headlines, brush font (e.g. 鏡の下に隠されていたのは……) | about 40 banners |
 | oftx0001-0200 | database term headers with kana reading (秘密結社 ... F.O.A.F.), match them to `OccultFile.dat` terms | 200 banners |
 | ci6001, ci6100-6180 | staff credits (D3: English) | credits |
+| anime0007 | 零 一 二 三 四 五 六 七: the number in the Courage gauge (missed by the survey, found on a text-check shot) | small number |
 | ci8500 | 日本一 (company logo: keep) | logo |
 
 ## Text inside scene art (in scope under D5; redraw where the player is meant to read it)
