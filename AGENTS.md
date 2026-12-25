@@ -3,7 +3,7 @@
 Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its SKILL.md before ROM, text or QA work. `"$(python tools/skill.py)"` works in bash and PowerShell; never paste a `plugins/cache/<hash>` path.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py`        -> build/hayarigami2_en.nds (checks the dump against `rom.sha1` first; written in phase 3)
+- Build:    `python -X utf8 tools/build.py`        -> build/hayarigami2_en.nds (checks the dump against `rom.sha1` first; `--recompress` rebuilds every packed blob)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayarigami2_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayarigami2_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 2800 --sheet` (scenes: `tools/debug/scenes.tsv`; add `--debugger` if the emulator crashes; never ask the user to play to a scene)
