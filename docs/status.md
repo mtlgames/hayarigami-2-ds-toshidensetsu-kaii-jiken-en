@@ -5,6 +5,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 8. QA in the emulator, not started (phases 0-7 passed). Last build: `build/hayarigami2_en.nds`.
 - **Phase 7:** `docs/polish.md` is ticked. A reviewer's `id<TAB>fix` line can name the wrong id (two such fixes had
   overwritten other lines); in phase 8, compare what a screen says with its Japanese, not only its layout.
+  The phase 7 review's three Important findings are fixed (stalker's letter `bg1270` redrawn, names reserved at
+  64 px, glossary and D14 wording); its Minor notes (check.py/rom_check.py guards, a few wording and doc items) are open.
 - **How phase 6 ran:** `tools/batches.py` cuts `script/*.tsv` into `work/tl/bNNN.tsv` (b001-b213; the map is below).
   Translators (`translate-retro-game:translator`, default model: a blinded pilot beat sonnet 27 scenes to 9) take 4-5
   consecutive batches: "Read docs/translator-brief.md and follow it for batches ...". Then `batches.py check`, `merge`,

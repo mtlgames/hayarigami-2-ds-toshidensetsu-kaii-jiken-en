@@ -27,10 +27,10 @@ PLACES = [
     ("lp2400", 0, "Hotel", (12, 1, 75, 14)),
     ("lp2500", 0, "Kamoizumi House", (25, 55, 89, 68)),
     ("lp2600", 0, "Elevator", (24, 56, 88, 69)),
-    ("lp2600", 1, "Evidence Storage", (24, 56, 88, 69)),
-    ("lp2615", 0, "Evidence Storage", (24, 56, 88, 69)),
+    ("lp2600", 1, "Evidence Storeroom", (20, 56, 88, 69)),
+    ("lp2615", 0, "Evidence Storeroom", (20, 56, 88, 69)),
     ("lp2700", 0, "B Incident", (11, 1, 75, 14)),
-    ("lp2720", 0, "Inuyama School", (12, 1, 75, 14)),
+    ("lp2720", 0, "Inuyama Girls' School", (5, 1, 75, 14)),
     ("lp2730", 0, "Compilation Office", (11, 1, 75, 14)),
 ]
 
@@ -47,7 +47,7 @@ def draw(picture, name, rect, font):
     for space in range(SPACE, -1, -1):
         word = line(font, name, space)
         h, w = word.shape
-        if w <= x1 - x0:
+        if w <= x1 - x0 - 2:  # a pixel of paper on each side
             break
     else:
         raise SystemExit(f"{name!r} is {w} px wide, the plate {x1 - x0}")
@@ -57,10 +57,25 @@ def draw(picture, name, rect, font):
     return Image.fromarray(a)
 
 
+# images whose name is too long for the plate -> the column where the coloured tab ends
+NARROW_TABS = {"lp2600": 24, "lp2615": 24, "lp2720": 12}
+
+
+def narrow_tab(picture, rect, tab):
+    """Take part of the coloured tab: the paper is mirrored over it."""
+    x0, y0, _, y1 = rect
+    a = np.array(picture)
+    a[y0:y1, x0:tab] = a[y0:y1, tab:2 * tab - x0][:, ::-1]
+    return Image.fromarray(a)
+
+
 def main():
     font = pixel_font(gfxkit.ROOT / "fonts" / "narrow.txt")
     for image, cell, name, rect in PLACES:
-        gfxkit.save(draw(gfxkit.open_cell(image, cell)[0], name, rect, font), "places", image, cell)
+        picture = gfxkit.open_cell(image, cell)[0]
+        if rect[0] < NARROW_TABS.get(image, 0):  # lp2600.0 keeps its whole tab
+            picture = narrow_tab(picture, rect, NARROW_TABS[image])
+        gfxkit.save(draw(picture, name, rect, font), "places", image, cell)
     print(f"{len(PLACES)} plates drawn")
 
 

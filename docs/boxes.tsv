@@ -26,7 +26,7 @@ button_pair	px	100	work/qa/measure/save_ask.png	"yes no": never drawn, its width
 menu_help	px	184	work/qa/measure/menu_help.png	help line of the in-game menu
 name_title	px	100	work/qa/measure/menu_name.png	heading of the name entry opened from the menu
 name_prompt	px	180	work/qa/measure/name_prompt.png	heading of the name entry in the prologue
-name	px	48	work/qa/measure/menu_name.png	default names: 8 letters, the cells of the name entry
+name	px	64	work/qa/measure/menu_name.png	default names: 8 letters, the cells of the name entry
 notice	px	184	work/qa/measure/notice.png	new sound data
 notice_top	px	134	work/qa/measure/notice2.png	new side story, first line (starts at x 86)
 notice_bottom	px	164	work/qa/measure/notice2.png	new side story, second line (starts at x 56)

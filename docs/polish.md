@@ -236,3 +236,7 @@ Every Minor finding of the reviewers, and what became of it. `fixed`: the presen
 - [x] ep2:29de0 - Answering "Is there no mistake" with "No" is muddy (fixed)
 - [x] ep2:43468 - "even you people" sounds rude from Saeki (fixed)
 - [x] ep2:364e8 - "You cannot say." reads like an order rather than finishing Saeki's thought (fixed)
+- [x] ep0:16a98, ep0:1dc70, ep0:212ec, ep0:2696c, ep0:4c28c, ep0:4e2fc, ep0:507c0, ep0:5e420, ep0:686fc - phase 7 re-review wording (fixed)
+- [x] ep0:22374, ep0:4ba34, ep0:50250, ep0:5a088, ep0:63258 - repeats, pause dots and time of day follow the Japanese (kept)
+- [x] ep0:4fea0 - "Senpai, sir" is Kogure's usual address (kept)
+- [x] ep0:5b7dc - reviewer wants "email"; phone メール is "mail" (D14, kept)

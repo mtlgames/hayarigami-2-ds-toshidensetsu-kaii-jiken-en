@@ -318,7 +318,7 @@ def ci2881(p):
     tilted(p, "Soichiro", (60, 66.5), navy)
     tilted(p, "Kogure", (59, 75), navy)
     rowfill(p, (27, 171, 49, 176), lambda c: c.sum(2) < 480)  # 警視庁: only the glyphs, the ribbon stays
-    tilted(p, "MPD", (38, 173.5), (70, 46, 14))
+    tilted(p, "TOKYO", (38, 173.5), (70, 46, 14))
 
 
 # ---------------------------------------------------------------- the staff list
@@ -682,7 +682,54 @@ def bg3000(p):
         put(p, string, centre, red, font=BRUSH, size=size, angle=-8, width=width, stretch=1.15, gain=1.8)
 
 
+# ---------------------------------------------------------------- the stalker's letter
+
+# where いつも / 見 / て / いる sit in the two cells, in reading order
+BOXED = [[(52, 33), (195, 49), (90, 90), (56, 110), (115, 115), (211, 116), (147, 140), (111, 183)],
+         [(85, 11), (148, 18), (172, 39), (48, 63), (22, 85), (86, 92), (175, 93), (110, 114)]]
+WORDS = ["ALWAYS", "WATCHING", "YOU"]
+
+
+def _clone(p, centre, dx=30, slope=0.1):
+    """Cover one old box with the handwriting a little further along the same lines."""
+    x, y = centre
+    if x + dx + 13 > 224:
+        dx = -dx
+    dy = round(dx * slope)
+    patch = p.crop((x + dx - 13, y + dy - 9, x + dx + 13, y + dy + 9))
+    # past the sheet's edge the source is see-through: leave the old pixels there
+    p.paste(patch, (x - 13, y - 9), patch.getchannel("A").point(lambda v: 255 if v >= 128 else 0))
+
+
+def _boxed(p, word, centre, slope=0.1):
+    """A word ruled into a box, the whole box following the slope of the lines."""
+    m = _pixels(word, "narrow")
+    wide = m.shape[1] + 4
+    box = np.zeros((11, wide), np.uint8) + 1  # 1 paper, 2 ink
+    box[0], box[-1], box[:, 0], box[:, -1] = 2, 2, 2, 2
+    box[2:2 + m.shape[0], 2:2 + m.shape[1]][m] = 2
+    a = np.array(p)
+    x0 = round(centre[0] - wide / 2)
+    for x in range(wide):
+        top = round(centre[1] - 5 + slope * (x - wide / 2))
+        for y in range(box.shape[0]):
+            if 0 <= x0 + x < p.width and 0 <= top + y < p.height:
+                a[top + y, x0 + x, :3] = (190, 182, 174) if box[y, x] == 1 else (16, 20, 24)
+    p.paste(Image.fromarray(a))
+
+
+def _letter(cell):
+    def draw(p):
+        first = sum(map(len, BOXED[:cell]))
+        for centre in BOXED[cell]:
+            _clone(p, centre)
+        for k, centre in enumerate(BOXED[cell]):
+            _boxed(p, WORDS[(first + k) % len(WORDS)], centre)
+    return draw
+
+
 TABLE = {
+    "bg1270": [_letter(0), _letter(1)],
     "ci2210": [ci2210], "ci2245": [ci2245], "ci2615": [ci2615], "ci2881": [ci2881], "ci2375": [ci2375],
     "ci2865": [ci2865], "ci2600": [ci2600_0, ci2600_1], "bg1410": [bg1410], "bg1411": [bg1411], "ci2015": [ci2015],
     "ci2875": [ci2875], "ci2880": [ci2880], "ci2885": [ci2885], "bg1285": [_nameplate], "bg1286": [_nameplate],
