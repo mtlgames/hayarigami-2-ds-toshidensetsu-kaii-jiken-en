@@ -1,0 +1,2 @@
+# file	offset	why it stays Japanese (tools/jp_gate.py)
+arm9	69844	"ファイルが読めません:%s": the file loader's assert (ss_file.cpp), only reachable with a damaged card image
