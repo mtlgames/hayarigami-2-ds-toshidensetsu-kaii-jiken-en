@@ -300,14 +300,14 @@ def ci2615(p):
     wipe(p, [(62, 55), (107, 59), (106, 75), (61, 70)], t=22, k=9)  # reading and name
     wipe(p, [(37, 77), (93, 83), (92, 89), (36, 83)], t=18, k=5)    # address
     wipe(p, [(97, 83), (119, 85), (119, 94), (97, 91)], t=18, k=5)  # subscriptions
-    wipe(p, [(36, 91), (47, 92), (46, 99), (35, 98)], t=18, k=5)    # 携帯
+    wipe(p, [(31, 89), (47, 91), (46, 97), (31, 95)], t=12, k=9)    # 携帯
     tilted(p, "Toto Sports", (48, 27.5), (10, 10, 10), slope=0.12)
     tilted(p, "Editorial", (48, 58.5), (60, 60, 60), slope=0.1)
     tilted(p, "Reporter", (47, 67.5), (60, 60, 60), slope=0.1)
     tilted(p, "Keizo Ochiai", (91, 66), (15, 15, 15), slope=0.1)
     scrawl(p, (65, 83), 54, (45, 45, 45), angle=6, seed=6)
     scrawl(p, (109, 88), 19, (40, 40, 40), angle=6, seed=7)
-    put(p, "Mobile", (38.5, 95.3), (45, 45, 45), font=BOLD, size=5, angle=6, width=17, gain=1.6)
+    tilted(p, "Cell", (39, 95), (60, 60, 60), slope=0.1)
 
 
 def ci2881(p):
@@ -318,6 +318,7 @@ def ci2881(p):
     tilted(p, "Soichiro", (60, 66.5), navy)
     tilted(p, "Kogure", (59, 75), navy)
     rowfill(p, (27, 171, 49, 176), lambda c: c.sum(2) < 480)  # 警視庁: only the glyphs, the ribbon stays
+    wipe(p, [(49, 171), (56, 173), (56, 180), (49, 178)], t=15, k=9)  # its last sign, at the fold
     tilted(p, "TOKYO", (38, 173.5), (70, 46, 14))
 
 
@@ -406,7 +407,7 @@ def ci2600_0(p):
     _label(p, "Destinyla...", (156, 53), (250, 250, 250), (20, 70, 75))
     _label(p, "Yokohama", (91, 91))
     _label(p, "Tokyo Bay", (128, 97))
-    put(p, "...gawa", (22, 112), BLACK, font=BOLD, size=11, edge=WHITE, width=36, gain=1.8)
+    put(p, "Kanagawa", (27, 112), BLACK, font=BOLD, size=11, edge=WHITE, width=46, gain=1.8)
     _label(p, "Sagami Bay", (27, 165))
     _label(p, "Miura", (86, 186))
     _label(p, "Peninsula", (86, 196))
@@ -529,7 +530,7 @@ def ci2880(p):
 
 def ci2885(p):
     wipe(p, [(128, 63), (143, 56), (146, 68), (131, 74)], "light", t=14, k=9)
-    tilted(p, "EXIT", (137.5, 64),(235, 255, 235), slope=-0.4)
+    tilted(p, "EXIT", (142, 62), (235, 255, 235), slope=-0.4)
 
 
 def _nameplate(p):
@@ -562,7 +563,7 @@ def ci2365(p):
 def ci2395(p):
     light, dark = (222, 222, 218), (30, 30, 30)
     colfill(p, (138, 23, 149, 71), lambda c: c.sum(2) > 250, (71, 74))        # 運命の法則
-    colfill(p, (171, 23, 182, 64), lambda c: c.sum(2) < 420, (64, 66))        # 占星術
+    colfill(p, (170, 24, 181, 60), lambda c: c.sum(2) < 999, (23, 24))        # 占星術: the whole paper label
     colfill(p, (220, 23, 230, 72), "light", (72, 75), t=18, k=7)              # 読心術
     wipe(p, (206, 23, 213, 66), "dark", t=20, k=7)
     wipe(p, (235, 23, 242, 76), "dark", t=25, k=7)

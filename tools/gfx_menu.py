@@ -33,7 +33,7 @@ BUTTONS = [
     ("sina001", 38, (27, 5, 83, 21), "Cancel", "latin"),
     ("sina001", 39, (31, 5, 71, 21), "Next", "latin"),
     ("sina001", 41, (29, 5, 85, 21), "Shortcut", "latin"),
-    ("option000", 33, (29, 7, 85, 23), "Cancel", "latin"),
+    ("option000", 33, (29, 6, 85, 22), "Cancel", "latin"),
     ("option000", 34, (28, 6, 68, 22), "Reset", "latin"),
     ("option000", 35, (30, 6, 54, 22), "OK", "latin"),
     ("option000", 38, (27, 10, 83, 26), "Switch DS", "latin"),

@@ -21,7 +21,7 @@ import gfx  # noqa: E402
 ROOT = gfx.ROOT
 LEFT, RIGHT = 11, 76  # columns of the paper right of the tab
 SPACE = 2
-TABS = {"lp0010": 8, "lp0011": 8}  # Kagome Kamoizumi needs three columns of the coloured tab
+TABS = {"lp0010": 6, "lp0011": 6}  # Kagome Kamoizumi needs five columns of the coloured tab
 
 
 def pixel_font(path):

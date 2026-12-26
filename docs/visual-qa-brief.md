@@ -54,7 +54,17 @@ Standing non-bugs, `ok`:
 - the red letter in a database heading (the game's own style), and "…" at the end of a long title in a pop-up;
 - "Collected 000%" and "Class D" beside a full list: the tour forces the lists open without playing;
 - in the picture sheets (`pics_`): a dark band over the lower half of the top screen (an empty message box), pictures
-  cut by the screen edge that pan in the game, and the menu buttons of the touch screen.
+  cut by the screen edge that pan in the game, and the menu buttons of the touch screen;
+- the wide space inside the red 〔 〕 around a keyword in a message (the brackets fill a whole cell, as in Japanese);
+- the arrow pointer lying over a name or a face on the logic board, and thin slanted lines of rain on the title screen;
+- the save question and its two answers standing left of the centre, as in Japanese; the cursor of the name entry on
+  a line of its own; choices that start at the same column;
+- "Package &" over "【 Manual Design 】" in the credits: the original's brackets hold two lines the same way;
+- a track name cut at the edge of its column in the sound room: the list scrolls it, the monitor shows it whole;
+- the preview line of the "Epilogue" slot in `slots_chapters_`: that save is made by hand and points into the middle of
+  a text, so its first letters are `*`, in the original too;
+- the seal on the brown bottle in the drinks machine, and "Destinyla..." at the right edge of the map (cut there in the
+  original too).
 
 ## Verdicts
 One line per id: `id<TAB>ok|issue<TAB>what and where` (for an issue: which tile, which text, what is wrong).

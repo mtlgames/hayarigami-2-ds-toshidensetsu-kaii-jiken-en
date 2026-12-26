@@ -102,6 +102,18 @@ def test_no_word_alone_on_the_last_line():
     assert insert.wrap_message("Too few.[n]words[p]") == "Too few.[n]words[p]"  # the translator's own break stays
 
 
+def test_a_page_turns_at_the_end_of_a_sentence():
+    text = ("Everyone must have experienced it at least once.[w]A dream come true, deja vu, a sudden sense of foreboding: "
+            "something in the family of the 'precognitive dream', as they call it.[p]")
+    assert "at[n]least once.[np]A dream" in insert.wrap_message(text)  # at the press of a button, not inside the next one
+
+
+def test_no_page_of_effects_alone():
+    text = "[n]".join(["a" * 30] * 8) + "[n][wait:60][c:00d8:80808000b4000000][wait:30][e]"  # too much for one page
+    pages = insert.wrap_message(text, lines=8).split("[np]")
+    assert len(pages) == 2 and all("a" in page for page in pages)
+
+
 def test_keyword_brackets_bring_their_own_space():
     words = {1: "almost lovers"}
     out = insert.wrap_message("You could call them [var:0100] if you like.[p]", words)

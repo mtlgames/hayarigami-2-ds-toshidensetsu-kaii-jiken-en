@@ -445,7 +445,7 @@ def board(name):
             uy = round(y + 6 + (ux - x) * slope)
             a[uy, ux, :3] = a[uy, ux, :3] * 0.45 + np.array(colour) * 0.55
     for string, x, y, slope in (("Name", 114, 2, 0.28), ("E-mail", 111, 15, 0.28), ("Subject", 109, 33, 0.27),
-                                ("Text Color", 135, 44, 0.25)):
+                                ("Text Color", 143, 46, 0.25)):
         small(a, string, x, y, ink, slope, alpha=0.85)
     for string, x, y, w in (("Send", 133, 59, 24), ("Reload", 162, 66, 33)):
         corners = [(x, y), (x + w, y + w * 0.24), (x + w - 2, y + w * 0.24 + 12), (x - 2, y + 12)]

@@ -137,12 +137,23 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
         out.append(code)
         row = 1 if code in ("[np]", "[p]", "[e]") else row + 1
 
+    def turn(at):
+        """The message again with the page turned in front of piece at."""
+        head = "".join(p for _, p in pieces[:at]).rstrip(" ")
+        rest = "".join(p for _, p in pieces[at + (pieces[at][1] == "[w]"):]).lstrip(" ")
+        return wrap_message(f"{head}[np]{rest}", words, line, lines)
+
     pieces = atoms(text, words or {})
     soft, shut = [], False  # where `out` breaks a line only for want of room; the last piece ended in a keyword
+    turned = 0  # first piece of this page
     ended, opened = None, 0  # piece after the page's last full sentence (from its second line on); first of this line
     for i, ((size, piece), (_, after)) in enumerate(zip(pieces, pieces[1:] + [(None, "")])):
         if size is None:
-            ended, opened = ended if piece == "[n]" else None, i + 1
+            # the player's press at a [w] may turn the page as well: better there than inside the next sentence
+            ended = ended if piece == "[n]" else i if piece == "[w]" and row < lines else None
+            opened = i + 1
+            if piece in ("[np]", "[p]", "[e]") or piece == "[w]" and row >= lines:
+                turned = i + 1
             if piece.startswith("[choice:"):
                 if picked is None and x:  # the first choice starts where the message's last line ends
                     out.append("[n]")
@@ -164,6 +175,9 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
                     out.append(piece)
             elif piece == "[w]" and row >= lines:
                 newline("[np]")
+            elif piece == "[n]" and row >= lines and ended is not None and not choices and \
+                    any(width for width, _ in pieces[turned:ended]) and not sentence_end(pieces[i - 1][1]):
+                return turn(ended)
             else:
                 newline(piece)
             continue
@@ -175,16 +189,17 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
         shut = bool(KEYWORD_END.search(piece))
         if size > room:
             raise Fit(f"{size} px word in a {room} px line: {piece}")
-        if x and x + gap + size > room:
-            if row == lines and picked is None and not choices:  # the page is full: turn it where it reads best
-                at = ended if ended is not None else opened if lines > 2 and short_rest(pieces[i:], room) else None
-                if at is not None:
-                    head = "".join(p for _, p in pieces[:at]).rstrip(" ")
-                    rest = "".join(p for _, p in pieces[at:]).lstrip(" ")
-                    return wrap_message(f"{head}[np]{rest}", words, line, lines)
+        page = max((n + 1 for n, code in enumerate(out) if code in ("[np]", "[p]", "[e]")), default=0)
+        many = size and x and picked is None and not choices and crowded("".join(out[page:]) + " " + piece)
+        if x and x + gap + size > room or many:
+            if (row == lines or many) and picked is None and not choices:  # the page is full: turn it where it reads best
+                at = ended if ended is not None else opened if many or lines > 2 and short_rest(pieces[i:], room) else None
+                if at is not None and any(width for width, _ in pieces[turned:at]):
+                    return turn(at)
             soft.append(len(out))
-            newline("[n]")
+            newline("[np]" if many else "[n]")
             opened = i
+            turned = i if row == 1 else turned
         out.append(" " * (gap // latin.SPACE))
         x, gap = x + gap + size, 0
         out.append(piece)

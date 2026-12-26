@@ -69,10 +69,11 @@ def move_sprites(name, data):
 
 
 def read_shifts():
-    """{image: {(cell, sprite): px to the right}} from gfx/shifts.tsv, which gfx_credits.py writes."""
+    """{image: {(cell, sprite): px to the right}} from gfx/shifts.tsv, which gfx_credits.py writes, and
+    gfx/shifts_menu.tsv, kept by hand (the word gaps of the shortcut list)."""
     out = {}
-    if SHIFTS_FILE.exists():
-        for row in SHIFTS_FILE.read_text("utf-8").splitlines()[1:]:
+    for path in sorted(SHIFTS_FILE.parent.glob("shifts*.tsv")):
+        for row in path.read_text("utf-8").splitlines()[1:]:
             name, cell, k, dx = row.split("\t")
             out.setdefault(name, {})[int(cell), int(k)] = int(dx)
     return out

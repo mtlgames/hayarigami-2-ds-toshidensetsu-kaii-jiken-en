@@ -28,10 +28,10 @@ PLACES = [
     ("lp2400", 0, "Hotel", (12, 1, 75, 14)),
     ("lp2500", 0, "Kamoizumi House", (25, 55, 89, 68)),
     ("lp2600", 0, "Elevator", (24, 56, 88, 69)),
-    ("lp2600", 1, "Evidence Storeroom", (20, 56, 88, 69)),
-    ("lp2615", 0, "Evidence Storeroom", (20, 56, 88, 69)),
+    ("lp2600", 1, "Evidence Storeroom", (18, 56, 88, 69)),
+    ("lp2615", 0, "Evidence Storeroom", (18, 56, 88, 69)),
     ("lp2700", 0, "B Incident", (11, 1, 75, 14)),
-    ("lp2720", 0, "Inuyama Girls' School", (5, 1, 75, 14)),
+    ("lp2720", 0, "Inuyama Girls' School", (3, 1, 75, 14)),
     ("lp2730", 0, "Compilation Office", (11, 1, 75, 14)),
 ]
 

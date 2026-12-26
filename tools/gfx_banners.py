@@ -87,8 +87,11 @@ def headlines():
     for name, string in HEADLINES.items():
         picture, _ = gfxkit.open_cell(name)
         right = picture.getchannel("A").getbbox()[2]
-        mask, cap = line_mask(string, size)
-        x = max(right - mask.shape[1] - 2, 1)
+        for smaller in range(4):  # the longest one shrinks a little rather than pass the original's right margin
+            mask, cap = line_mask(string, size - smaller)
+            x = right - mask.shape[1] - 2
+            if x >= 1:
+                break
         a = np.array(picture)
         gfxkit.erase(picture, (0, 0, *picture.size), clear=True)
         a[:] = 0
