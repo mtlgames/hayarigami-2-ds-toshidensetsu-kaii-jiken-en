@@ -55,7 +55,7 @@ Needs Python 3.12+ with `ndspy`, `keystone-engine`, `capstone`, `Pillow`, `numpy
 own dump of the Japanese game.
 
 ```sh
-git clone https://github.com/minhnhattonthat/hayarigami-2-ds-toshidensetsu-kaii-jiken-en
+git clone https://github.com/mtlgames/hayarigami-2-ds-toshidensetsu-kaii-jiken-en
 cd hayarigami-2-ds-toshidensetsu-kaii-jiken-en
 # copy your dump to: rom/hayarigami2.nds
 #   (the build refuses any other dump, see rom.sha1)

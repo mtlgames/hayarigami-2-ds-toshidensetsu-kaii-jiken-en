@@ -62,7 +62,7 @@ calls as the command that makes it. Buttons per system: `play.py --help`.
 - **This game:** a visual novel. A advances a page (the big arrow on the touch screen too). X opens the menu, START
   the save menu, choices are picked with up/down + A or a tap. On a logic-diagram (deduction board) screen Y changes
   mode and X confirms. The title screen ignores Start; press Down or A from about frame 1300.
-- `$SKILL` = `C:/Users/nathan/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game`; the ROM is
+- `$SKILL` = `~/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game`; the ROM is
   `build/hayarigami2_en.nds`; run from the repo root. Start states `work/playtest/start/<scene>/start.dst` were made
   on this build by a debug warp (name is the default Junya Kazami).
 - DeSmuME's JIT crashes on the logic-diagram screens: if a call exits with 0xC0000005 there, it is a known emulator

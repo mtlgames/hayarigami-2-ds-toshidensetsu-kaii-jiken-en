@@ -4,8 +4,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 9. Release, passed (all phases done). Build `build/hayarigami2_en.nds`, sha1 7b286503.
 - **Release:** `release/Hayarigami2DS_EN_v1.0.zip` (xdelta + `docs/patch/README.md`), made by
-  `python -X utf8 tools/release.py --version 1.0` (`--force` to remake). Not published: `gh release create` and the
-  repo's visibility are the owner's call.
+  `python -X utf8 tools/release.py --version 1.0` (`--force` to remake). Published 2026-12-27 as GitHub
+  release `v1.0`, repo public (D18). `tools/clean.py --yes` was run afterwards: before new work, run the skill's
+  `fetch_emu.py xdelta3` and `tools/build.py`.
 - **Playtests:** eight agents played every chapter on build 4f780ab5; findings and rulings in `docs/bugs.md`. The released
   build differs from it by wording fixes only (plus one Sound Archive hint), re-checked by `textqa.py`, `menuqa.py`, the
   tour and, for the story, a re-review by codex of the lines changed since the story pass (`work/qa/story/delta/`).
