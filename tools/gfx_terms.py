@@ -24,6 +24,7 @@ FONT = ROOT / "fonts" / "OldStandard-Bold.ttf"
 TITLE = slice(5, 32)  # rows of the title, above the rule
 READING = slice(36, 54)  # rows of the kana reading
 MIDDLE, WIDEST = 128, 226
+WRITING = {78: 50}  # header: first column of red writing in its photo that says the title too, and comes off with it
 
 
 def titles():
@@ -43,6 +44,14 @@ def ink(rgb, jp):
     mask[:TITLE.start - 2] = mask[TITLE.stop:] = 0
     mask[READING, 60:200] = 1
     return mask
+
+
+def writing(rgb, first):
+    """Mask of the red writing in a header's photo, from column `first` on."""
+    a = rgb.astype(int)
+    mask = (a[..., 0] - a[..., 1] > 28).astype(np.uint8)
+    mask[:, :first] = mask[TITLE.stop:] = 0
+    return cv2.dilate(mask, np.ones((3, 3), np.uint8))
 
 
 def has_art(rgb, plain):
@@ -117,7 +126,8 @@ def main():
     for n in a.numbers or sorted(text):
         (jp, en), src = text[n], pictures[n]
         if has_art(src, middle):
-            out = cv2.inpaint(src, ink(src, jp), 4, cv2.INPAINT_TELEA)
+            mask = ink(src, jp) | (writing(src, WRITING[n]) if n in WRITING else 0)
+            out = cv2.inpaint(src, mask, 4, cv2.INPAINT_TELEA)
             out[33:] = clean[33:]
         else:
             out = clean.copy()

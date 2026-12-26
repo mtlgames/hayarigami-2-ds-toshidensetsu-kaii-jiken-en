@@ -141,6 +141,11 @@ def test_one_line_boxes_refuse_what_does_not_fit():
         insert.fit("prompt", "Is this name correct?", "[n]でよろしいですか？", 0, 0)
 
 
+def test_profile_has_no_lone_last_word():
+    out = insert.profile("Rank: Senior Superintendent. He is scary, sir.", "あ[n]い[n]")
+    assert out == "Rank: Senior Superintendent. He is[n]scary, sir.[n]"
+
+
 def test_name_entry_letters_page_keeps_its_size():
     page = hooks.letters()
     assert len(page) == 8 * 10 * 3

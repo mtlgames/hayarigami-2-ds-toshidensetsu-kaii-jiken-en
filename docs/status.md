@@ -2,30 +2,32 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, not started (phases 0-7 passed). Last build: `build/hayarigami2_en.nds`.
-- **Phase 7:** `docs/polish.md` is ticked. A reviewer's `id<TAB>fix` line can name the wrong id (two such fixes had
-  overwritten other lines); in phase 8, compare what a screen says with its Japanese, not only its layout.
-  The phase 7 review's three Important findings are fixed (stalker's letter `bg1270` redrawn, names reserved at
-  64 px, glossary and D14 wording); its Minor notes (check.py/rom_check.py guards, a few wording and doc items) are open.
-- **How phase 6 ran:** `tools/batches.py` cuts `script/*.tsv` into `work/tl/bNNN.tsv` (b001-b213; the map is below).
-  Translators (`translate-retro-game:translator`, default model: a blinded pilot beat sonnet 27 scenes to 9) take 4-5
-  consecutive batches: "Read docs/translator-brief.md and follow it for batches ...". Then `batches.py check`, `merge`,
-  `pairs ... --out work/review/rNN.txt`, a reviewer agent on two pairs files, its Critical/Important lines into
-  `work/tl/fix_rNN.tsv` and `batches.py fix`, the Minors into `docs/polish.md`. New terms go into `glossary.md`
-  between waves, then `batches.py terms`. Never `merge --overwrite` a reviewed batch: it undoes the fixes.
+- **Phase:** 9. Release, not started (phases 0-8 passed). Last build: `build/hayarigami2_en.nds`, sha1 4f780ab5.
+- **Next (phase 9):** `tools/release.py` does not exist yet: copy the skill's `assets/release.py` and wire it to
+  `tools/build.py`, `check.py`, `rom_check.py`, `qa_check.py`, `boxes_check.py` and the story-pass gate. Then the agent
+  playtests of every chapter on the release candidate (`docs/bugs.md` for their reports), README (hashes of the dump, how
+  to patch), the 4 project-page images in `docs/screenshots/`. The run ends at a built and verified zip: no
+  `gh release create`, no change of the repo's visibility.
+- **For the README:** a player who enters the surname Domyoji and the given name Akihiko in the prologue opens the hidden
+  Domyoji story, in English letters too (tour run `ask_secret`).
+- **What phase 8 checked:** each of the 31,528 message pages against its text on the screen (`tools/debug/textqa.py`; once
+  more with the widest names, `--names WWWWWWWW,WWWWWWWW`), 1,657 menu strings (`menuqa.py`), and 180 tour runs whose
+  334 sheets have a current verdict (`work/qa/verdicts/`): the independent reviewer's, but for three it flagged against
+  the brief, ruled from the script in `ruled_4f780ab5.tsv`. `python -X utf8 tools/qa_check.py` reads all of it.
+- **After a change:** `tools/build.py`, then `textqa.py --jobs 7` (only what changed; all pages in 23 minutes when arm9,
+  the fonts or the keywords changed), `tour.py --jobs 6`, `tour.py --log`, and for the sheets whose pixels changed the
+  skill's `qa_gate.py init` (`--glob "*.png" --exclude "_run/*" --build ..`), `todo` and `vqa.py` with `docs/visual-qa-brief.md` (it lists what is no bug). A sheet with an
+  old `issue` whose pixels did not change is not in `todo`: put it in a chunk by hand. One that came back "unreadable at
+  sheet scale" (`db_`, `modes_`) goes through `tools/debug/closeup.py`. Seven tour jobs load this machine to 85%: don't
+  run `--log` beside them.
+- **Rules learnt:** the page turns after a sentence, or at a press of the button, where the text allows it
+  (`insert.wrap_message`). Signs in the scenery are drawn in English (`tools/gfx_signs.py`, D17).
+  `gfx/shifts_menu.tsv` is kept by hand, `gfx/shifts.tsv` is written by `tools/gfx_credits.py`.
 - **Batches:** b001-b004 menus and keywords, b005 prologue, b006-b037 episode 0, b038-b075 episode 1, b076-b107 episode 2,
   b108-b147 episode 3, b148 Domyoji, b149-b163 Kagome, b164-b174 Kogure, b175-b176 Hitomi (new story), b177-b189 Yuuka,
-  b190-b194 logic diagrams, b195-b209 database, b210-b213 interludes. What is merged: `en` filled in `script/*.tsv`.
-- **Graphics text:** `tools/gfx.py` (export, check, show) puts `gfx/out/**/IMAGE.CELL.png` into the ROM; the build applies
-  them. Done: 200 database headers (`tools/gfx_terms.py`), 105 name plates (`tools/gfx_plates.py`). Groups for the
-  graphics agents (`docs/graphics-brief.md`, `work/gfx/<group>.txt`): banners, places, menu, screens, credits. To set up
-  after them: title menu and logo (tit001, tit003, ci6999), scene art (second table of `docs/re/graphics.md`).
-- **After that:** story pass per chapter (`batches.py chapters`, skill `qa_gate.py`), then phase 7.
-- **For later phases:** the warp patches arm9 addresses (`docs/re/debug.md`); don't move that code. Save-editor unlock
-  flags (chapters, sound room, database) are not mapped; `NODES=1` in `warp.lua` unlocks them in RAM instead. The
-  underline cursor of the name entry is as wide as a kanji (graphics, `name00x`). Database pop-ups cut titles past
-  144 px with "…", as in Japanese. `ep0:f8d0` is the only message with an if-block (`[c:006a..]..[c:006b]`): its two
-  endings are laid out by hand.
+  b190-b194 logic diagrams, b195-b209 database, b210-b213 interludes. Edit `script/*.tsv`, not the batches.
+- **For later:** the warp patches arm9 addresses (`docs/re/debug.md`); don't move that code. `ep0:f8d0` is the only
+  message with an if-block (`[c:006a..]..[c:006b]`): its two endings are laid out by hand.
 - **Open bugs:** none.
 - **Waiting on the user:** non-blocking: keyboard input in the DeSmuME window (`tools/desmume/desmume-qa/DeSmuME.exe`)
   is untested. The window opens and runs the game, but Windows refused it focus in the unattended session, so no key

@@ -42,7 +42,8 @@ Standing non-bugs, `ok`:
 - names cut by the edge of the screen on the logic board: the board is larger than the screen and scrolls. The `board_`
   sheets show it window by window, overlapping, so each name is whole in some tile; their keyword slots are empty;
 - "Keyword   Slot   Select Mode" with wide gaps (sprites at fixed places), and `ask_answer`'s headings "Deduction 1";
-- a message page that ends mid-sentence when the sentence is longer than the page and goes on on the next one;
+- a message page that ends mid-sentence when the sentence is longer than the page and goes on on the next one, or when
+  the Japanese page ends mid-sentence there too (script `[p]`); a quotation mark that closes on the next page;
 - choices and lists aligned to the left, the Music Volume label aligned to the right, `[Off]` where the original has it;
 - the `*` that fill the empty letters of the name entry;
 - scribbles that stand for print nobody can read in the original either (small print of the theatre poster, pages and
@@ -63,6 +64,9 @@ Standing non-bugs, `ok`:
 - a track name cut at the edge of its column in the sound room: the list scrolls it, the monitor shows it whole;
 - the preview line of the "Epilogue" slot in `slots_chapters_`: that save is made by hand and points into the middle of
   a text, so its first letters are `*`, in the original too;
+- the "Self-question" logo with its small red q: English art of the original game;
+- the gold YES ring that lands on the board, over whatever is there;
+- a last line that is a whole speech of its own (`"But..."`), or one word with more text after a pause still to come;
 - the seal on the brown bottle in the drinks machine, and "Destinyla..." at the right edge of the map (cut there in the
   original too).
 

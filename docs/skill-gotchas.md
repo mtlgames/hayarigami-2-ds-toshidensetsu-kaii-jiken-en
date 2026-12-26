@@ -26,4 +26,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - emulator-qa.md §Visual QA: a paired sheet (EN|JP side by side) is shrunk to the width the model reads; use one column of 2x pixels per ROM, or small text is misread.
 - graphics.md §Survey: read the art brightened and at full size, not as thumbnails: dark pictures hid seven legible signs, second cells and animations two more.
 - graphics.md §Edit and re-import: pictures drawn from script text (titles, terms) go stale when the text changes; give the generator a --check and run it in the gate.
+- emulator-qa.md §Visual QA: `qa_gate.py init --glob "*.png"` over a tour dir also takes the raw frames in its subfolders (2,457 here): add `--exclude "_run/*"`.
+- emulator-qa.md §Visual QA: "unreadable at sheet scale" is no defect, and another pass at the same size won't clear it: cut the sheet in halves at 2x (`tools/debug/closeup.py`). The first real look at 12 such sheets found two defects.
 - emulator-qa.md §Debug tool: setting every story flag to open all lists can also block a flow (a flag may mean "slot is empty"); clear those flags in the warp.

@@ -268,7 +268,13 @@ def wrap_lines(text, line):
 
 def profile(text, jp):
     """A logic profile keeps its record's line count: short ones are filled with empty lines."""
-    lines = wrap_lines(text, PROFILE).split("[n]")
+    lines = []
+    for paragraph in text.split("[n]"):
+        part = wrap_lines(paragraph, PROFILE).split("[n]")
+        if len(part) > 1 and " " not in part[-1] and " " in part[-2]:  # no lone last word: the one before joins it
+            part[-2], word = part[-2].rsplit(" ", 1)
+            part[-1] = f"{word} {part[-1]}"
+        lines += part
     count = jp.count("[n]") + 1
     if len(lines) > count:
         raise Fit(f"{len(lines)} lines, the box holds {count}")
