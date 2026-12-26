@@ -12,6 +12,7 @@ keyword	px	144	work/qa/measure/topic.png	keyword list on the logic diagram, also
 occult_title	px	156	work/qa/measure/db.png	database list; the pop-up (occult_popup.png) shows 144 px, then its own ...
 occult_body	px	214	work/qa/measure/db_entry.png	database entry, scrolls; the build wraps
 db_label	px	156	work/qa/measure/db.png	stands in the title's place for entries not found yet
+db_chapter	px	160	work/qa/measure/db_chapter.png	database list, after the file number: the chapter an entry belongs to, 31 bytes
 sound_title	px	100	work/qa/measure/sound.png	track name, 19 bytes; the 52 px list column scrolls it, the monitor shows it whole
 sound_locked	px	52	work/qa/measure/sound.png	track not found yet, does not scroll
 sound_condition	px	132	work/qa/measure/sound.png	how to unlock a track

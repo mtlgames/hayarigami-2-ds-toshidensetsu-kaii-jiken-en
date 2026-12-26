@@ -35,12 +35,19 @@ name001, ofdb000/003, option001, otomono001, save001-004, select002/003, sina002
 | anime0007 | 零 一 二 三 四 五 六 七: the number in the Courage gauge (missed by the survey, found on a text-check shot) | small number |
 | ci8500 | 日本一 (company logo: keep) | logo |
 
+The logic board draws pictures at 98%: every sprite of a cell is moved toward the cell's origin and rounded down, but
+not scaled, so where a gap closes, the last column (or row) of one sprite lies under the next. Column 63 or 47 of a name
+plate is never seen, nor row 63 of `lp2500`/`lp2600`; a letter's stem there vanished. `gfx.Sheet.on_board` gives the
+map, and `gfx_plates.py`/`gfx_places.py` draw the names through it: the art looks torn in the file and whole on the
+board. Script pictures (`ci`, `bg`) are drawn pixel for pixel.
+
 ## Text inside scene art (in scope under D5; redraw where the player is meant to read it)
 
 | Images | What |
 |---|---|
 | ci2485-2489, ci2495 | six phone mails (次はあなたよ ... 私はここよ) |
 | ci2260, ci2261, ci3005, ci2325 | blood writing, wall writing, threat note |
+| lp2300.1, lp2305 | the theatre poster of ci2405 as a photo on the board of episode 2 (missed by the survey, found by the board tour) |
 | ci2296, ci3000, ci3085, ci2405, ci1190-1191 (bg1190, bg1191) | newspaper clipping, TV caption, web board, theatre poster, two PC documents |
 | ci2210, ci2245, ci2615, ci2881 | business cards, police ID |
 | ci2375, ci2865 | staff and phone lists |
@@ -48,6 +55,18 @@ name001, ofdb000/003, option001, otomono001, save001-004, select002/003, sina002
 | ci2015, ci2875, ci2880, ci2885, bg1285-1286, bg1296-1297 | room, door and elevator signs, police notebook |
 | ci2045, ci2115, ci2205, ci2365, ci2395, ci2605, ci2610, ci2690, ci2705, bg1270, bg3000 | printed pages, letter, drink cans, book spines and covers, product box, manuscript, poster |
 | other bg*, ci2470, ci2484, ci2370, ci3020-3030, ci9000 | unreadable background signage and device art: keep |
+
+## Where each is seen in the game (`tools/debug/tour.py`, cold boots; reviewed in phase 8)
+
+| Images | Tour runs |
+|---|---|
+| every redrawn `ci` and `bg` (banners, result cards, marks, scene art, maps) | `pics_1` to `pics_4`: `gfx.art()` gives the list, so a new picture joins by itself |
+| credits (ci6001, ci61xx) | `credits`, `credits_new` |
+| title, logo | `title*` |
+| sina, option, bg5557/5560, name, save, select, sukima, ofdb, otomono | `menu*`, `option_all`, `title_option*`, `names_*`, `slots_*`, `delete_*`, `select_*`, `sukima_all`, `sound_*`, `db_*` |
+| oftx (term headers) | `db_001` to `db_181`, all 200 |
+| logic002/003, lp plates, places and photos | `board_*` (whole boards), `modes_*`, `ask_answer` |
+| anime0007 (Courage gauge) | message pages of `textqa.py`, `flow_*` |
 
 ## Latin only (leave)
 

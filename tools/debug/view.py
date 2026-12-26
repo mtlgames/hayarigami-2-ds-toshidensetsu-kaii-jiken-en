@@ -26,7 +26,7 @@ from scriptdat import labels, walk  # noqa: E402
 from skill import SKILL  # noqa: E402
 
 # scene the viewer starts from, where the file's first label plays a movie, the staff roll or timed title cards
-START = {"op": 2, "ep1": 21001, "ep3": 41001, "new": 90001}
+START = {"op": 2, "ep1": 21001, "ep2": 31001, "ep3": 41001, "new": 90001}
 FADES = (0x00D8, 0x02BD)  # text colour, screen brightness: a title card fades itself out with them
 MOVES = (0x00D4, 0x0524)  # the text goes to the bottom screen (the tutorial in episode 0)
 CHOICE, WAIT, SHOW = 0x0074, 1500, 240  # opcode; most frames warp.lua gives a page; frames of a common one
@@ -112,9 +112,9 @@ def blocks(todo, size):
     return [b for b in out if b]
 
 
-def shoot(rom, block, out):
-    """Show pages of one file in one emulator run. Returns (exit code, pages shown, whether the last one got stuck,
-    the emulator's output)."""
+def shoot(rom, block, out, *settings):
+    """Show pages of one file in one emulator run; settings: warp.lua variables ("VIEW_SPEED=0"). Returns (exit code,
+    pages shown, whether the last one got stuck, the emulator's output)."""
     out.mkdir(parents=True, exist_ok=True)
     (out / "ids.tsv").write_text("".join(f"v{n:04d}.png\t{p.id}\n" for n, p in enumerate(block, 1)), encoding="utf-8")
     key = block[0].key
@@ -122,6 +122,7 @@ def shoot(rom, block, out):
     done = subprocess.run([sys.executable, "-X", "utf8", f"{SKILL}/scripts/emu.py", str(rom), "--out", str(out),
                            "--script", str(ROOT / "tools" / "debug" / "warp.lua"),
                            "--var", f"SCENE='{key}_{label}'", "--var", f"VIEW='{','.join(p.spec() for p in block)}'",
+                           *(part for setting in settings for part in ("--var", setting)),
                            "--frames", str(2700 + WAIT + 2 * SHOW * len(block)), "--smoke"],
                           stdout=subprocess.PIPE, stderr=subprocess.STDOUT, encoding="utf-8", errors="replace")
     log = out / "log.txt"

@@ -30,7 +30,7 @@ BOX = {"logic_topic": (228, 2), "logic_slot": (150, 1), "question": (184, 1), "k
        "sukima_title": (152, 1), "sukima_chapter": (56, 1), "sukima_name": (100, 1), "save_label": (100, 1),
        "chapter_label": (72, 1), "prompt": (184, 3), "button": (40, 1),
        "button_pair": (100, 1), "menu_help": (184, 1), "name_title": (100, 1), "name_prompt": (180, 1),
-       "name": (NAME, 1), "db_label": (156, 1), "notice": (184, 1), "notice_top": (134, 1),
+       "name": (NAME, 1), "db_label": (156, 1), "db_chapter": (160, 1), "notice": (184, 1), "notice_top": (134, 1),
        "notice_bottom": (164, 1)}
 CODE = re.compile(r"(\[[^\]]*\])")
 BREAKS = ("[n]", "[w]", "[p]", "[np]", "[e]")
@@ -142,6 +142,8 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
         if size is None:
             ended, opened = ended if piece == "[n]" else None, i + 1
             if piece.startswith("[choice:"):
+                if picked is None and x:  # the first choice starts where the message's last line ends
+                    out.append("[n]")
                 room, picked, x, gap = CHOICE, (picked or 0) + 1, 0, 0
                 out.append(piece)
             elif piece == "[/choice]":
@@ -149,6 +151,7 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
             elif piece in ("[p]", "[e]") and picked is not None:
                 out.append(piece)
             elif piece == "[n]" and after.startswith("[choice:"):
+                x = 0
                 out.append(piece)  # the choices are on the other screen: no page break in between
             elif piece.startswith(MOVE):
                 x, gap = 0, 0

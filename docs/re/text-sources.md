@@ -6,7 +6,7 @@
 |---|---|---|---|
 | `dat/Logic.dat` (100,360 B unpacked) | XOR 0xFF SJIS | logic diagrams: profiles and topic options (996 strings) | layout verified by rebuild + reparse |
 | `dat/OccultFile.dat` (191,856 B) | XOR 0xFF SJIS | urban-legend encyclopedia (200 entries) | layout verified by rebuild + reparse |
-| `dat/Selecter.dat` (800 B) | XOR 0xFF SJIS | chapter titles no code draws: not extracted (`text-engine.md`) | static |
+| `dat/Selecter.dat` (800 B) | XOR 0xFF SJIS | chapter titles, drawn in the database list (10); short titles nothing reads | seen in-game |
 | `dat/keyword.dat` (18,966 B) | **plain** SJIS | keyword list (432 words, 119 readings) | layout verified by rebuild + reparse |
 | `arm9.bin` | **plain** SJIS, NUL-terminated | system prompts, menus, default names, unlock conditions, sound-room titles (171 strings) | verified roundtrip |
 | `dat/*.tre`, `dat/story.did` | - | flow-chart data (`TRE1`) and story index: no Japanese strings, no script offsets | scan only |

@@ -5,8 +5,11 @@
 --           choices)  string viewer: shoots
 --           v<NNNN>.png for each message (all one file per run). Pass SCENE as a label of that file and a high --frames:
 --           the run ends after the last view, or after one that is not done in VIEW_LIMIT frames ("LATE" in log.txt).
---   AFTER = "keys:frames;..." pressed once the scene is up. NODES = 1: every story flag reads as set, so
---   a logic diagram is complete (run with --debugger: the JIT may keep the old code).
+--   AFTER = "keys:frames;..." pressed once the scene is up; "!name:0" in it shoots name.png there (DUMP = 1: and saves
+--   the RAM as name.bin, for ramsearch.py). NODES = 1: every story flag reads as set, so a logic diagram is complete (run
+--   with --debugger: the JIT may keep the old code). BOARD = 2..8: which logic diagram a file's board scene opens.
+--   NAMES = "Surname,Given" (at most 8 letters each): the player's name. VIEW_SPEED = 0: the viewer's text is not typed
+--   out but drawn at once (30 frames a page, not 110; the pictures are the same but for the ripple behind a keyword).
 --   scene_states.py passes SCENE_FLAG=0 SCENE_VAL=1: the proof is virtual (address 0), see proof() below.
 --   With no SCENE (save cases) the proof is "a script is running".
 -- No exec hooks: the headless fork's JIT misses them. The warp patches the New Game code in RAM instead.
@@ -19,7 +22,7 @@ local CTX = 0x207b220            -- script context 0: +8 label id, +0xc label of
 local SCRIPT = 0x207b21c         -- pointer to the loaded script file
 local GET_FLAG = 0x200ae5c       -- r0 = story flag id -> 0 or 1; a logic diagram shows what its flags unlock
 local BREAK = {  -- wait and new page, message end; text speed and text colour back to normal (title cards change both)
-  0xff, 6, 0xcc, 0, 1, 3, 0, 0, 0xff, 4, 4, 0, 0xff, 6, 0xcf, 0, 2, 0, 0, 0,
+  0xff, 6, 0xcc, 0, 1, 3, 0, 0, 0xff, 4, 4, 0, 0xff, 6, 0xcf, 0, VIEW_SPEED or 2, 0, 0, 0,
   0xff, 12, 0xd8, 0, 0x80, 0x80, 0x80, 0x80, 0, 0, 0, 0 }
 
 -- Menus. Each: base, then "keys:frames;" steps. base "boot": title idle; "title": the title menu is up;
@@ -61,8 +64,15 @@ if scene and not menu and not wfile then error("warp.lua: no scene " .. scene) e
 
 local queued = 0
 local function press(keys, n) L.press(keys, n); queued = queued + n end
+local marks, lastMark = {}, nil  -- "!name:0" in AFTER: a shot name.png at that point; the run ends after the last one
 local function queue(spec)
-  for keys, n in spec:gmatch("([^:;]+):(%d+)") do press(keys, tonumber(n)) end
+  for keys, n in spec:gmatch("([^:;]+):(%d+)") do
+    if keys:sub(1, 1) == "!" then
+      marks[queued], lastMark = keys:sub(2), queued
+    else
+      press(keys, tonumber(n))
+    end
+  end
 end
 if scene then
   local base = menu and menu.base or "game"
@@ -74,7 +84,7 @@ end
 
 -- String viewer. The first word of the context tells what it does: 2 = timed wait, 4 = typing, 0x100 = the box waits
 -- for A. So A is pressed at each wait before the page's end, and the shot is taken when the page is done.
-local VIEW_START, VIEW_LIMIT = 2600, 1500
+local VIEW_START, VIEW_LIMIT, LEAD = 2600, 1500, 12
 local views, view, viewStart, tap, done = {}, 1, VIEW_START, 0, nil
 for f, o, stop, choice in (VIEW or ""):gmatch("(%a+%d?):(%x+)%-(%x+)(%??)") do
   assert(FILES[f] == wfile, "warp.lua: VIEW file differs from SCENE's")
@@ -134,10 +144,95 @@ local function step_view(n)
     view, viewStart, done = view + 1, n + 2, nil
     if v.late or view > #views then L.stop() end  -- a stuck box spoils the views after it
   elseif late or pc >= v.stop and AND(state, 6) == 0 or pc >= v.stop and waiting then
-    v.late, done = late, n + (AND(state, 8) ~= 0 and 40 or 10)
+    v.late, done = late, n + (AND(state, 8) ~= 0 and 80 or 10)  -- choices slide in
   elseif waiting and tap < -5 then
     tap = 4
   end
+end
+
+-- Picture viewer: PICS = "ci4000@16@88,bg1190@0@0,..." (name, x, y) is turned into a script of the game's own commands
+-- (load, place, light up, wait, clear), written over the loaded scene, and each picture is shot as <name>.png while its
+-- wait runs.
+local pics, picAt, picSince = {}, 1, nil
+for kind, id, x, y in (PICS or ""):gmatch("(%a%a)(%d%d%d%d)@(-?%d+)@(-?%d+)") do
+  pics[#pics + 1] = { kind = kind, id = tonumber(id), x = tonumber(x) % 65536, y = tonumber(y) % 65536 }
+end
+local function start_pics()
+  local code = {}
+  local function op(...)  -- opcode, then its argument bytes
+    local a = { ... }
+    code[#code + 1], code[#code + 2], code[#code + 3], code[#code + 4] = 0xff, #a + 3, a[1] % 256, math.floor(a[1] / 256)
+    for i = 2, #a do code[#code + 1] = a[i] end
+    while #code % 4 > 0 do code[#code + 1] = 0 end
+  end
+  for i = #BREAK - 11, #BREAK do code[#code + 1] = BREAK[i] end
+  op(0x0004)
+  for _, p in ipairs(pics) do
+    local lo, hi = p.id % 256, math.floor(p.id / 256)
+    if p.kind == "ci" then
+      op(0x0899, lo, hi, 5, 0); op(0x089a)
+      op(0x089b, p.x % 256, math.floor(p.x / 256), p.y % 256, math.floor(p.y / 256), 0xe0, 0x2e, 0, 0, 5, 0)
+      op(0x089c, 0x80, 0x80, 0x80, 0x80, 0, 0, 5, 0)
+    else
+      op(0x0191, lo, hi, 0, 0); op(0x0192, 0, 0)
+      op(0x0193, 0x80, 0x80, 0x80, 0x80, 0, 0, 0, 0)
+    end
+    op(0x02bd, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0)
+    p.at = #code
+    op(0x00c9, 40, 0)
+    p.stop = #code
+    if p.kind == "ci" then
+      op(0x089c, 0x80, 0x80, 0x80, 0, 0, 0, 5, 0); op(0x08a6, 5, 0, 0, 0)
+    end
+  end
+  op(0x00c9, 0xff, 0x7f)
+  local at = memory.readdword(CTX + 0xc)
+  local base = memory.readdword(SCRIPT) + at
+  for i, b in ipairs(code) do memory.writebyte(base + i - 1, b) end
+  memory.writedword(CTX + 0x14, 0)
+end
+local function step_pics(n)
+  if n == VIEW_START then
+    start_pics()
+    memory.writedword(CTX, 1)
+  end
+  local p = pics[picAt]
+  if n <= VIEW_START or not p then return end
+  local pc = memory.readdword(CTX + 0x14)
+  picSince = pc >= p.at and pc <= p.stop and (picSince or n) or nil
+  if picSince and n - picSince >= 25 then
+    L.shot(string.format("%s%04d.png", p.kind, p.id))
+    L.log("PIC " .. p.kind .. p.id)
+    picAt, picSince = picAt + 1, nil
+    if picAt > #pics then L.stop() end
+  end
+end
+
+-- Step file (menuqa.py): STEPS = its path, one step a line once AFTER is over: "<pokes>|<keys:frames;...>|<shot>", a poke
+-- being <file><hex offset>=<hex bytes> written into the loaded Logic.dat (L), keyword.dat (K) or arm9 (A).
+local LOADED = { L = 0x20f8134, K = 0x207acb8 }  -- pointers to the loaded files
+local steps, stepAt, stepKeys = {}, 1, nil
+if STEPS then
+  for line in io.lines(STEPS) do
+    local pokes, keys, name = line:match("^(.-)|(.-)|(.-)%s*$")
+    steps[#steps + 1] = { pokes = pokes, keys = keys, name = name }
+  end
+end
+local function step_menu(n)
+  if n < queued then return end  -- pressing the keys of the step before
+  local s = steps[stepAt]
+  if stepKeys then
+    if s.name ~= "" then L.shot(s.name .. ".png") end
+    stepAt, stepKeys = stepAt + 1, nil
+    s = steps[stepAt]
+    if not s then L.stop() return end
+  end
+  for file, at, hex in s.pokes:gmatch("(%a)(%x+)=(%x+)") do
+    local base = (LOADED[file] and memory.readdword(LOADED[file]) or 0x02000000) + tonumber(at, 16)
+    for i = 1, #hex, 2 do memory.writebyte(base + (i - 1) / 2, tonumber(hex:sub(i, i + 1), 16)) end
+  end
+  stepKeys, queued = true, n + 1
+  queue(s.keys)
 end
 
 local reached, arrived, noded = false, 0, false
@@ -159,10 +254,11 @@ L.on_frame(function(n)
       reached, arrived = true, n
       -- each file's first chapter clears the logic diagram and loads its own (07DC, 07D8 file+1); a warp past it
       -- must do the same or the diagram screens load a file that does not exist and hang
+      -- (BOARD=n: another file's diagram, so that the scene that opens one best shows them all)
       if wfile >= 1 and wfile <= 7 and wlabel % 10000 ~= 1 then
         local at = memory.readdword(CTX + 0xc) - 12
         local base = memory.readdword(SCRIPT)
-        for j, b in ipairs({ 0xff, 4, 0xdc, 7, 0xff, 6, 0xd8, 7, wfile + 1, 0, 0, 0 }) do
+        for j, b in ipairs({ 0xff, 4, 0xdc, 7, 0xff, 6, 0xd8, 7, tonumber(BOARD) or wfile + 1, 0, 0, 0 }) do
           memory.writebyte(base + at + j - 1, b)
         end
         memory.writedword(CTX + 0xc, at)
@@ -173,10 +269,35 @@ L.on_frame(function(n)
   elseif not wfile then
     reached = menu ~= nil or (not scene and memory.readdword(CTX + 8) ~= 0)
   end
+  if NAMES and reached then
+    for i, name in ipairs({ NAMES:match("^(%w+),(%w+)$") }) do
+      for j = 1, 9 do memory.writebyte(STATE + 0x204 + 0x20 * (i - 1) + j - 1, name:byte(j) or 0) end
+    end
+  end
   if NODES and reached and not noded and n >= arrived + 10 then
     noded = true
-    memory.writedword(GET_FLAG, 0xE3A00001)      -- mov r0, #1
-    memory.writedword(GET_FLAG + 4, 0xE12FFF1E)  -- bx lr
+    -- all but flag 600, "a slot of the diagram is empty": with it set, a diagram can never be answered
+    memory.writedword(GET_FLAG, 0xE3500F96)       -- cmp r0, #600
+    memory.writedword(GET_FLAG + 4, 0x13A00001)   -- movne r0, #1
+    memory.writedword(GET_FLAG + 8, 0x03A00000)   -- moveq r0, #0
+    memory.writedword(GET_FLAG + 12, 0xE12FFF1E)  -- bx lr
+  end
+  if DUMP and marks[n + 1] then L.dump_ram(marks[n + 1] .. ".bin") end  -- with the shot it takes a frame too long
+  if marks[n] then
+    L.shot(marks[n] .. ".png")
+    if n == lastMark then L.stop() end
+  end
+  if #steps > 0 then step_menu(n) end
+  if #pics > 0 then step_pics(n) end
+  -- draw only the frames before a shot: the rest of a long run costs a third of the time
+  if lastMark then
+    local near = false
+    for ahead = 0, LEAD do near = near or marks[n + ahead] ~= nil end
+    L.skip_render(not near)
+  elseif #steps > 0 then
+    L.skip_render(queued - n > LEAD)
+  elseif #pics > 0 then
+    L.skip_render(n < VIEW_START)
   end
   if #views > 0 then
     step_view(n)

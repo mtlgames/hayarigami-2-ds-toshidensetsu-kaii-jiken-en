@@ -3,17 +3,23 @@
 
     python -X utf8 tools/debug/textqa.py [--file ep0] [--from 0x..] [--to 0x..] [--jobs 8]
     python -X utf8 tools/debug/textqa.py --again      only the pages that did not match last time
+    python -X utf8 tools/debug/textqa.py --names WWWWWWWW,WWWWWWWW     the pages with a name in them, with this player
 
+A page that matched is not drawn again until something it is drawn with changes: its own bytes, arm9, the fonts, the
+keywords or this checker (OUT/passed.tsv; --all draws every page). The text is drawn at once, not typed out.
 Each line must stand at its place (x 8, 20 px a line; choices from x 36 on the bottom screen) with every pixel of its
 letters lit and dark pixels around them. Fails on a page that is not shown, not finished or different, writes them to
 OUT/bad.tsv (id, reason, shot) and keeps their shots, and one shot of every 50 that match. What it can't judge:
 the picture behind the text, and pages the viewer has to leave before a fade."""
 import argparse
 import concurrent.futures
+import hashlib
+import inspect
 import re
 import shutil
 import sys
 import time
+import traceback
 from pathlib import Path
 
 import numpy as np
@@ -21,6 +27,7 @@ from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.append(str(ROOT / "tools"))
+import build  # noqa: E402
 import latin  # noqa: E402
 import textfmt  # noqa: E402
 import view  # noqa: E402  (tools/debug is sys.path[0])
@@ -33,6 +40,11 @@ LIT, DARK = 150, 0.12  # brightest channel of a text pixel; share of pixels arou
 GAP = 18  # px a line may move down: a choice may open its box at several heights
 KEEP = 50
 CODE = re.compile(r"(\[[^\]]*\])")
+# pages the comparison cannot read, looked at instead: the tutorial's sample choice, over a white coat and half of it
+# on the bottom screen; and three pages caught while the screen shakes (02be): text whole, the picture some px lower
+BY_EYE = {"ep0:7124", "ep2:31c88", "ep3:2a3ac", "ep3:101f94"}
+# the staff rolls: pictures only (tour.py credits shows them); the talk after each is a page of its own
+ROLLS = {"ep3:1210", "new:ccfc"}
 
 
 def mask(text):
@@ -132,6 +144,24 @@ def compare(shot, message, y, words):
     return ""
 
 
+def common(rom, names):
+    """Hash of all a page is drawn and judged with, besides its own bytes."""
+    image = build.Image(Path(rom).read_bytes())
+    parts = [image.arm9, *(image.files[path] for path in sorted(latin.FONTS)), image.files["dat/keyword.dat"],
+             (names or "").encode()]
+    parts.append(repr(sorted(latin.glyphs().items())).encode())
+    # the comparison, not the rest of the tools: how a page got on screen does not change that it matched
+    parts += [inspect.getsource(f).encode() for f in (mask, layout, variants, drawn, compare)]
+    parts.append(repr((LEFT, CHOICE_LEFT, LINE, BRACKET, LIT, DARK, GAP)).encode())
+    return hashlib.sha1(b"".join(hashlib.sha1(part).digest() for part in parts)).digest()
+
+
+def cache_line(page, script, drawn_with):
+    """The line passed.tsv holds once this page, as it is now, has matched."""
+    text = textfmt.decode_message(script, page.at + 12, page.end).encode()
+    return page.id + "\t" + hashlib.sha1(drawn_with + script[page.at:page.end] + text).hexdigest()
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--file", choices=list(view.FILES))
@@ -140,33 +170,54 @@ def main():
     ap.add_argument("--again", action="store_true")
     ap.add_argument("--rom", type=Path, default=ROM)
     ap.add_argument("--out", type=Path, default=OUT)
-    ap.add_argument("--block", type=int, default=100, help="pages per emulator run")
-    ap.add_argument("--jobs", type=int, default=8)
+    ap.add_argument("--block", type=int, default=250, help="pages per emulator run")
+    ap.add_argument("--jobs", type=int, default=5)
+    ap.add_argument("--all", action="store_true", help="also the pages that matched before and have not changed")
+    ap.add_argument("--names", help="SURNAME,GIVEN of the player, at most 8 letters each")
     a = ap.parse_args()
+    settings = ["VIEW_SPEED=0"]
+    if a.names:
+        NAMES["0"], NAMES["1"] = a.names.split(",")
+        settings.append(f"NAMES='{a.names}'")
+        a.out = a.out.with_name(a.out.name + "_names")
     words, data, places = keyword_english(), view.scripts(a.rom), view.moved(a.rom)
-    listed = a.out / "bad.tsv"
+    listed, passed = a.out / "bad.tsv", a.out / "passed.tsv"
     only = {line.split("\t")[0] for line in listed.read_text(encoding="utf-8").splitlines()} if a.again else None
-    blocks, total = [], 0
+    drawn_with = common(a.rom, a.names)
+    known = set(passed.read_text(encoding="utf-8").splitlines()) if passed.exists() and not a.all else set()
+    blocks, total, lines, skipped = [], 0, {}, 0
     for key in [a.file] if a.file else view.FILES:
         offsets = [o for o in view.messages(key)[0] if a.lo <= o < a.hi and str(o) in places[key]]
-        todo = [p for p in view.pages(key, offsets, data[key], places) if only is None or p.id in only]
-        total += len(todo)
-        blocks += view.blocks(todo, a.block)
+        todo = [p for p in view.pages(key, offsets, data[key], places)
+                if p.id not in ROLLS and (only is None or p.id in only)]
+        if a.names:
+            todo = [p for p in todo if "[name:" in textfmt.decode_message(data[key], p.at + 12, p.end)]
+        for p in todo:
+            lines[p.id] = cache_line(p, data[key], drawn_with)
+        fresh = [p for p in todo if lines[p.id] not in known]
+        skipped += len(todo) - len(fresh)
+        total += len(fresh)
+        blocks += view.blocks(fresh, a.block)
+    print(f"{total} pages to draw, {skipped} matched before and have not changed", flush=True)
     shots = a.out / "shots"
     shutil.rmtree(shots, ignore_errors=True)
+    a.out.mkdir(parents=True, exist_ok=True)
     bad, seen, start = [], 0, time.time()
 
     def check(page, shot):
         message = textfmt.decode_message(data[page.key], page.at + 12, page.end)
-        y = int.from_bytes(data[page.key][page.at + 6:page.at + 8], "little")
+        # parts with commands only look the same kept or not; the staff rolls have 66 of them, too many to try each way
+        message = re.sub(r"\[c:006a:[^\]]*\](?:\[[^\]]*\])*?\[c:006b\]", "", message)
+        message = message.replace("§", "é")  # stored under that code (tools/latin.py)
+        y =int.from_bytes(data[page.key][page.at + 6:page.at + 8], "little")
         reasons = [compare(shot, m, y, words) for m in variants(message)]
-        return "" if "" in reasons else reasons[0]
+        return "" if "" in reasons or page.id in BY_EYE else reasons[0]
 
     def run(block):
         """[(page, reason, shot)] of one block, and the pages it did not get to."""
         out = shots / block[0].id.replace(":", "_").replace("#", "_p")
         shutil.rmtree(out, ignore_errors=True)
-        rc, shown, stuck, text = view.shoot(a.rom, block, out)
+        rc, shown, stuck, text = view.shoot(a.rom, block, out, *settings)
         found = []
         for n, page in enumerate(block[:shown], 1):
             shot = out / f"v{n:04d}.png"
@@ -185,9 +236,15 @@ def main():
         while running:
             done, running = concurrent.futures.wait(running, return_when=concurrent.futures.FIRST_COMPLETED)
             for job in done:
+                if job.exception():  # say so now: leaving the pool waits for every block that is still to run
+                    traceback.print_exception(job.exception())
+                    pool.shutdown(wait=False, cancel_futures=True)
+                    return 2
                 found, rest = job.result()
                 seen += len(found)
                 bad += [(p.id, reason, shot) for p, reason, shot in found if reason]
+                with passed.open("a", encoding="utf-8", newline="\n") as f:  # as it goes: a run that dies loses little
+                    f.writelines(lines[p.id] + "\n" for p, reason, _ in found if not reason)
                 if rest:
                     running.add(pool.submit(run, rest))
             print(f"{seen} of {total} pages, {len(bad)} to look at, {time.time() - start:.0f} s", flush=True)

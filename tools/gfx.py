@@ -12,6 +12,7 @@ error, so redraw both alike."""
 import argparse
 import concurrent.futures
 import re
+import math
 import struct
 import sys
 from pathlib import Path
@@ -26,6 +27,19 @@ import ndsgfx  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 ART = ROOT / "gfx" / "out"
 JP = ROOT / "work" / "gfx" / "jp"
+BOARD_SCALE = 0.98
+
+
+def on_paper(word, x, y, columns, rows, rect):
+    """Which pixels of the art inside rect (x0, y0, x1, y1) carry the lettering, so that the board shows the bitmap
+    `word` whole, its top left corner x, y px from the corner of the rect. columns, rows: Sheet.on_board."""
+    x0, y0, x1, y1 = rect
+    sx = columns[y0:y1, x0:x1] - columns[y0, x0] - x
+    sy = rows[y0:y1, x0:x1] - rows[y0, x0] - y
+    inside = (sx >= 0) & (sy >= 0) & (sx < word.shape[1]) & (sy < word.shape[0])
+    out = np.zeros(inside.shape, bool)
+    out[inside] = word[sy[inside], sx[inside]]
+    return out
 
 
 # Sprites moved before the pictures go in: {image: {(cell, sprite): (x, y, width, height, tile number)}}.
@@ -66,7 +80,8 @@ class Sheet:
         self.old = bytes(self.px)
         self.pal = ndsgfx.palette(self.sec[b"RLCN"])
         self.written = {}
-        self.cells = list(self._cells()) if b"RECN" in self.sec else [self._plain()]
+        self.sprites = []  # per cell: (left, top, width, height) of each sprite from the top one down, cell origin at 0
+        self.cells =list(self._cells()) if b"RECN" in self.sec else [self._plain()]
 
     def _plain(self):
         width = self.tw * 8 if self.tw not in (0, 0xFFFF) else 256
@@ -87,13 +102,15 @@ class Sheet:
         base, stride = 0x18 + off, 16 if attr & 1 else 8
         for i in range(count):
             n, _, first = struct.unpack_from("<HHI", ncer, base + i * stride)
-            where = {}
+            where, sprites = {}, []
+            self.sprites.append(sprites)
             for k in range(n):
                 a0, a1, a2 = struct.unpack_from("<HHH", ncer, base + count * stride + first + 6 * k)
                 if a0 >> 14 == 3:
                     continue
                 w, h = ndsgfx.OBJ_SIZES[a0 >> 14][a1 >> 14]
                 left, top = (a1 & 0x1FF ^ 0x100) - 0x100, (a0 & 0xFF ^ 0x80) - 0x80
+                sprites.append((left, top, w, h))
                 start = ((a2 & 0x3FF) << (mapping & 7)) * (64 if self.bpp == 4 else 32)
                 bank = 0 if a0 & 0x2000 or self.bpp == 8 else (a2 >> 12) * 16
                 flips = not a0 & 0x100
@@ -110,6 +127,19 @@ class Sheet:
             x0, y0 = min(x for x, _ in where), min(y for _, y in where)
             size = max(x for x, _ in where) - x0 + 1, max(y for _, y in where) - y0 + 1
             yield size, {(x - x0, y - y0): v for (x, y), v in where.items()}
+
+    def on_board(self, k):
+        """(columns, rows): where the logic board shows each pixel of the cell, as arrays [y, x]. The board puts every
+        sprite at 98% of its distance from the origin, rounded down, but draws it full size: where a gap closes, the
+        last column or row of one sprite lies under the next (measured on 28 plates, docs/re/graphics.md)."""
+        (width, height), where = self.cells[k]
+        x0, y0 = min(s[0] for s in self.sprites[k]), min(s[1] for s in self.sprites[k])
+        columns, rows = np.mgrid[0:height, 0:width][::-1]
+        for left, top, w, h in reversed(self.sprites[k]):
+            x, y = left - x0, top - y0
+            columns[y:y + h, x:x + w] = np.arange(w) + math.floor(left * BOARD_SCALE) - math.floor(x0 * BOARD_SCALE)
+            rows[y:y + h, x:x + w] = np.arange(h)[:, None] + math.floor(top * BOARD_SCALE) - math.floor(y0 * BOARD_SCALE)
+        return columns, rows
 
     def shown(self, spots):
         """RGBA of one place: the first sprite whose pixel is not 0."""

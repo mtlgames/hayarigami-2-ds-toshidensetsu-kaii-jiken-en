@@ -43,6 +43,7 @@ SHOTS = {
     "menu_name": ("menu_name", "", False, 3000),
     "name_ask": ("menu_name", "-:60;start:6;-:80;left:6;-:30;a:6;-:300;start:6;-:80;left:6;-:30;a:6;-:300", False, 3950),
     "db": ("menu_db", "", False, 3000),
+    "db_chapter": ("menu_db", "", True, 3000),
     "db_entry": ("menu_db_entry", "", False, 3500),
     "sound": ("title_sound", "", True, 2500),
     "sound_late": ("title_sound", "right:6;-:60;right:6;-:60;right:6;-:60;down:6;-:20;down:6;-:60", True, 2800),

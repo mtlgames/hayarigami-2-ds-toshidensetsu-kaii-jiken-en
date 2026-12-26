@@ -57,7 +57,7 @@ def grown(entry):
     return "English " + entry.jp
 
 
-@pytest.mark.parametrize("name", [*textfmt.SCRIPTS.values(), "logic", "occult", "keyword"])
+@pytest.mark.parametrize("name", [*textfmt.SCRIPTS.values(), *sorted(textfmt.DATA.keys() - {"chapter"})])
 def test_longer_strings_rebuild(sources, name):
     source = sources[name]
     repl = {e.id: grown(e) for e in source.entries if not e.max}

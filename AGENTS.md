@@ -11,6 +11,8 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayarigami2_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/hayarigami2_en.nds --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 2800 --sheet` (scenes: `tools/debug/scenes.tsv`; add `--debugger` if the emulator crashes; never ask the user to play to a scene)
 - All scenes: `python -X utf8 tools/debug/regen.py [--rom build/hayarigami2_en.nds]` (states + proof shots in `work/states/`); string viewer `tools/debug/view.py <file>:<hex>`; save editor `tools/debug/save.py` (`docs/re/debug.md`)
+- QA gate:  `python -X utf8 tools/qa_check.py` (phase 8: smoke, visual verdicts, text coverage, centred boxes; about a minute, reads what the next line's tools made)
+- QA runs:  after a text change `tools/debug/textqa.py` (every message page against its text; only what changed) and `tools/debug/menuqa.py [kind]`; after any change `tools/debug/tour.py [NAME ..]`, then `--log`, then the skill's `qa_gate.py init/todo` and `vqa.py` (`docs/visual-qa-brief.md`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify, written in phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)

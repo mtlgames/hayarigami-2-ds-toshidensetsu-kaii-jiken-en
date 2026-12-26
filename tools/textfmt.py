@@ -484,6 +484,29 @@ class Keywords:
         return bytes(table + pool) + self.data[self.pool_end:]
 
 
+# ---- dat/Selecter.dat: the chapters ----
+
+class Chapters:
+    """u32 count, u32 offsets of 0x4C-byte records: 32-byte XOR title, 16-byte XOR short title, label ids. The title is
+    drawn in the database list, after the file number (0203a638 copies it); no code reads the short one."""
+
+    TITLE = 32
+
+    def __init__(self, data):
+        self.data = data
+        count = struct.unpack_from("<I", data, 0)[0]
+        self.offsets = struct.unpack_from(f"<{count}I", data, 4)
+        self.spans = [(at, at + self.TITLE + 16) for at in self.offsets]
+        self.entries = [Entry(f"chapter:{i}", "db_chapter", decode(xor(data[at:at + self.TITLE].split(b"\0")[0])),
+                              self.TITLE - 1) for i, at in enumerate(self.offsets)]
+
+    def build(self, repl):
+        out = bytearray(self.data)
+        for entry, at in zip(self.entries, self.offsets):
+            out[at:at + self.TITLE] = field(xor(encode(repl.get(entry.id, entry.jp))), self.TITLE)
+        return bytes(out)
+
+
 # ---- arm9: system messages, menus, names, sound-room titles ----
 
 # (first title, record size, title field, records, box): sound room and side stories, strings found by no pointer
@@ -571,9 +594,7 @@ SCRIPTS = {"op": "opening", "ep0": "episode0", "ep1": "episode1", "ep2": "episod
            "kagome": "ex_kagome", "kogure": "ex_kogure", "yuuka": "ex_yuuka", "domyouji": "ex_domyouji",
            "new": "ex_newstory", "sukima": "sukima"}
 DATA = {"logic": ("dat/Logic.dat", Logic), "occult": ("dat/OccultFile.dat", Occult),
-        "keyword": ("dat/keyword.dat", Keywords)}
-# Not text: dat/Selecter.dat holds 10 chapter titles (XOR), but the only code that reads them (0203a63c) has no
-# caller; the scenario select draws them as graphics.
+        "keyword": ("dat/keyword.dat", Keywords), "chapter": ("dat/Selecter.dat", Chapters)}
 
 
 def sources(image):

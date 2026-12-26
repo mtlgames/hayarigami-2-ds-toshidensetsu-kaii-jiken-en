@@ -61,8 +61,8 @@ X confirms the board and raises the yes/no question. Records of `Logic.dat` topi
 
 ## Not text
 
-- `dat/Selecter.dat`: chapter titles no code draws (the function that copies them has no caller); the scenario select
-  uses graphics.
+- `dat/Selecter.dat`, the 16-byte short titles: no reader found among the functions that use the chapter table (static).
+  The 32-byte titles are text: the database list draws them (`script/chapter.tsv`); the scenario select uses graphics.
 - Keyword readings: kana printed over a name; dropped once the keyword is translated.
 - `arm9:69844`: a file-error format that is never drawn. Digits, separators and blanks the code counts with.
 - `arm9:6b46c` ("yes no") is measured, never drawn: it sets the pop-up's smallest width.

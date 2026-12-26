@@ -76,6 +76,12 @@ def test_choices_have_their_own_box():
         insert.wrap_message("Hm.[n]" + choice * 4 + "[e]")
 
 
+def test_first_choice_opens_a_line():
+    choice = "[choice:01000000]The first one[/choice][choice:02000000]The second[/choice][e]"
+    assert insert.wrap_message("Which?[c:0193:80]" + choice) == "Which?[c:0193:80][n]" + choice
+    assert insert.wrap_message("Which?[n][c:0193:80]" + choice) == "Which?[n][c:0193:80]" + choice
+
+
 def test_crowded_choices_leave_fewer_lines_above():
     line = "abcdefghijklmnopqrstuvwxyzabcdefghijklm"
     choice = "[choice:01000000]" + "abcdefghijklmnopqrstuvwxyzabcde" + "[/choice]"
