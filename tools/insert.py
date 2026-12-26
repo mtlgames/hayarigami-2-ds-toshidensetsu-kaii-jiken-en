@@ -34,6 +34,7 @@ BOX = {"logic_topic": (228, 2), "logic_slot": (150, 1), "question": (184, 1), "k
        "notice_bottom": (164, 1)}
 CODE = re.compile(r"(\[[^\]]*\])")
 BREAKS = ("[n]", "[w]", "[p]", "[np]", "[e]")
+KEYWORD_END = re.compile(r"\[var:[^\]]*\](\[[^\]]*\])*$")
 MOVE = "[c:00d4:"  # moves the text elsewhere (the choice shown in episode 0's tutorial): a new line for the wrap
 
 
@@ -137,6 +138,7 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
         row = 1 if code in ("[np]", "[p]", "[e]") else row + 1
 
     pieces = atoms(text, words or {})
+    soft, shut = [], False  # where `out` breaks a line only for want of room; the last piece ended in a keyword
     ended, opened = None, 0  # piece after the page's last full sentence (from its second line on); first of this line
     for i, ((size, piece), (_, after)) in enumerate(zip(pieces, pieces[1:] + [(None, "")])):
         if size is None:
@@ -168,6 +170,9 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
         if piece == " ":
             gap += latin.SPACE
             continue
+        if gap == latin.SPACE and x and (piece.startswith("[var:") or shut):
+            gap = 0  # a keyword stands between fullwidth brackets, which bring half a cell of space of their own
+        shut = bool(KEYWORD_END.search(piece))
         if size > room:
             raise Fit(f"{size} px word in a {room} px line: {piece}")
         if x and x + gap + size > room:
@@ -177,6 +182,7 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
                     head = "".join(p for _, p in pieces[:at]).rstrip(" ")
                     rest = "".join(p for _, p in pieces[at:]).lstrip(" ")
                     return wrap_message(f"{head}[np]{rest}", words, line, lines)
+            soft.append(len(out))
             newline("[n]")
             opened = i
         out.append(" " * (gap // latin.SPACE))
@@ -186,13 +192,37 @@ def wrap_message(text, words=None, line=LINE, lines=LINES):
             ended = i + 1
     if picked and picked > CHOICES:
         raise Fit(f"{picked} lines of choices, the box holds {CHOICES}")
-    wrapped = "".join(out)
+    wrapped = "".join(company(out, soft))
     if any(crowded(page) for page in re.split(r"\[np\]|\[p\]", wrapped)):
         # shorter pages; above choices that leaves fewer of the message's lines on the screen with them
         if lines == 1:
             raise Fit(f"more than {GLYPHS} letters or {ENTRIES} characters on one page")
         return wrap_message(text, words, line, lines - 1)
     return wrapped
+
+
+def company(out, soft):
+    """No line of a single word at the end of a paragraph: the last word of the line above comes down to it. out: what
+    wrap_message collected (spaces and pieces in turns); soft: the places of its own [n]."""
+    out = list(out)
+
+    def is_break(code):
+        return code in BREAKS or code.startswith(("[choice:", MOVE)) or code == "[/choice]"
+
+    def words(a, b):
+        return [i for i in range(a, b) if CODE.sub("", out[i]).strip() or "[name:" in out[i] or "[var:" in out[i]]
+
+    for at in reversed(soft):
+        if out[at] != "[n]":
+            continue  # a page turn
+        end = next((i for i in range(at + 1, len(out)) if is_break(out[i])), len(out))
+        start = next((i + 1 for i in range(at - 1, -1, -1) if is_break(out[i])), 0)
+        above = words(start, at)
+        pair = "".join(out[i] for i in above[-1:] + words(at + 1, end))
+        size = latin.text_width(CODE.sub("", pair)) + 120 * len(re.findall(r"\[(?:name|var):", pair))
+        if len(words(at + 1, end)) == 1 and len(above) >= 4 and out[above[-1] - 1] == " " and size < CHOICE:
+            out[at], out[above[-1] - 1] = " ", "[n]"
+    return out
 
 
 def crowded(page):

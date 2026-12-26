@@ -42,6 +42,14 @@ Standing non-bugs, `ok`:
 - names cut by the edge of the screen on the logic board: the board is larger than the screen and scrolls. The `board_`
   sheets show it window by window, overlapping, so each name is whole in some tile; their keyword slots are empty;
 - "Keyword   Slot   Select Mode" with wide gaps (sprites at fixed places), and `ask_answer`'s headings "Deduction 1";
+- a message page that ends mid-sentence when the sentence is longer than the page and goes on on the next one;
+- choices and lists aligned to the left, the Music Volume label aligned to the right, `[Off]` where the original has it;
+- the `*` that fill the empty letters of the name entry;
+- scribbles that stand for print nobody can read in the original either (small print of the theatre poster, pages and
+  spines of books, the address on a card, notices on a wall);
+- "Detective Kogure" beside "Officer Kogure" or "Sergeant Kogure": the Japanese uses different titles there too;
+- where a sheet has two halves, the left one is the English build and the right one the Japanese original. Japanese in
+  the right half is never an issue;
 - the save slots' preview line, which stops mid-sentence (the game stores a fixed number of letters);
 - the red letter in a database heading (the game's own style), and "…" at the end of a long title in a pop-up;
 - "Collected 000%" and "Class D" beside a full list: the tour forces the lists open without playing;

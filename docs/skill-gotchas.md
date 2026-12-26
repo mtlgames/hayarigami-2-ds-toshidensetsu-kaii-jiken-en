@@ -23,3 +23,7 @@ One line each: the skill reference file it belongs in, then the fact.
 - `emulator-qa.md` §Hooks: `ThreadPoolExecutor` hides a worker's exception until its result is read, so a long run goes on without it; read results as they complete and stop at the first exception.
 - `emulator-qa.md` §DeSmuME: a full `L.dump_ram` and a `L.shot` in one frame run over the Lua instruction limit and end the run with "Lua frame advance functions are not yet implemented"; dump a frame earlier.
 - `translation.md` §Review: a mistyped id in a fix line passes every check and overwrites a neighbour's line. Before the polish pass, compare each entry with the translator's first output and its neighbours'; file the Minors with `qa_gate.py verdict --polish` as each review returns (batch-review Minors were left in transcripts).
+- emulator-qa.md §Visual QA: a paired sheet (EN|JP side by side) is shrunk to the width the model reads; use one column of 2x pixels per ROM, or small text is misread.
+- graphics.md §Survey: read the art brightened and at full size, not as thumbnails: dark pictures hid seven legible signs, second cells and animations two more.
+- graphics.md §Edit and re-import: pictures drawn from script text (titles, terms) go stale when the text changes; give the generator a --check and run it in the gate.
+- emulator-qa.md §Debug tool: setting every story flag to open all lists can also block a flow (a flag may mean "slot is empty"); clear those flags in the warp.

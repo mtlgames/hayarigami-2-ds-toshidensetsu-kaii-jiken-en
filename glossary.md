@@ -24,6 +24,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 小暮 | Kogure | | | |
 | 小暮巡査部長 | Sergeant Kogure | | | |
 | 小暮巡査 | Officer Kogure | | in his own story | |
+| 小暮刑事 | Detective Kogure | | | |
 | 犬童蘭子 | Ranko Indou | | F, office chief | Inudou, Indo |
 | 犬童 | Indou | | F | Inudou, Indo |
 | 犬童警部 | Inspector Indou | | | |

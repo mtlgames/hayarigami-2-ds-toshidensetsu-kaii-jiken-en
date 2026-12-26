@@ -45,6 +45,7 @@ CARDS = {
     "ci8060": ("Kagome", ["Zashiki-warashi"], None),
 }
 TAB = "Overall Rating"
+CLASS_AT = 172  # the game lays the class mark (ci92xx) over the card's lower band from x 174 on
 
 STAMPS = {"ci9104": "PASS", "ci9105": "FAIL"}
 CLASSES = {"ci9200": "S", "ci9201": "A", "ci9202": "B", "ci9203": "C", "ci9204": "D", "ci9205": "-"}
@@ -131,18 +132,21 @@ def cards():
 
         small_mask = line_mask(small, 14)[0]
         left_of = 18 + small_mask.shape[1] + 8  # where a title to the right of the small line starts
-        room = 227 - left_of
-        size = next((s for s in (22, 21, 20, 19, 18) if max(line_mask(t, s)[0].shape[1] for t in title) <= room), 0)
-        beside = bool(size)
-        if not beside:  # the small line goes above, the title gets the whole lower band
-            size = next(s for s in (22, 21, 20, 19, 18)
-                        if max(line_mask(t, s)[0].shape[1] for t in title) <= 227 - 18)
+        ends = [227, CLASS_AT][-len(title):]  # how far each line may go
+
+        def fits(s, start):
+            return all(start + line_mask(t, s)[0].shape[1] <= end for t, end in zip(title, ends))
+
+        sizes = (22, 21, 20, 19, 18, 17, 16)
+        beside = len(title) == 2 or fits(20, left_of)
+        # else the small line goes above, and the title gets the lower band up to the class mark
+        size = next(s for s in sizes if fits(s, left_of if beside else 18) and (beside or s <= 20))
         stone(a, place(a.shape[:2], small_mask, 18 if beside else 70, 57 if beside else 32), name + "s")  # above: clear of the tab
         x0 = left_of if beside else 18
         for i, string in enumerate(title):
             mask = line_mask(string, size)[0]
             x = x0 + (i * 14 if beside else 0)  # the second line steps in, as the Japanese does
-            x = min(x, 227 - mask.shape[1])
+            x = min(x, ends[i] - mask.shape[1])
             baseline = (39 + i * 20) if len(title) == 2 else 57
             m = place(a.shape[:2], mask, x, baseline)
             stone(a, m, f"{name}{i}")

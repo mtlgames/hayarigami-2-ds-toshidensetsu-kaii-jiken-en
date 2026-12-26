@@ -60,8 +60,8 @@ LABELS = {
     "select002": [
         ((141, 28, 207, 42), "Total Read", (120, 27, 204, 42), "right", "small"),
         ((16, 42, 240, 57), "Select a scenario to play.", (10, 41, 246, 56), "center", "small"),
-        ((38, 107, 125, 137), "Best Rating", (46, 114, 126, 129), "center", "small"),
-        ((45, 139, 108, 156), "Read", (56, 139, 108, 156), "center", "small"),
+        ((48, 119, 111, 137), "Best Rating", (40, 121, 120, 136), "center", "small"),
+        ((57, 138, 106, 156),"Read", (54, 138, 106, 155), "center", "small"),
     ],
     "sukima001": [
         ((138, 3, 190, 20), "Collected", (130, 3, 187, 20), "right", "small"),
@@ -75,7 +75,16 @@ EDGES = {
     # the tilted picture frame, each edge fitted to its pixels seen between the old letters (upper left, lower left,
     # lower right), and the straight edge behind the heading (y = 0.614 x - 24.29)
     # (the widths take in the dark strip and the dim second line that run beside each edge)
-    "bg5560": (((53, 95.2), (96.6, 75), 9), ((53.8, 98.2), (96.9, 135.1), 11), ((102.6, 135.2), (173.9, 94), 11),
+    # the ladder's rails and rungs, the shelf boards and the edge of the floor behind the labels
+    "select002": (((77.3, 116), (82.6, 166), 3), ((18, 134.7), (79, 131.3), 3.2), ((17.5, 151.2), (80.5, 147), 2.2),
+                  ((17.5, 153.3), (80.5, 149), 1.6), ((84, 141), (104.5, 137.3), 0), ((101, 115), (117, 128.5), 3.5),
+                  ((19, 122.3), (78, 118.6), 0), ((105.8, 131.5), (118, 147), 0), ((48, 133), (48, 118), 0),
+                  ((104.5, 134), (117.5, 150.5), 4.5), ((116.5, 36), (116.5, 152), 3),
+                  ((25.2, 36), (22, 72), 3), ((66.8, 36), (70, 63), 2.5), ((0, 51), (23, 52), 1.6),
+                  ((26, 52.5), (68, 53), 1.6), ((27, 44.2), (66, 45), 1.6), ((26, 57), (82, 57), 0),
+                  ((97.5, 50), (97.5, 98), 2), ((82.5, 47), (82.5, 72), 2), ((117.5, 45), (130, 38), 2),
+                  ((161.5, 30), (161.5, 62), 2), ((165.8, 30), (165.8, 62), 2.5)),
+    "bg5560": (((53, 95.2), (96.6, 75), 9),((53.8, 98.2), (96.9, 135.1), 11), ((102.6, 135.2), (173.9, 94), 11),
                ((39, -0.3), (119, 48.8), 0)),
 }
 CEILING = {"bg5560": 130}  # no red brighter than this is copied into a filled area: only the frame's edges are

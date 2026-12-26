@@ -9,6 +9,7 @@
 A run is one cold boot with its own shots (OUT/_run/<name>/); its sheets are OUT/<name>_N.png, laid out alike for both
 ROMs. A run made with this ROM and this route is not made again. The text of messages is textqa.py's job, not a tour's."""
 import argparse
+import concurrent.futures
 import hashlib
 import json
 import re
@@ -35,7 +36,7 @@ WARP = ROOT / "tools" / "debug" / "warp.lua"
 SAVES = ROOT / "work" / "saves"
 WIDE = "WWWWWWWW"  # the widest name the name entry allows
 CRASH = 0xC0000005  # DeSmuME's JIT dies on some screens: those runs are made again with the interpreter
-BOTTOM = (0, 192, 256, 192)
+TOP, BOTTOM = (0, 0, 256, 192), (0, 192, 256, 192)
 BOARDS = {"ep0": 2, "ep1": 3, "ep2": 4, "ep3": 5, "kagome": 6, "kogure": 7, "yuuka": 8}  # warp.lua's BOARD
 BOARD_SCENE = "ep0_19981"  # opens a board after one message; the other files' board scenes open theirs only at times
 OPEN_BOARD = "-:200;a:6;-:150;a:6;-:180;"  # past the message in front of a board
@@ -48,12 +49,16 @@ def shot(name):
     return f"!{name}:0;"
 
 
-def run(scene, after="", nodes=False, names=None, crop=None, cols=2, per=4, sav=None, pics=(), frames=0, pair=True,
+def run(scene, after="", nodes=False, names=None, crop=None, cols=None, per=None, sav=None, pics=(), frames=0, pair=True,
         board=None, steps=()):
-    return dict(scene=scene, after=after, nodes=nodes, names=names, crop=crop, cols=cols, per=per, sav=sav,
-                pics=list(pics), frames=frames, pair=pair, board=board, steps=list(steps))
+    """A sheet must be readable at the reviewer's size, DS pixels doubled and about 1540 px across: a run with a twin
+    from the original (pair) gets one column, as vqa.py puts the two sheets side by side; one without gets three."""
+    return dict(scene=scene, after=after, nodes=nodes, names=names, crop=crop, cols=cols or (1 if pair else 3),
+                per=per or (2 if pair else 6), sav=sav, pics=list(pics), frames=frames, pair=pair, board=board,
+                steps=list(steps))
 
 
+LAYOUT = ("crop", "cols", "per", "pair")  # what only the sheets depend on
 VIEW_AT = 0xF81B6  # in arm9 RAM: the board's scroll position, x and y (u16 each); the game keeps it within the board
 WINDOW = (0, 205, 256, 163)  # the part of the bottom screen that shows the board
 STEP_X, STEP_Y = 176, 144  # less than the window by a name plate: each one is whole in some shot
@@ -67,14 +72,14 @@ def board(number):
         for column in range(COLUMNS):
             at = struct.pack("<HH", column * STEP_X, row * STEP_Y).hex()
             steps.append(f"A{VIEW_AT:x}={at}|-:30|r{row}c{column}")
-    return run(BOARD_SCENE, OPEN_BOARD, nodes=True, board=number, steps=steps, crop=WINDOW, cols=4, per=12)
+    return run(BOARD_SCENE, OPEN_BOARD, nodes=True, board=number, steps=steps, crop=WINDOW, per=12, pair=False)
 
 
 def modes(number):
     """A board's keyword slots, its notes and the zoom."""
     out = OPEN_BOARD + "l:6;-:90;" + shot("s1_out") + "r:6;-:90;" + shot("s2_in") + "y:6;-:90;" + shot("s3_slot")
     out += "a:6;-:90;" + shot("s4_list") + "b:6;-:60;y:6;-:90;" + shot("s5_notes")
-    return run(BOARD_SCENE, out, nodes=True, board=number, cols=3, per=6)
+    return run(BOARD_SCENE, out, nodes=True, board=number, pair=False)
 
 
 def goto_file(n):
@@ -93,7 +98,7 @@ def database(first, count):
     for n in range(first, first + count):
         out += shot(f"f{n + 1:03d}a") + "a:6;-:150;" + shot(f"f{n + 1:03d}b") + "down:900;-:12;" + shot(f"f{n + 1:03d}c")
         out += "b:6;-:130;" + next_file(n)
-    return run("menu_db", out, nodes=True, crop=BOTTOM, cols=3, per=12)
+    return run("menu_db", out, nodes=True, crop=BOTTOM, per=12, pair=False)
 
 
 def typed(word):
@@ -136,10 +141,9 @@ def runs():
         out[f"board_{key}"], out[f"modes_{key}"] = board(number), modes(number)
     for first in range(0, FILES, 20):
         out[f"db_{first + 1:03d}"] = database(first, 20)
-        out[f"db_{first + 1:03d}"]["pair"] = first == 0  # one page of the original's list and articles is enough
     pics = pictures()
     for i in range(0, len(pics), 27):
-        out[f"pics_{i // 27 + 1}"] = run("ep0_10001", pics=pics[i:i + 27])
+        out[f"pics_{i // 27 + 1}"] = run("ep0_10001", pics=pics[i:i + 27], crop=TOP, per=4)
     menu = {n: "" for n in scenes.menu_names()}
     for name in menu:
         nodes = name in ("menu_select", "title_sound")
@@ -154,11 +158,11 @@ def runs():
     # the side stories, all sixteen
     out["sukima_all"] = run("menu_select", "-:200;" + shot("a_notice") + "a:6;-:300;" + shot("b_notice") + "a:6;-:160;" +
                             shot("c_select") + "left:6;-:120;" + shot("d_side") + "a:6;-:260;" + "".join(
-                                shot(f"e{n:02d}") + "down:6;-:40;" for n in range(1, 17)), nodes=True)
+                                shot(f"e{n:02d}") + "down:6;-:40;" for n in range(1, 17)), nodes=True, pair=False)
     # the scenario select, every chapter
     out["select_all"] = run("menu_select", UNLOCKED + "".join(
         shot(f"s{n:02d}") + "right:6;-:120;" for n in range(1, 11)) + "a:6;-:200;" + shot("t_in") + "down:6;-:60;" +
-        shot("u_in") + "down:6;-:60;" + shot("v_in"), nodes=True)
+        shot("u_in") + "down:6;-:60;" + shot("v_in"), nodes=True, pair=False)
     out["option_all"] = run("menu_option", "".join(shot(f"o{n:02d}") + "down:6;-:30;" for n in range(1, 9)) + "a:6;-:120;" +
                             shot("p") + "b:6;-:120;" + shot("q"))
     out["title_option_all"] = run("title_option", "".join(shot(f"o{n:02d}") + "down:6;-:30;" for n in range(1, 9)) +
@@ -166,7 +170,7 @@ def runs():
     # what the script itself asks: a board's answer with its verdicts, saving after a chapter, the names in the prologue
     out["ask_answer"] = run(BOARD_SCENE, OPEN_BOARD + "x:6;-:200;" + shot("wait") + "-:150;" + shot("ask") + "left:6;-:30;" +
                             shot("yes") + "a:6;-:200;" + "".join(shot(f"v{n:02d}") + "-:60;" for n in range(1, 6)) + "".join(
-        shot(f"v{n:02d}") + "a:6;-:75;" for n in range(6, 30)), nodes=True, board=2, cols=4, per=8)
+        shot(f"v{n:02d}") + "a:6;-:75;" for n in range(6, 30)), nodes=True, board=2, pair=False)
     out["ask_save"] = run("ep3_47099", "-:200;" + shot("q"))
     out["ask_name"] = run("op_2", "a:5;-:75;" * 50 + "-:300;" + shot("surname") + "start:6;-:90;" + shot("sure") +
                           "left:6;-:30;a:6;-:300;" + shot("given") + "start:6;-:90;" + shot("sure2"))
@@ -174,9 +178,9 @@ def runs():
     out["ask_secret"] = run("op_2", "a:5;-:75;" * 50 + "-:300;" + typed("Domyoji") + shot("surname") +
                             "start:6;-:90;left:6;-:30;a:6;-:300;" + typed("Akihiko") + shot("given") +
                             "start:6;-:90;left:6;-:30;a:6;-:300;" + "".join(
-        shot(f"x{n:02d}") + "a:5;-:75;a:5;-:75;" for n in range(1, 15)), cols=4, per=8, pair=False)
+        shot(f"x{n:02d}") + "a:5;-:75;a:5;-:75;" for n in range(1, 15)), pair=False)
     out["menu_walk"] = run("menu", "".join(shot(f"w{n:02d}") + "down:6;-:30;" for n in range(1, 6)) + "right:6;-:30;" +
-                           "".join(shot(f"w{n:02d}") + "down:6;-:30;" for n in range(6, 11)), cols=4, per=8)
+                           "".join(shot(f"w{n:02d}") + "down:6;-:30;" for n in range(6, 11)), pair=False)
     out["menu_stop_name"] = run("menu_name", "select:6;-:120;" + shot("a"))
     opened = "a:6;-:200;b:6;-:200;x:6;-:90;t48,47:10;-:60;a:12;-:300;"  # from a game just saved to the delete screen
     out["delete_data"] = run("menu_saved", opened + shot("a") + "a:6;-:150;" + shot("b") + "left:6;-:20;a:6;-:300;" +
@@ -197,9 +201,12 @@ def runs():
     for name in ("chapters_1", "chapters_2", "chapters_3", "chapters_4"):
         out[f"slots_{name}"] = run("title_load", "-:30;" + shot("a") + "down:6;-:40;" + shot("b") + "down:6;-:40;" + shot("c"),
                                    sav=name)
+    # an animation with words in it: the video recorder's blue screen (anime0701)
+    out["video"] = run("ep1_22501", "-:60;" + "a:5;-:75;" * 34 + "".join(
+        "a:5;-:75;" + shot(f"v{n}") for n in range(1, 13)), pair=False)
     # the staff rolls run 18,000 frames
-    out["credits"] = run("ep3_6001", "".join("-:260;" + shot(f"c{n:02d}") for n in range(1, 73)), per=8, cols=4)
-    out["credits_new"] = run("new_7000", "".join("-:260;" + shot(f"c{n:02d}") for n in range(1, 73)), per=8, cols=4)
+    rolls = "".join("-:260;" + shot(f"c{n:02d}") for n in range(1, 73))
+    out["credits"], out["credits_new"] = run("ep3_6001", rolls, pair=False), run("new_7000", rolls, pair=False)
     # chapter openings, played by pressing A: no twin, the pages differ
     for scene in scenes.scenes():
         if scene not in (BOARD_SCENE, "ep3_6001", "new_7000"):
@@ -262,6 +269,9 @@ def shots_wanted(r):
 
 def sheets(name, r, folder, out):
     """The run's shots, in order, on sheets of r['per']."""
+    done, layout = folder / "layout", json.dumps([r[k] for k in LAYOUT])
+    if done.exists() and done.read_text() == layout and done.stat().st_mtime > (folder / "done").stat().st_mtime:
+        return
     for old in out.glob(f"{name}_[0-9][0-9].png"):
         old.unlink()
     wanted = shots_wanted(r)
@@ -271,7 +281,10 @@ def sheets(name, r, folder, out):
                "--out", str(out / f"{name}_{i // r['per'] + 1:02d}.png")]
         if r["crop"]:
             cmd += ["--crop", ",".join(map(str, r["crop"]))]
+        if r["pair"]:  # three columns are doubled by vqa.py
+            cmd += ["--zoom", "2"]
         subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL)
+    done.write_text(layout)
 
 
 def main():
@@ -300,7 +313,8 @@ def main():
     start = time.time()
 
     def key(name):
-        return hashlib.sha1((sha1 + json.dumps(todo[name], sort_keys=True)).encode()).hexdigest()
+        route = {k: v for k, v in todo[name].items() if k not in LAYOUT}
+        return hashlib.sha1((sha1 + json.dumps(route, sort_keys=True)).encode()).hexdigest()
 
     def one(name):
         r, folder = todo[name], out / "_run" / name
@@ -315,14 +329,19 @@ def main():
         if rc or missing:
             print(f"{name}: exit {rc}, no {' '.join(missing[:5])}", flush=True)
             return rc or 1
-        if not a.log:
-            sheets(name, r, folder, out)
         print(f"{name}: {len(shots_wanted(r))} shots, {time.time() - start:.0f} s", flush=True)
         return 0
 
     done = pool.run_pool(list(todo), one, workers=a.jobs, key=key, marker=lambda n: out / "_run" / n / "done",
                          cost=lambda n: frames_of(todo[n]["after"]) * (3 if todo[n]["nodes"] else 1))
     bad = {n: r for n, r in done.items() if r not in ("ok", "skipped")}
+    if not a.log:
+        with concurrent.futures.ThreadPoolExecutor(6) as laying:
+            list(laying.map(lambda n: sheets(n, todo[n], out / "_run" / n, out), [n for n in done if n not in bad]))
+    if a.jp and not a.names:  # a twin nobody asks for any more would still be put beside the English
+        for old in out.glob("*_[0-9][0-9].png"):
+            if old.stem[:-3] not in todo:
+                old.unlink()
     print(f"{len(done) - len(bad)} of {len(done)} runs ok, {time.time() - start:.0f} s" + "".join(
         f"\n{n}: {r}" for n, r in bad.items()))
     return 1 if bad else 0

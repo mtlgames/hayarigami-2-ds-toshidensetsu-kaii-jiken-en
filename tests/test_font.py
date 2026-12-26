@@ -96,6 +96,18 @@ def test_closing_codes_stay_on_the_last_page():
     assert insert.wrap_message(full + "[w]five[p]") == full + "[np]five[p]"
 
 
+def test_no_word_alone_on_the_last_line():
+    text = "I looked at the number on the screen and hesitated a little, but in the end I decided to answer."
+    assert insert.wrap_message(text + "[p]").endswith("I decided[n]to answer.[p]")
+    assert insert.wrap_message("Too few.[n]words[p]") == "Too few.[n]words[p]"  # the translator's own break stays
+
+
+def test_keyword_brackets_bring_their_own_space():
+    words = {1: "almost lovers"}
+    out = insert.wrap_message("You could call them [var:0100] if you like.[p]", words)
+    assert out == "You could call them[var:0100]if you like.[p]"
+
+
 def test_leading_spaces_stay():
     assert insert.wrap_message("   A friend of a friend[n]  told me[p]") == "   A friend of a friend[n]  told me[p]"
 

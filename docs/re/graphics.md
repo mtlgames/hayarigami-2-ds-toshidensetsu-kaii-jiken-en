@@ -54,7 +54,12 @@ board. Script pictures (`ci`, `bg`) are drawn pixel for pixel.
 | ci2600, bg1410, bg1411 | maps |
 | ci2015, ci2875, ci2880, ci2885, bg1285-1286, bg1296-1297 | room, door and elevator signs, police notebook |
 | ci2045, ci2115, ci2205, ci2365, ci2395, ci2605, ci2610, ci2690, ci2705, bg1270, bg3000 | printed pages, letter, drink cans, book spines and covers, product box, manuscript, poster |
-| other bg*, ci2470, ci2484, ci2370, ci3020-3030, ci9000 | unreadable background signage and device art: keep |
+| bg0105.1 | the archive's door plaque 警察史編纂室 (these signs were missed by the survey: dark art hides lettering, and only thumbnails were read; `tools/gfx_signs.py`) |
+| bg0125-0127, bg0130-0132 | 鴨根大学付属病院 on the hospital's canopy; 2号棟 over its reception |
+| bg0240-0241, bg1255, bg1300-1302 | gate 須未乃大学, gravestone 曽我家代々之墓, theatre front 劇団千年紀 |
+| bg0300, bg1740 | bus stop 子倉山 (not in the script; read Kokurayama), barrier 安全第一 |
+| anime0701.11 | ビデオ1 on the video recorder's blue screen; only the tiles under the lettering are its own (48 x 16 px) |
+| other bg*, ci2470, ci2484, ci2370, ci3020-3030, ci9000 | unreadable background signage and device art, charms (bg1265, ci2010): keep. Every picture was read again, brightened, in phase 8 |
 
 ## Where each is seen in the game (`tools/debug/tour.py`, cold boots; reviewed in phase 8)
 
@@ -67,6 +72,11 @@ board. Script pictures (`ci`, `bg`) are drawn pixel for pixel.
 | oftx (term headers) | `db_001` to `db_181`, all 200 |
 | logic002/003, lp plates, places and photos | `board_*` (whole boards), `modes_*`, `ask_answer` |
 | anime0007 (Courage gauge) | message pages of `textqa.py`, `flow_*` |
+| anime0701 (video screen), bg0105.1 (door plaque) | `video`; `flow_sukima_116` |
+
+Labels made of several sprites (the credits' role and name) cannot be centred by drawing alone: `gfx/shifts.tsv` (image,
+cell, sprite, dx; written whole by `tools/gfx_credits.py`) moves the sprites, and `gfx.shift_sprites` applies it in the
+build.
 
 ## Latin only (leave)
 

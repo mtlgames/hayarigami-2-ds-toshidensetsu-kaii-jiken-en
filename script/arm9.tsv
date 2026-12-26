@@ -53,9 +53,9 @@ arm9:6e708	prompt	シナリオ選択画面へ戻ります	Return to the scenario
 arm9:6e724	prompt	タイトル画面へ戻ります	Return to the title screen?	
 arm9:6e7c8	db_label	不明	Unknown	
 arm9:6e7d0	db_label	未取得	Not Found	
-arm9:6e860	notice_top	隙間録に新しい	Added to Interludes:	
-arm9:6e898	notice_bottom	シナリオが追加されました	a new scenario.	
-arm9:6e8b4	notice	新しい音楽資料が追加されました	A new track was added.	
+arm9:6e860	notice_top	隙間録に新しい	Interludes: a new	
+arm9:6e898	notice_bottom	シナリオが追加されました	      scenario was added.	
+arm9:6e8b4	notice	新しい音楽資料が追加されました	        A new track was added.	
 arm9:6e994	sound_condition	第二話㌻Ｂランク以上	Episode 2: Rank B+	
 arm9:6e9ac	sound_condition	第二話㌻Ａランク以上	Episode 2: Rank A+	
 arm9:6e9c4	sound_condition	第二話㌻Ｓランク以上	Episode 2: Rank S	

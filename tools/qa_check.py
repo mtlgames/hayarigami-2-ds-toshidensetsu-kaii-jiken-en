@@ -34,6 +34,7 @@ def checks():
         "visual review": [f"{SKILL}/scripts/qa_gate.py", "check", f"{QA}/manifest.tsv", f"{QA}/verdicts"],
         "text coverage": ["tools/textcov.py"],
         "graphics": ["tools/gfx.py", "check"],
+        "database headers": ["tools/gfx_terms.py", "--check"],
     }
     for shot, rects in CENTRED.items():
         out[f"centred {shot}"] = [f"{SKILL}/scripts/inkbox.py", f"{QA}/tour/_run/{shot}.png", *rects, *BOX]

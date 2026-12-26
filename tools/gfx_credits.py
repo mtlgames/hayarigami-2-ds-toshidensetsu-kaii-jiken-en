@@ -69,7 +69,7 @@ SCENARIO = {
     8: ["Occult Database", "Arimi Yamada", "Noriko Tawara"],
     # The heading is three words in sprites of their own; the middle one is "Final Episode" of cell 4, the dot
     # between it and the last stays. 48 px do not take "Inserted Scenes".
-    9: [Parts(((2, "Extra Scene"), (2, "Final Episode"), (2, "Hitomi"))), "Sohei Niikawa"],
+    9: [Parts(((2, "Extra Scene"), (2, "Final Episode"), (2, Narrow("Hitomi")))), "Sohei Niikawa"],
 }
 ELEMENTS = "(Elements Garden)"
 # Lines without brackets that are no names.
@@ -340,7 +340,129 @@ def check(name, pictures):
                              f"x {xs.min()}-{xs.max()} y {ys.min()}-{ys.max()}")
 
 
+def groups(s, k, spec_rows, keep):
+    """The rows of cell k as [(y, [group, ..], text), ..]; a group is (is it a bracket or colon, [(sprite number, x,
+    width), ..], ink from, ink to) in cell coordinates, the ink of the English."""
+    ncer = s.sec[b"RECN"]
+    count, attr, off, mapping = struct.unpack_from("<HHII", ncer, 0x18)
+    base, stride = 0x18 + off, 16 if attr & 1 else 8
+    first = struct.unpack_from("<I", ncer, base + k * stride + 4)[0]
+    by_row = {}
+    for i, (x, y, w, _) in enumerate(s.sprites[k]):
+        a2 = struct.unpack_from("<H", ncer, base + count * stride + first + 6 * i + 4)[0]
+        by_row.setdefault(y, []).append((x, w, ((a2 & 0x3FF) << (mapping & 7)) * 64, i))
+    left, top = min(p[0] for p in s.sprites[k]), min(p[1] for p in s.sprites[k])
+    ink = np.array(s.picture(k))[..., 3] > 0
+    specs = iter(spec_rows)
+    for y, sprites in sorted(by_row.items()):
+        spec = next(specs) if any(p[2] not in keep for p in sprites) else None
+        cuts = []  # after how many text sprites a new run starts
+        if isinstance(spec, Two):
+            cuts = [spec.n]
+        elif isinstance(spec, Parts):
+            cuts = list(np.cumsum([n for n, _ in spec])[:-1])
+        out, seen = [], 0
+        for x, w, start, i in sorted(sprites):
+            fixed = start in keep
+            if fixed or not out or out[-1][0] or seen in cuts:
+                out.append((fixed, []))
+            out[-1][1].append((i, x, w))
+            seen += not fixed
+        found = []
+        free = np.ones(ink.shape[1], bool)  # columns no bracket lies over: letter() puts no ink there
+        for x, w, start, _ in sprites:
+            if start in keep:
+                free[x - left:x - left + w] = False
+        for fixed, members in out:
+            x0, x1 = members[0][1] - left, max(x + w for _, x, w in members) - left
+            columns = np.flatnonzero(ink[y - top:y - top + 16, x0:x1].any(0) & (fixed | free[x0:x1]))
+            if len(columns):  # a run without lettering needs no place
+                found.append((fixed, members, columns[0] + x0 + left, columns[-1] + 1 + x0 + left))
+        yield y, found, spec
+
+
+def arrange(name):
+    """{(cell, sprite): dx}: English is not as wide as the Japanese, so brackets close in on their heading, names stand
+    in the middle under it, and two-column lists get two straight columns."""
+    s = gfx.Sheet(bytes(gfxkit.sheet(name).data))
+    for k in TEXT[name]:
+        s.put(k, Image.open(gfx.ART / "credits" / f"{name}.{k}.png"))
+    after = gfx.Sheet(s.bytes())
+    keep, shifts = KEEP[name], {}
+    for k, specs in TEXT[name].items():
+        rows_ = list(groups(after, k, specs, keep))
+        wide = {y: sum(g[3] - g[2] for g in found) + (2 * CLOSE if found[0][0] else 0) for y, found, _ in rows_}
+        lo, hi = min(p[0] for p in s.sprites[k]), max(p[0] + p[2] for p in s.sprites[k])
+        axis = 0
+        if name in ("ci6100", "ci6101"):  # these cells do not stand on the origin: the middle of the Japanese heading
+            top = min(p[1] for p in s.sprites[k])
+            line = [p for p in s.sprites[k] if p[1] == top]
+            was = np.flatnonzero((np.array(s.picture(k))[:16, :, 3] > 0).any(0))
+            axis = lo + (was[0] + was[-1] + 1) // 2 if line else 0
+            most = max(wide.values())
+            axis = min(max(axis, lo + most // 2 + 1), hi - most // 2 - 1)
+
+        def move(group, to):
+            for i, _, _ in group[1]:
+                if to != group[2]:
+                    shifts[k, i] = to - group[2]
+
+        pairs = [found for _, found, spec in rows_ if isinstance(spec, Two) and len(found) == 2]
+        a, b = (max(f[i][3] - f[i][2] for f in pairs) for i in (0, 1)) if pairs else (0, 0)
+        column = axis - (a + COLUMN_GAP + b) // 2
+        names_stay = name in ("ci6100", "ci6101") and k in range(1, 8)
+        for n, (y, found, spec) in enumerate(rows_):
+            texts = [g for g in found if not g[0]]
+            if any(p[0] for p in found) and not found[0][0]:  # a label, a colon and a name
+                label, colon, person = found
+                at = colon[2]
+                if not names_stay:  # the row in the middle; else the colon and the name stand in their columns
+                    total = sum(g[3] - g[2] for g in found) + 2 * COLON_GAP
+                    at = axis - total // 2 + label[3] - label[2] + COLON_GAP
+                    move(colon, at)
+                    move(person, at + colon[3] - colon[2] + COLON_GAP)
+                move(label, at - COLON_GAP - (label[3] - label[2]))
+                continue
+            if not texts:  # brackets round two lines
+                texts_near = [g for m in (n - 1, n + 1) for g in rows_[m][1]]
+                half = max(g[3] - g[2] for g in texts_near) // 2
+                move(found[0], axis - half - CLOSE - (found[0][3] - found[0][2]))
+                move(found[-1], axis + half + CLOSE)
+                continue
+            if len(found) == 2 and isinstance(spec, Two) and not found[0][0]:
+                if pairs and (spec.a, spec.b) == ("Digital", "Hearts Co., Ltd."):
+                    total = found[0][3] - found[0][2] + 5 + found[1][3] - found[1][2]
+                    move(found[0], axis - total // 2)
+                    move(found[1], axis - total // 2 + found[0][3] - found[0][2] + 5)
+                else:
+                    move(found[0], column)
+                    move(found[1], column + a + COLUMN_GAP)
+                continue
+            if not found[0][0]:
+                if not names_stay:
+                    width = texts[0][3] - texts[0][2]
+                    move(texts[0], column if pairs and spec != "Sound Cocktail" else axis - width // 2)
+                continue
+            texts = found[1:-1]  # with the dot between two parts
+            total = sum(g[3] - g[2] for g in texts) + PART_GAP * (len(texts) - 1)
+            x = axis - total // 2
+            move(found[0], x - CLOSE - (found[0][3] - found[0][2]))
+            for g in texts:
+                move(g, x)
+                x += g[3] - g[2] + PART_GAP
+            move(found[-1], axis - total // 2 + total + CLOSE)
+    return shifts
+
+
+# px between a bracket and its heading, two columns, the parts of a heading, a colon and its neighbours
+CLOSE, COLUMN_GAP, PART_GAP, COLON_GAP = 6, 16, 6, 4
+
+
 if __name__ == "__main__":
+    lines = ["image\tcell\tsprite\tdx"]
     for image in TEXT:
         draw(image)
-        print(image, len(TEXT[image]), "cells")
+        moved = arrange(image)
+        lines += [f"{image}\t{k}\t{i}\t{dx}" for (k, i), dx in sorted(moved.items())]
+        print(image, len(TEXT[image]), "cells", len(moved), "sprites moved")
+    gfx.SHIFTS_FILE.write_text("\n".join(lines) + "\n", "utf-8", newline="\n")

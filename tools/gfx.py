@@ -68,6 +68,38 @@ def move_sprites(name, data):
     return bytes(data)
 
 
+def read_shifts():
+    """{image: {(cell, sprite): px to the right}} from gfx/shifts.tsv, which gfx_credits.py writes."""
+    out = {}
+    if SHIFTS_FILE.exists():
+        for row in SHIFTS_FILE.read_text("utf-8").splitlines()[1:]:
+            name, cell, k, dx = row.split("\t")
+            out.setdefault(name, {})[int(cell), int(k)] = int(dx)
+    return out
+
+
+def shift_sprites(data, shifts):
+    """The unpacked txp with sprites moved sideways. Done after the pictures went in: they are drawn on the
+    original places, and a blank sprite pushed over its neighbour would catch the neighbour's ink."""
+    data = bytearray(data)
+    ncer = next(off for off in struct.unpack_from("<6I", data, 0) if data[off:off + 4] == b"RECN")
+    count, attr, off, _ = struct.unpack_from("<HHII", data, ncer + 0x18)
+    base, stride = ncer + 0x18 + off, 16 if attr & 1 else 8
+    for (cell, k), dx in shifts.items():
+        first = struct.unpack_from("<I", data, base + cell * stride + 4)[0]
+        at = base + count * stride + first + 6 * k + 2
+        a1 = struct.unpack_from("<H", data, at)[0]
+        x = (a1 & 0x1FF ^ 0x100) - 0x100 + dx
+        if not -256 <= x < 256:
+            raise ValueError(f"cell {cell} sprite {k}: x {x} does not fit")
+        struct.pack_into("<H", data, at, a1 & 0xFE00 | x & 0x1FF)
+    return bytes(data)
+
+
+SHIFTS_FILE = ROOT / "gfx" / "shifts.tsv"
+SHIFTS = read_shifts()
+
+
 class Sheet:
     """One txp, decompressed. cells[k] is {(x, y): [pixel index, ..]} from the top sprite down, with its size."""
 
@@ -255,7 +287,7 @@ def redraw(job):
                 raise ValueError(f"{name} cell {k}: {int(kept.sum())} pixels that should stay were changed by another "
                                  f"cell's picture, the first at ({x}, {y}): " + ("redraw both alike" if k in cells else
                                                                                "this cell needs a picture too"))
-    return out
+    return shift_sprites(out, SHIFTS[name]) if name in SHIFTS else out
 
 
 def apply(image, only=()):
@@ -284,7 +316,7 @@ def pairs(image, names, zoom, width=1500):
             (w, h), wide = old.cells[k][0], old.cells[k][0][0] > 160
             box = Image.new("RGBA", (w, 2 * h + 2) if wide else (2 * w + 2, h), (90, 0, 90, 255))
             box.alpha_composite(old.picture(k))
-            box.alpha_composite(new.picture(k), (0, h + 2) if wide else (w + 2, 0))
+            box.alpha_composite(new.picture(k).crop((0, 0, w, h)), (0, h + 2) if wide else (w + 2, 0))
             boxes.append(box.resize((box.width * zoom, box.height * zoom), Image.NEAREST))
     x = y = row = 0
     places = []
