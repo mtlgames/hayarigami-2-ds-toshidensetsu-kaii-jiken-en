@@ -29,3 +29,6 @@ One line each: the skill reference file it belongs in, then the fact.
 - emulator-qa.md §Visual QA: `qa_gate.py init --glob "*.png"` over a tour dir also takes the raw frames in its subfolders (2,457 here): add `--exclude "_run/*"`.
 - emulator-qa.md §Visual QA: "unreadable at sheet scale" is no defect, and another pass at the same size won't clear it: cut the sheet in halves at 2x (`tools/debug/closeup.py`). The first real look at 12 such sheets found two defects.
 - emulator-qa.md §Debug tool: setting every story flag to open all lists can also block a flow (a flag may mean "slot is empty"); clear those flags in the warp.
+- pipeline.md §Release: `jp_left.py` on an NDS ROM with LZ10 files and a packed arm9 scans noise; unpack and scan the text files, and count an arm9 run only when a pointer reaches it (`tools/jp_gate.py`).
+- pipeline.md §Release: `release.py` refuses existing release files, so the phase-9 check in status.json needs `--force` to be re-runnable.
+- pipeline.md §Release: `release.py` runs `batches.py chapters`, which fails on any list table left out of the story; add it to the menus set.
