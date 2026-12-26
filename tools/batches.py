@@ -615,7 +615,7 @@ def chapters(synopsis, out):
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}
         written.add(path.name)
-    menus = {"arm9", "logic", "occult", "keyword"}  # lists and articles, no story order: batch review covers them
+    menus = {"arm9", "logic", "occult", "keyword", "chapter"}  # lists and articles, no story order: batch review covers them
     lost = [k for k, e in index().items() if e.get("jp") and k not in placed and k.split(":")[0] not in menus]
     stray = sorted(p.name for p in out.glob("*.txt") if p.name not in written)
     print(f"{len(written)} chapters in {out}")

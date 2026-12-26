@@ -448,7 +448,7 @@ def table():
         gfxkit.text(picture, words, rect, fill=(255, 255, 255))
     rect = (128, 149, 244, 164)
     gfxkit.erase(picture, rect, mask=lambda rgb: rgb.min(2) > 60)
-    gfxkit.text(picture, "X Button Check", rect, fill=(255, 255, 255))
+    gfxkit.text(picture, "X Button: Check", rect, fill=(255, 255, 255))
     yield "otomono002", 0, picture
 
     picture, _ = gfxkit.open_cell("otomono002", 5)
