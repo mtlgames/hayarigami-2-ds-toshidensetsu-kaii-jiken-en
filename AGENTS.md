@@ -14,7 +14,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - QA gate:  `python -X utf8 tools/qa_check.py` (phase 8: smoke, visual verdicts, text coverage, centred boxes; about a minute, reads what the next line's tools made)
 - QA runs:  after a text change `tools/debug/textqa.py` (every message page against its text; only what changed) and `tools/debug/menuqa.py [kind]`; after any change `tools/debug/tour.py [NAME ..]`, then `--log`, then the skill's `qa_gate.py init/todo` and `vqa.py` (`docs/visual-qa-brief.md`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify, written in phase 9; never publish without the user)
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 "$(python tools/skill.py)/scripts/clean.py"` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 - Setup check: `python -X utf8 tools/doctor_check.py`
 
